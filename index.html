@@ -300,6 +300,8 @@
   }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  /* 앵커로 이동할 때 고정 헤더(77px)에 섹션 제목이 가리지 않도록 여백 확보 */
+  section[id],main[id]{scroll-margin-top:96px}
   body{
     margin:0;background:var(--paper);color:var(--body);
     font-family:var(--sans);font-size:16px;line-height:1.85;
