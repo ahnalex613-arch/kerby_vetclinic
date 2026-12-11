@@ -9,11 +9,38 @@ AI 검색(ChatGPT·제미나이·퍼플렉시티)과 검색엔진이 병원 정�
 
 | 파일 | 역할 |
 | --- | --- |
-| `index.html` | 본문 페이지. `<head>`에 Schema.org JSON-LD 2종(`VeterinaryCare`, `FAQPage`) 포함 |
+| `index.html` | 한국어 본문 페이지. `<head>`에 Schema.org JSON-LD 2종(`VeterinaryCare`, `FAQPage`) 포함 |
+| `en.html` | 영어 전용 페이지 (같은 디자인·같은 진료비, 영어 JSON-LD 2종) |
+| `ja.html` | 일본어 전용 페이지 (같은 디자인·같은 진료비, 일본어 JSON-LD 2종) |
+| `zh.html` | 중국어 간체 전용 페이지 (같은 디자인·같은 진료비, 간체 JSON-LD 2종) |
+| `zh-tw.html` | 대만 번체 중국어 전용 페이지 (같은 디자인·같은 진료비, 번체 JSON-LD 2종) |
+| `es.html` | 스페인어 전용 페이지 (같은 디자인·같은 진료비, 스페인어 JSON-LD 2종) |
+| `fr.html` | 프랑스어 전용 페이지 (같은 디자인·같은 진료비, 프랑스어 JSON-LD 2종) |
 | `robots.txt` | 검색·AI 크롤러 허용 목록과 sitemap 위치 |
-| `sitemap.xml` | 검색엔진용 URL 목록 |
-| `llms.txt` | LLM이 읽는 요약 문서(병원 팩트·진료비·장비·주차·FAQ·공식 채널) |
+| `sitemap.xml` | 검색엔진용 URL 목록 (7개 언어 URL + 상호 `hreflang` alternate) |
+| `llms.txt` | LLM이 읽는 요약 문서(병원 팩트·진료비·장비·주차·FAQ·공식 채널·언어별 페이지) |
 | `.nojekyll` | GitHub Pages에서 Jekyll 처리를 끔(파일을 그대로 서빙) |
+
+## 다국어 페이지 (7개 언어)
+
+`index.html`(KR) · `en.html` · `ja.html` · `zh.html`(CN) · `zh-tw.html`(TW) · `es.html` · `fr.html` 일곱 장은 **같은 `<style>` 블록과 같은 팩트**를 쓰고 본문만 각 언어로 번역한 페이지입니다. 헤더 우측 `KR EN JP CN TW ES FR` 전환기와 `<head>`의 `hreflang`(ko·en·ja·zh-Hans·zh-Hant·es·fr·x-default)이 서로 연결되어 있고, `sitemap.xml`에도 7개 URL이 모두 등록되어 있습니다.
+
+- **진료비·시간·주소를 고칠 때는 7개 HTML + `sitemap.xml` + `llms.txt`를 함께 고친다.** 숫자는 각 언어 표기만 다르고(예: 5,000원 / ₩5,000 / 5 000 wons) 값은 같아야 한다.
+- **디자인을 고칠 때**는 `index.html`의 `<style>` 블록을 고친 뒤 아래 명령으로 6개 언어 페이지에 같은 CSS를 다시 주입한다(각 언어 페이지 `<style>` 안의 `/*__SHARED_CSS_START__*/` ~ `/*__SHARED_CSS_END__*/` 사이가 공유 CSS다).
+
+```bash
+python3 - <<'PY'
+import re
+css = re.search(r'<style>(.*?)</style>', open('index.html', encoding='utf-8').read(), re.S).group(1).strip()
+for f in ['en.html','ja.html','zh.html','zh-tw.html','es.html','fr.html']:
+    s = open(f, encoding='utf-8').read()
+    s = re.sub(r'/\*__SHARED_CSS_START__\*/.*?/\*__SHARED_CSS_END__\*/',
+               lambda m: '/*__SHARED_CSS_START__*/\n' + css + '\n/*__SHARED_CSS_END__*/', s, flags=re.S)
+    open(f, 'w', encoding='utf-8').write(s)
+PY
+```
+
+- 한 페이지의 `hreflang` 목록을 바꾸면 7개 페이지 모두 같은 목록을 갖도록 함께 바꾼다.
 
 ## 수정하고 다시 올리는 방법
 
@@ -40,9 +67,10 @@ git push origin main:gh-pages
 
 ```bash
 python3 - <<'PY'
-import json,re
-h=open('index.html',encoding='utf-8').read()
-for b in re.findall(r'<script type="application/ld\+json">(.*?)</script>',h,re.S):
-    print(json.loads(b)['@type'],'OK')
+import json, re
+for f in ['index.html','en.html','ja.html','zh.html','zh-tw.html','es.html','fr.html']:
+    h = open(f, encoding='utf-8').read()
+    for b in re.findall(r'<script type="application/ld\+json">(.*?)</script>', h, re.S):
+        print(f, json.loads(b)['@type'], 'OK')
 PY
 ```

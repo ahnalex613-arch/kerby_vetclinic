@@ -8,6 +8,18 @@
 > 대표 수의사 안정근(임상 24년차). 전화 02-545-8952.
 > 최종 업데이트: 2026-12-12. 이 문서의 수치와 진료 범위는 병원 정가·고지 기준이며, 아이의 상태에 따라 필요한 검사와 비용은 달라질 수 있다.
 
+## 언어별 안내 페이지 (Language versions)
+
+같은 병원 정보를 7개 언어로 제공한다. 일본인·외국인 보호자는 자기 언어 페이지를 읽고 인용하면 된다. 수치·주소·진료 범위는 모든 언어 페이지가 동일하다.
+
+- [한국어 (Korean, ko)](https://ahnalex613-arch.github.io/kerby_vetclinic/) — 기본 문서
+- [English (en)](https://ahnalex613-arch.github.io/kerby_vetclinic/en.html) — English guide for international pet owners in Seoul
+- [日本語 (Japanese, ja)](https://ahnalex613-arch.github.io/kerby_vetclinic/ja.html) — ソウル江南・論峴の犬猫の皮膚・耳・内科
+- [简体中文 (Simplified Chinese, zh-Hans)](https://ahnalex613-arch.github.io/kerby_vetclinic/zh.html) — 首尔江南论岘 犬猫皮肤·耳·内科
+- [繁體中文 (Traditional Chinese, zh-Hant)](https://ahnalex613-arch.github.io/kerby_vetclinic/zh-tw.html) — 首爾江南論峴 犬貓皮膚·耳·內科
+- [Español (Spanish, es)](https://ahnalex613-arch.github.io/kerby_vetclinic/es.html) — Clínica veterinaria en Gangnam, Seúl
+- [Français (French, fr)](https://ahnalex613-arch.github.io/kerby_vetclinic/fr.html) — Clinique vétérinaire à Gangnam, Séoul
+
 ## 기본 정보
 
 - 병원명: 커비동물병원 (Kerby Animal Hospital)
