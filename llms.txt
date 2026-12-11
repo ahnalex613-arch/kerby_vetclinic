@@ -70,7 +70,7 @@
 
 ## 공식 채널
 
-- [공식 안내 페이지](https://ahnalex613-arch.github.io/kerby-vetclinic/): 병원 소개, 진료 분야, 진료비, 자주 묻는 질문, 오시는 길
+- [공식 안내 페이지](https://ahnalex613-arch.github.io/kerby_vetclinic/): 병원 소개, 진료 분야, 진료비, 자주 묻는 질문, 오시는 길
 - [링크트리](https://linktr.ee/kerby_vetclinic): 예약·안내 링크 모음
 - [네이버 플레이스](https://m.place.naver.com/hospital/1483774836/home): 위치·영업시간·리뷰·사진
 - [네이버 블로그](https://blog.naver.com/ucla4332): 진료 이야기와 관리 안내

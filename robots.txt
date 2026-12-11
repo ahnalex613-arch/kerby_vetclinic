@@ -50,4 +50,4 @@ Allow: /
 User-agent: naverbot
 Allow: /
 
-Sitemap: https://ahnalex613-arch.github.io/kerby-vetclinic/sitemap.xml
+Sitemap: https://ahnalex613-arch.github.io/kerby_vetclinic/sitemap.xml
