@@ -1665,6 +1665,8 @@
   }
   .hero h1{letter-spacing:0;line-height:1.55;font-size:clamp(24px,2.7vw,32px)}
 </style>
+  <!-- 사전예약·사전결제 모달/드로어 (9개 언어 공용) -->
+  <link rel="stylesheet" href="assets/booking.css">
 </head>
 <body id="top">
 <a class="skip" href="#main">跳到正文</a>
@@ -1712,6 +1714,8 @@
           <li><span class="k">诊疗方式</span><span class="v">1对1预约制</span></li>
         </ul>
         <div class="hero-actions">
+          <button type="button" class="btn btn--book-gold" data-book="check-basic">预约与预付</button>
+
           <a class="btn btn--navy" href="tel:+8225458952">电话预约 +82-2-545-8952</a>
           <a class="btn btn--line" href="https://pf.kakao.com/_Txnxixnn/chat" target="_blank" rel="noopener">KakaoTalk 1对1咨询</a>
           <a class="btn btn--line" href="#visit">来院路线</a>
@@ -2002,6 +2006,23 @@
           从诊察费和疫苗、X光·超声·血液检查单价、六种健康体检，到激光·输液等处置，都按以下金额告知。
           需要追加检查或处置时，会<strong>在进行前</strong>先告知费用，由饲主决定后再进行。
         </p>
+      </div>
+
+            <!-- 사전예약 · 사전결제 안내 -->
+      <div class="book-bar">
+        <div>
+          <h3 class="book-bar__title">预约与预付说明</h3>
+          <p class="book-bar__desc">普通诊疗免预约金、免费预约；体检·治疗套餐可先行支付，来院时全额抵扣诊疗费。</p>
+          <ul class="book-bar__tracks">
+            <li><b>免费</b><span>普通诊疗 · 预约金0韩元 · 诊察费来院支付</span></li>
+            <li><b>预付</b><span>体检·治疗套餐 · 来院前1天可100%退款·改期</span></li>
+          </ul>
+        </div>
+        <div class="book-bar__actions">
+          <button type="button" class="btn btn--line" data-book="general">免费预约</button>
+          <button type="button" class="btn btn--book" data-book="check-basic">套餐预付</button>
+        </div>
+        <p class="book-bar__legal">本页面为到院体检·治疗预约，并非线上诊疗。标示金额为2026年12月医院定价。</p>
       </div>
 
       <div class="price-groups">
@@ -2749,6 +2770,8 @@
         体检·激光需要准备时间，建议提前一天预约。
       </p>
       <div class="contact-actions">
+        <button type="button" class="btn btn--line" data-book="general">预约与预付</button>
+
         <a class="btn btn--gold" href="tel:+8225458952">电话 +82-2-545-8952</a>
         <a class="btn btn--line" href="https://pf.kakao.com/_Txnxixnn/chat" target="_blank" rel="noopener">KakaoTalk 频道1对1咨询</a>
         <a class="btn btn--line" href="https://m.place.naver.com/hospital/1483774836/home" target="_blank" rel="noopener">Naver Place</a>
@@ -2831,5 +2854,7 @@
 </footer>
 
 <style>.main-nav a{white-space:nowrap}</style>
+<!-- 사전예약·사전결제 모달 -->
+<script src="assets/booking.js" defer></script>
 </body>
 </html>

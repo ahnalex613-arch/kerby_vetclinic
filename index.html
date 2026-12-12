@@ -1635,6 +1635,8 @@
     .contact h2,.contact p{color:#000!important}
   }
 </style>
+  <!-- 사전예약·사전결제 모달/드로어 (9개 언어 공용) -->
+  <link rel="stylesheet" href="assets/booking.css">
 </head>
 <body id="top">
 <a class="skip" href="#main">본문으로 바로가기</a>
@@ -1682,6 +1684,8 @@
           <li><span class="k">진료 방식</span><span class="v">1:1 사전 예약제</span></li>
         </ul>
         <div class="hero-actions">
+          <button type="button" class="btn btn--book-gold" data-book="check-basic">사전예약·결제</button>
+
           <a class="btn btn--navy" href="tel:+8225458952">전화 예약 02-545-8952</a>
           <a class="btn btn--line" href="https://pf.kakao.com/_Txnxixnn/chat" target="_blank" rel="noopener">카카오톡 1:1 상담</a>
           <a class="btn btn--line" href="#visit">오시는 길</a>
@@ -1972,6 +1976,23 @@
           진찰료와 예방접종, 엑스레이·초음파·혈액검사 단가, 건강검진 6종, 레이저·수액 같은 처치까지 아래 금액으로 안내합니다.
           검사나 처치가 추가로 필요할 때는 <strong>진행하기 전에</strong> 비용을 먼저 말씀드리고 보호자 결정으로 진행합니다.
         </p>
+      </div>
+
+            <!-- 사전예약 · 사전결제 안내 -->
+      <div class="book-bar">
+        <div>
+          <h3 class="book-bar__title">사전예약 · 사전결제 안내</h3>
+          <p class="book-bar__desc">일반 진료는 예약금 없이 무료로 예약하고, 건강검진·치료 패키지는 미리 결제한 뒤 방문하시면 진료비 전액에 적용됩니다.</p>
+          <ul class="book-bar__tracks">
+            <li><b>무료</b><span>일반 진료 · 예약금 0원 · 진찰료는 내원 시</span></li>
+            <li><b>사전결제</b><span>검진·치료 패키지 · 방문 1일 전까지 100% 환불·일정 변경</span></li>
+          </ul>
+        </div>
+        <div class="book-bar__actions">
+          <button type="button" class="btn btn--line" data-book="general">무료 예약</button>
+          <button type="button" class="btn btn--book" data-book="check-basic">사전결제 패키지</button>
+        </div>
+        <p class="book-bar__legal">비대면 진료가 아닌, 병원에 내원하는 건강검진·치료 사전예약입니다. 표시 금액은 2026년 12월 기준 병원 정가입니다.</p>
       </div>
 
       <div class="price-groups">
@@ -2725,6 +2746,8 @@
         검진·레이저는 준비 시간이 필요하니 하루 전 예약을 권합니다.
       </p>
       <div class="contact-actions">
+        <button type="button" class="btn btn--line" data-book="general">사전예약·결제</button>
+
         <a class="btn btn--gold" href="tel:+8225458952">전화 02-545-8952</a>
         <a class="btn btn--line" href="https://pf.kakao.com/_Txnxixnn/chat" target="_blank" rel="noopener">카카오톡 채널 1:1 상담</a>
         <a class="btn btn--line" href="https://m.place.naver.com/hospital/1483774836/home" target="_blank" rel="noopener">네이버 플레이스</a>
@@ -2807,5 +2830,7 @@
 </footer>
 
 <style>.main-nav a{white-space:nowrap}</style>
+<!-- 사전예약·사전결제 모달 -->
+<script src="assets/booking.js" defer></script>
 </body>
 </html>

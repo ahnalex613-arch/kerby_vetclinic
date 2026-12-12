@@ -1727,6 +1727,8 @@
   /* ---------- English page typography ---------- */
   .hero h1{letter-spacing:-.02em;font-size:clamp(27px,2.9vw,38px);line-height:1.35}
 </style>
+  <!-- 사전예약·사전결제 모달/드로어 (9개 언어 공용) -->
+  <link rel="stylesheet" href="assets/booking.css">
 </head>
 <body id="top">
 <a class="skip" href="#main">Chuyển đến nội dung</a>
@@ -1772,6 +1774,8 @@
           <li><span class="k">Hình thức</span><span class="v">Hẹn trước, 1:1</span></li>
         </ul>
         <div class="hero-actions">
+          <button type="button" class="btn btn--book-gold" data-book="check-basic">Đặt trước &amp; thanh toán</button>
+
           <a class="btn btn--navy" href="tel:+8225458952">Gọi +82-2-545-8952</a>
           <a class="btn btn--line" href="https://pf.kakao.com/_Txnxixnn/chat" target="_blank" rel="noopener">Chat KakaoTalk 1:1</a>
           <a class="btn btn--line" href="#visit">Đường đến</a>
@@ -2042,6 +2046,23 @@
           Dưới đây là giá khám, tiêm phòng, X-quang, siêu âm và xét nghiệm máu, sáu gói khám sức khoẻ cùng các thủ thuật như laser và truyền dịch. Khi cần thêm xét nghiệm hay thủ thuật, chúng tôi báo chi phí
           <strong>trước</strong> khi thực hiện và chỉ tiến hành sau khi chủ nuôi quyết định.
         </p>
+      </div>
+
+            <!-- 사전예약 · 사전결제 안내 -->
+      <div class="book-bar">
+        <div>
+          <h3 class="book-bar__title">Đặt lịch trước và trả trước</h3>
+          <p class="book-bar__desc">Khám thường đặt lịch miễn phí, không cần đặt cọc. Gói khám sức khoẻ và điều trị có thể trả trước; toàn bộ số tiền được trừ vào hoá đơn khi đến khám.</p>
+          <ul class="book-bar__tracks">
+            <li><b>Miễn phí</b><span>Khám thường · không đặt cọc · phí khám trả tại phòng khám</span></li>
+            <li><b>Trả trước</b><span>Gói khám/điều trị · hoàn 100% hoặc đổi lịch đến 1 ngày trước</span></li>
+          </ul>
+        </div>
+        <div class="book-bar__actions">
+          <button type="button" class="btn btn--line" data-book="general">Đặt lịch miễn phí</button>
+          <button type="button" class="btn btn--book" data-book="check-basic">Trả trước gói dịch vụ</button>
+        </div>
+        <p class="book-bar__legal">Đây không phải khám trực tuyến mà là đặt lịch khám/điều trị tại phòng khám. Giá niêm yết của phòng khám tại tháng 12 năm 2026.</p>
       </div>
 
       <div class="price-groups">
@@ -2787,6 +2808,8 @@
         Chúng tôi khám theo hẹn 1:1. Hãy cho biết triệu chứng và ngày bạn muốn, chúng tôi sẽ gợi ý giờ còn trống. Khám sức khoẻ và laser cần thời gian chuẩn bị nên bạn nên đặt trước ít nhất một ngày.
       </p>
       <div class="contact-actions">
+        <button type="button" class="btn btn--line" data-book="general">Đặt trước &amp; thanh toán</button>
+
         <a class="btn btn--gold" href="tel:+8225458952">Gọi +82-2-545-8952</a>
         <a class="btn btn--line" href="https://pf.kakao.com/_Txnxixnn/chat" target="_blank" rel="noopener">Chat 1:1 kênh KakaoTalk</a>
         <a class="btn btn--line" href="https://m.place.naver.com/hospital/1483774836/home" target="_blank" rel="noopener">Naver Place</a>
@@ -2869,5 +2892,7 @@
 </footer>
 
 <style>.main-nav a{white-space:nowrap}@media (max-width:1080px){.main-nav{font-size:12.5px;gap:10px 14px}}</style>
+<!-- 사전예약·사전결제 모달 -->
+<script src="assets/booking.js" defer></script>
 </body>
 </html>

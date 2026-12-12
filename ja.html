@@ -1666,6 +1666,8 @@
   }
   .hero h1{letter-spacing:0;font-size:clamp(24px,2.7vw,32px);line-height:1.55}
 </style>
+  <!-- 사전예약·사전결제 모달/드로어 (9개 언어 공용) -->
+  <link rel="stylesheet" href="assets/booking.css">
 </head>
 <body id="top">
 <a class="skip" href="#main">本文へスキップ</a>
@@ -1713,6 +1715,8 @@
           <li><span class="k">診療方式</span><span class="v">1対1 完全予約制</span></li>
         </ul>
         <div class="hero-actions">
+          <button type="button" class="btn btn--book-gold" data-book="check-basic">事前予約・お支払い</button>
+
           <a class="btn btn--navy" href="tel:+8225458952">電話予約 +82-2-545-8952</a>
           <a class="btn btn--line" href="https://pf.kakao.com/_Txnxixnn/chat" target="_blank" rel="noopener">カカオトーク 1対1相談</a>
           <a class="btn btn--line" href="#visit">アクセス</a>
@@ -2003,6 +2007,23 @@
           診察料と予防接種、レントゲン・超音波・血液検査の単価、健康診断6種、レーザー・輸液などの処置まで下記の金額でご案内します。
           検査や処置が追加で必要なときは<strong>行う前に</strong>費用を先にお伝えし、ご家族のご判断で進めます。
         </p>
+      </div>
+
+            <!-- 사전예약 · 사전결제 안내 -->
+      <div class="book-bar">
+        <div>
+          <h3 class="book-bar__title">事前予約・事前決済のご案内</h3>
+          <p class="book-bar__desc">一般診療は予約金なしで無料予約、健康診断・治療パッケージは事前にお支払いいただくと来院時の診療費全額に充当されます。</p>
+          <ul class="book-bar__tracks">
+            <li><b>無料</b><span>一般診療・予約金0ウォン・診察料は来院時</span></li>
+            <li><b>事前決済</b><span>健診・治療パッケージ・来院1日前まで100%返金・日程変更可</span></li>
+          </ul>
+        </div>
+        <div class="book-bar__actions">
+          <button type="button" class="btn btn--line" data-book="general">無料予約</button>
+          <button type="button" class="btn btn--book" data-book="check-basic">パッケージ事前決済</button>
+        </div>
+        <p class="book-bar__legal">オンライン診療ではなく、来院での健康診断・治療の事前予約です。表示金額は2026年12月時点の医院の定価です。</p>
       </div>
 
       <div class="price-groups">
@@ -2750,6 +2771,8 @@
         健康診断・レーザーは準備時間が必要なため、前日までのご予約をおすすめします。
       </p>
       <div class="contact-actions">
+        <button type="button" class="btn btn--line" data-book="general">事前予約・お支払い</button>
+
         <a class="btn btn--gold" href="tel:+8225458952">電話 +82-2-545-8952</a>
         <a class="btn btn--line" href="https://pf.kakao.com/_Txnxixnn/chat" target="_blank" rel="noopener">カカオトークチャンネル 1対1相談</a>
         <a class="btn btn--line" href="https://m.place.naver.com/hospital/1483774836/home" target="_blank" rel="noopener">Naver Place</a>
@@ -2832,5 +2855,7 @@
 </footer>
 
 <style>.main-nav a{white-space:nowrap}</style>
+<!-- 사전예약·사전결제 모달 -->
+<script src="assets/booking.js" defer></script>
 </body>
 </html>

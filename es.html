@@ -1681,6 +1681,8 @@
   .hero h1{letter-spacing:-.02em;font-size:clamp(27px,2.9vw,37px);line-height:1.35}
   .hero .lede{max-width:36em}
 </style>
+  <!-- 사전예약·사전결제 모달/드로어 (9개 언어 공용) -->
+  <link rel="stylesheet" href="assets/booking.css">
 </head>
 <body id="top">
 <a class="skip" href="#main">Ir al contenido</a>
@@ -1729,6 +1731,8 @@
           <li><span class="k">Cita</span><span class="v">Individual, previa</span></li>
         </ul>
         <div class="hero-actions">
+          <button type="button" class="btn btn--book-gold" data-book="check-basic">Reservar y pagar</button>
+
           <a class="btn btn--navy" href="tel:+8225458952">Llamar +82-2-545-8952</a>
           <a class="btn btn--line" href="https://pf.kakao.com/_Txnxixnn/chat" target="_blank" rel="noopener">Chat KakaoTalk 1:1</a>
           <a class="btn btn--line" href="#visit">Cómo llegar</a>
@@ -2023,6 +2027,23 @@
           láser y sueros figuran abajo. Cuando hace falta una prueba o tratamiento adicional, damos el coste
           <strong>antes</strong> de realizarlo y seguimos cuando la familia decide.
         </p>
+      </div>
+
+            <!-- 사전예약 · 사전결제 안내 -->
+      <div class="book-bar">
+        <div>
+          <h3 class="book-bar__title">Reserva anticipada y prepago</h3>
+          <p class="book-bar__desc">La consulta se reserva gratis, sin depósito. Los paquetes de chequeo y tratamiento se pueden prepagar y el importe completo se descuenta de la factura de la visita.</p>
+          <ul class="book-bar__tracks">
+            <li><b>Gratis</b><span>Consulta · sin depósito · la tarifa se paga en la clínica</span></li>
+            <li><b>Prepago</b><span>Paquete de chequeo/tratamiento · reembolso del 100 % o cambio de fecha hasta 1 día antes</span></li>
+          </ul>
+        </div>
+        <div class="book-bar__actions">
+          <button type="button" class="btn btn--line" data-book="general">Reserva gratuita</button>
+          <button type="button" class="btn btn--book" data-book="check-basic">Prepagar un paquete</button>
+        </div>
+        <p class="book-bar__legal">No es telemedicina: es una reserva para un chequeo o tratamiento presencial en la clínica. Precios de la clínica a diciembre de 2026.</p>
       </div>
 
       <div class="price-groups">
@@ -2770,6 +2791,8 @@
         Los chequeos y el láser necesitan preparación, así que recomendamos reservar al menos con un día de antelación.
       </p>
       <div class="contact-actions">
+        <button type="button" class="btn btn--line" data-book="general">Reservar y pagar</button>
+
         <a class="btn btn--gold" href="tel:+8225458952">Llamar +82-2-545-8952</a>
         <a class="btn btn--line" href="https://pf.kakao.com/_Txnxixnn/chat" target="_blank" rel="noopener">Chat del canal de KakaoTalk</a>
         <a class="btn btn--line" href="https://m.place.naver.com/hospital/1483774836/home" target="_blank" rel="noopener">Naver Place</a>
@@ -2852,5 +2875,7 @@
 </footer>
 
 <style>.main-nav a{white-space:nowrap}</style>
+<!-- 사전예약·사전결제 모달 -->
+<script src="assets/booking.js" defer></script>
 </body>
 </html>

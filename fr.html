@@ -1711,6 +1711,8 @@
   .hero h1{letter-spacing:-.02em;font-size:clamp(26px,2.8vw,36px);line-height:1.35}
   .hero .lede{max-width:36em}
 </style>
+  <!-- 사전예약·사전결제 모달/드로어 (9개 언어 공용) -->
+  <link rel="stylesheet" href="assets/booking.css">
 </head>
 <body id="top">
 <a class="skip" href="#main">Aller au contenu</a>
@@ -1759,6 +1761,8 @@
           <li><span class="k">Rendez-vous</span><span class="v">Individuel</span></li>
         </ul>
         <div class="hero-actions">
+          <button type="button" class="btn btn--book-gold" data-book="check-basic">Réserver et payer</button>
+
           <a class="btn btn--navy" href="tel:+8225458952">Appeler +82-2-545-8952</a>
           <a class="btn btn--line" href="https://pf.kakao.com/_Txnxixnn/chat" target="_blank" rel="noopener">Chat KakaoTalk 1:1</a>
           <a class="btn btn--line" href="#visit">Accès</a>
@@ -2052,6 +2056,23 @@
           comme le laser et les perfusions figurent ci-dessous. Lorsqu'un examen ou un soin supplémentaire est nécessaire,
           nous donnons le coût <strong>avant</strong> de le réaliser, et poursuivons lorsque la famille décide.
         </p>
+      </div>
+
+            <!-- 사전예약 · 사전결제 안내 -->
+      <div class="book-bar">
+        <div>
+          <h3 class="book-bar__title">Réservation et prépaiement</h3>
+          <p class="book-bar__desc">Une consultation se réserve gratuitement, sans acompte. Les forfaits de bilan et de traitement peuvent être prépayés : le montant est intégralement déduit de la facture de la visite.</p>
+          <ul class="book-bar__tracks">
+            <li><b>Gratuit</b><span>Consultation · sans acompte · honoraires réglés sur place</span></li>
+            <li><b>Prépayer</b><span>Forfait bilan/traitement · remboursement à 100 % ou report jusqu&#x27;à 1 jour avant</span></li>
+          </ul>
+        </div>
+        <div class="book-bar__actions">
+          <button type="button" class="btn btn--line" data-book="general">Réservation gratuite</button>
+          <button type="button" class="btn btn--book" data-book="check-basic">Prépayez un forfait</button>
+        </div>
+        <p class="book-bar__legal">Il ne s&#x27;agit pas de téléconsultation, mais d&#x27;une réservation pour un examen ou un traitement à la clinique. Tarifs de la clinique en décembre 2026.</p>
       </div>
 
       <div class="price-groups">
@@ -2799,6 +2820,8 @@
         Les bilans et le laser demandent une préparation : nous conseillons de réserver au moins un jour à l'avance.
       </p>
       <div class="contact-actions">
+        <button type="button" class="btn btn--line" data-book="general">Réserver et payer</button>
+
         <a class="btn btn--gold" href="tel:+8225458952">Appeler +82-2-545-8952</a>
         <a class="btn btn--line" href="https://pf.kakao.com/_Txnxixnn/chat" target="_blank" rel="noopener">Chat du canal KakaoTalk</a>
         <a class="btn btn--line" href="https://m.place.naver.com/hospital/1483774836/home" target="_blank" rel="noopener">Naver Place</a>
@@ -2881,5 +2904,7 @@
 </footer>
 
 <style>.main-nav a{white-space:nowrap}</style>
+<!-- 사전예약·사전결제 모달 -->
+<script src="assets/booking.js" defer></script>
 </body>
 </html>

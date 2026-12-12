@@ -1721,6 +1721,8 @@
   /* ---------- English page typography ---------- */
   .hero h1{letter-spacing:-.02em;font-size:clamp(27px,2.9vw,38px);line-height:1.35}
 </style>
+  <!-- 사전예약·사전결제 모달/드로어 (9개 언어 공용) -->
+  <link rel="stylesheet" href="assets/booking.css">
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
@@ -1769,6 +1771,8 @@
           <li><span class="k">Appointment</span><span class="v">One-to-one, booked</span></li>
         </ul>
         <div class="hero-actions">
+          <button type="button" class="btn btn--book-gold" data-book="check-basic">Pre-book &amp; pay</button>
+
           <a class="btn btn--navy" href="tel:+8225458952">Call +82-2-545-8952</a>
           <a class="btn btn--line" href="https://pf.kakao.com/_Txnxixnn/chat" target="_blank" rel="noopener">KakaoTalk 1:1 chat</a>
           <a class="btn btn--line" href="#visit">Getting here</a>
@@ -2062,6 +2066,23 @@
           laser and fluids are listed below. When an extra test or treatment is needed we give the cost
           <strong>before</strong> it is done, and proceed once the family decides.
         </p>
+      </div>
+
+            <!-- 사전예약 · 사전결제 안내 -->
+      <div class="book-bar">
+        <div>
+          <h3 class="book-bar__title">Pre-booking and prepayment</h3>
+          <p class="book-bar__desc">A routine visit is booked free with no deposit. Screening and treatment packages can be paid in advance, and the full amount is applied to your visit bill.</p>
+          <ul class="book-bar__tracks">
+            <li><b>Free</b><span>Routine visit · no deposit · consultation fee paid at the clinic</span></li>
+            <li><b>Prepay</b><span>Screening/treatment package · 100% refund or reschedule until 1 day before</span></li>
+          </ul>
+        </div>
+        <div class="book-bar__actions">
+          <button type="button" class="btn btn--line" data-book="general">Free booking</button>
+          <button type="button" class="btn btn--book" data-book="check-basic">Prepay a package</button>
+        </div>
+        <p class="book-bar__legal">This is a booking for an in-clinic examination or treatment, not telemedicine. Prices are the clinic standard as of December 2026.</p>
       </div>
 
       <div class="price-groups">
@@ -2809,6 +2830,8 @@
         Screening and laser need preparation time, so we suggest booking at least a day ahead.
       </p>
       <div class="contact-actions">
+        <button type="button" class="btn btn--line" data-book="general">Pre-book &amp; pay</button>
+
         <a class="btn btn--gold" href="tel:+8225458952">Call +82-2-545-8952</a>
         <a class="btn btn--line" href="https://pf.kakao.com/_Txnxixnn/chat" target="_blank" rel="noopener">KakaoTalk channel 1:1 chat</a>
         <a class="btn btn--line" href="https://m.place.naver.com/hospital/1483774836/home" target="_blank" rel="noopener">Naver Place</a>
@@ -2891,5 +2914,7 @@
 </footer>
 
 <style>.main-nav a{white-space:nowrap}</style>
+<!-- 사전예약·사전결제 모달 -->
+<script src="assets/booking.js" defer></script>
 </body>
 </html>

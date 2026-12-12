@@ -1665,6 +1665,8 @@
   }
   .hero h1{letter-spacing:0;line-height:1.55;font-size:clamp(24px,2.7vw,32px)}
 </style>
+  <!-- 사전예약·사전결제 모달/드로어 (9개 언어 공용) -->
+  <link rel="stylesheet" href="assets/booking.css">
 </head>
 <body id="top">
 <a class="skip" href="#main">跳到正文</a>
@@ -1712,6 +1714,8 @@
           <li><span class="k">診療方式</span><span class="v">一對一預約制</span></li>
         </ul>
         <div class="hero-actions">
+          <button type="button" class="btn btn--book-gold" data-book="check-basic">預約與預付</button>
+
           <a class="btn btn--navy" href="tel:+8225458952">電話預約 +82-2-545-8952</a>
           <a class="btn btn--line" href="https://pf.kakao.com/_Txnxixnn/chat" target="_blank" rel="noopener">KakaoTalk 一對一諮詢</a>
           <a class="btn btn--line" href="#visit">交通位置</a>
@@ -2002,6 +2006,23 @@
           從診察費與疫苗、X光·超音波·血液檢查單價、六種健康檢查，到雷射·輸液等處置，都依以下金額告知。
           需要追加檢查或處置時，會<strong>在做之前</strong>先告知費用，由飼主決定後再進行。
         </p>
+      </div>
+
+            <!-- 사전예약 · 사전결제 안내 -->
+      <div class="book-bar">
+        <div>
+          <h3 class="book-bar__title">預約與預付說明</h3>
+          <p class="book-bar__desc">一般診療免預約金、免費預約；健檢·治療套餐可先行支付，來院時全額折抵診療費。</p>
+          <ul class="book-bar__tracks">
+            <li><b>免費</b><span>一般診療 · 預約金0韓元 · 診察費來院支付</span></li>
+            <li><b>預付</b><span>健檢·治療套餐 · 來院前1天可100%退款·改期</span></li>
+          </ul>
+        </div>
+        <div class="book-bar__actions">
+          <button type="button" class="btn btn--line" data-book="general">免費預約</button>
+          <button type="button" class="btn btn--book" data-book="check-basic">套餐預付</button>
+        </div>
+        <p class="book-bar__legal">本頁面為到院健檢·治療預約，並非線上診療。標示金額為2026年12月醫院定價。</p>
       </div>
 
       <div class="price-groups">
@@ -2749,6 +2770,8 @@
         健康檢查·雷射需要準備時間，建議提前一天預約。
       </p>
       <div class="contact-actions">
+        <button type="button" class="btn btn--line" data-book="general">預約與預付</button>
+
         <a class="btn btn--gold" href="tel:+8225458952">電話 +82-2-545-8952</a>
         <a class="btn btn--line" href="https://pf.kakao.com/_Txnxixnn/chat" target="_blank" rel="noopener">KakaoTalk 頻道一對一諮詢</a>
         <a class="btn btn--line" href="https://m.place.naver.com/hospital/1483774836/home" target="_blank" rel="noopener">Naver Place</a>
@@ -2831,5 +2854,7 @@
 </footer>
 
 <style>.main-nav a{white-space:nowrap}</style>
+<!-- 사전예약·사전결제 모달 -->
+<script src="assets/booking.js" defer></script>
 </body>
 </html>

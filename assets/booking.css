@@ -1,0 +1,230 @@
+/* =====================================================================
+   커비동물병원 · 사전예약 & 사전결제 모달/드로어 (9개 언어 공용)
+   기존 청담 톤(화이트 · 딥블루 · 실버/샴페인골드) 디자인 시스템 위에 얹습니다.
+   ===================================================================== */
+
+/* ---------- 사전예약 버튼 ---------- */
+.btn--book{background:var(--navy);color:#fff;border-color:var(--navy)}
+.btn--book:hover{background:var(--navy-2);border-color:var(--navy-2)}
+.btn--book-gold{background:var(--gold);color:#fff;border-color:var(--gold)}
+.btn--book-gold:hover{background:#a8874c;border-color:#a8874c}
+
+/* ---------- 가격 섹션 상단 안내 바 ---------- */
+.book-bar{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center;
+  background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);
+  padding:28px 32px;margin:0 0 36px;border-radius:2px;
+}
+.book-bar__title{
+  font-family:var(--serif);font-size:20px;font-weight:500;color:var(--ink);
+  letter-spacing:-.02em;margin:0 0 8px;
+}
+.book-bar__desc{font-size:14px;line-height:1.8;color:var(--body);margin:0}
+.book-bar__tracks{display:grid;gap:8px;margin:14px 0 0}
+.book-bar__tracks li{
+  display:flex;gap:9px;align-items:flex-start;font-size:12.5px;line-height:1.6;color:var(--body);
+}
+.book-bar__tracks li b{
+  flex:0 0 auto;font-family:var(--sans);font-size:9.5px;font-weight:700;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--gold);border:1px solid var(--gold-soft);
+  background:var(--gold-wash);border-radius:2px;padding:2px 6px;margin-top:2px;
+}
+.book-bar__actions{display:flex;flex-wrap:wrap;gap:10px}
+.book-bar__legal{
+  grid-column:1/-1;margin:0;padding-top:14px;border-top:1px solid var(--line-soft);
+  font-size:11.5px;line-height:1.7;color:var(--muted);
+}
+@media (max-width:880px){
+  .book-bar{grid-template-columns:1fr;gap:22px;padding:24px 22px}
+}
+
+/* ---------- 진료비 표 안의 작은 사전예약 버튼 ---------- */
+.book-mini{
+  display:inline-flex;align-items:center;gap:3px;margin-top:6px;
+  font-family:var(--sans);font-size:10.5px;font-weight:600;letter-spacing:.02em;
+  color:var(--navy);background:var(--gold-wash);border:1px solid var(--gold-soft);
+  border-radius:2px;padding:3px 8px;cursor:pointer;transition:.18s;white-space:nowrap;
+}
+.book-mini::before{content:"+";font-weight:700;color:var(--gold)}
+.book-mini:hover{background:var(--navy);border-color:var(--navy);color:#fff}
+.book-mini:hover::before{color:var(--gold-soft)}
+
+/* ---------- 오버레이 · 모달 ---------- */
+body.bk-lock{overflow:hidden}
+.bk-overlay{
+  position:fixed;inset:0;z-index:10000;display:flex;align-items:flex-start;justify-content:center;
+  padding:5vh 20px 6vh;background:rgba(9,24,40,.55);-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px);
+  opacity:0;visibility:hidden;transition:opacity .22s ease,visibility .22s ease;
+  overflow-y:auto;
+}
+.bk-overlay.is-on{opacity:1;visibility:visible}
+.bk-modal{
+  position:relative;width:100%;max-width:760px;background:#fff;border-radius:3px;
+  box-shadow:0 30px 90px rgba(9,24,40,.36);transform:translateY(16px);
+  transition:transform .26s ease;overflow:hidden;
+}
+.bk-overlay.is-on .bk-modal{transform:none}
+
+.bk-close{
+  position:absolute;top:14px;right:14px;z-index:3;width:38px;height:38px;
+  display:flex;align-items:center;justify-content:center;
+  background:#fff;border:1px solid var(--line);border-radius:50%;
+  color:var(--navy);font-size:20px;line-height:1;cursor:pointer;transition:.18s;
+}
+.bk-close:hover{background:var(--navy);border-color:var(--navy);color:#fff}
+
+/* ---------- 머리말 ---------- */
+.bk-head{padding:30px 34px 0}
+.bk-head .bk-eyebrow{
+  font-family:var(--sans);font-size:10.5px;font-weight:700;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--gold);margin:0 0 10px;
+}
+.bk-head h2{
+  font-family:var(--serif);font-size:clamp(21px,2.6vw,26px);font-weight:500;
+  color:var(--ink);letter-spacing:-.02em;margin:0;line-height:1.4;padding-right:40px;
+}
+.bk-head p.bk-sub{font-size:13px;line-height:1.75;color:var(--body);margin:10px 0 0}
+
+/* ---------- 두 트랙 비교 ---------- */
+.bk-tracks{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:22px 34px 0}
+.bk-track{
+  text-align:left;background:var(--wash);border:1px solid var(--line);border-radius:2px;
+  padding:13px 15px;cursor:pointer;font-family:var(--sans);transition:.18s;
+}
+.bk-track .k{
+  display:block;font-size:9.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--gold);margin-bottom:5px;
+}
+.bk-track strong{
+  display:block;font-family:var(--serif);font-size:16px;font-weight:600;color:var(--ink);line-height:1.35;
+}
+.bk-track .d{display:block;font-size:11.5px;color:var(--muted);line-height:1.55;margin-top:4px}
+.bk-track:hover{border-color:var(--navy-3)}
+.bk-track.is-on{background:#fff;border-color:var(--navy);box-shadow:inset 0 0 0 1px var(--navy)}
+
+/* ---------- 상품 선택 ---------- */
+.bk-pick{padding:20px 34px 0}
+.bk-label{
+  display:block;font-family:var(--sans);font-size:10.5px;font-weight:700;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--muted);margin-bottom:7px;
+}
+.bk-select{
+  width:100%;appearance:none;-webkit-appearance:none;
+  font-family:var(--sans);font-size:15px;font-weight:600;color:var(--ink);
+  background:#fff url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%230d2a47' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat right 16px center;
+  background-size:12px auto;
+  border:1px solid var(--line);border-radius:2px;padding:13px 42px 13px 15px;cursor:pointer;
+}
+.bk-select:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 3px rgba(13,42,71,.08)}
+.bk-select optgroup{font-family:var(--sans);font-weight:700;color:var(--navy);font-size:13px}
+.bk-select option{font-weight:500;color:var(--ink);padding:6px 0}
+
+/* ---------- 금액 요약 ---------- */
+.bk-summary{
+  margin:16px 34px 0;background:var(--navy);color:#fff;border-radius:2px;
+  padding:16px 20px;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;
+}
+.bk-summary .bk-sum-l{min-width:0}
+.bk-summary .bk-sum-l .lbl{
+  display:block;font-family:var(--sans);font-size:9.5px;font-weight:700;letter-spacing:.16em;
+  text-transform:uppercase;color:rgba(255,255,255,.62);margin-bottom:3px;
+}
+.bk-summary .bk-sum-l .pname{font-size:13px;color:#fff;font-weight:500;line-height:1.5}
+.bk-price{font-family:var(--serif);font-size:27px;font-weight:500;color:#fff;letter-spacing:-.02em;white-space:nowrap}
+.bk-summary .bk-sum-note{width:100%;margin:0;font-size:11.5px;color:rgba(255,255,255,.7);line-height:1.6}
+
+/* ---------- 결제 · 예약 방법 ---------- */
+.bk-methods{display:grid;gap:12px;padding:22px 34px 0;list-style:none;margin:0}
+.bk-method{border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:2px;padding:16px 18px;background:#fff}
+.bk-method__k{
+  display:block;font-family:var(--sans);font-size:9.5px;font-weight:700;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--gold);margin-bottom:4px;
+}
+.bk-method h3{font-family:var(--serif);font-size:16px;font-weight:600;color:var(--ink);margin:0 0 7px;line-height:1.45}
+.bk-method p{font-size:12.5px;line-height:1.72;color:var(--body);margin:0}
+
+.bk-account{
+  display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+  margin:12px 0 0;background:var(--gold-wash);border:1px solid var(--gold-soft);
+  border-radius:2px;padding:12px 14px;
+}
+.bk-account__num{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:17px;font-weight:700;color:var(--navy);letter-spacing:.01em}
+.bk-account__holder{font-size:11.5px;color:var(--muted);line-height:1.5}
+.bk-account__holder b{display:block;font-size:12px;color:var(--ink)}
+
+.bk-copy{
+  display:inline-flex;align-items:center;gap:6px;margin-left:auto;
+  font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:.02em;
+  background:var(--navy);color:#fff;border:1px solid var(--navy);border-radius:2px;
+  padding:9px 14px;cursor:pointer;transition:.18s;
+}
+.bk-copy:hover{background:var(--navy-2);border-color:var(--navy-2)}
+.bk-copy svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+/* ---------- 예약 확정 폼 ---------- */
+.bk-form{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.bk-field{display:flex;flex-direction:column;gap:5px}
+.bk-field--full{grid-column:1/-1}
+.bk-field label{font-size:11px;font-weight:600;letter-spacing:.02em;color:var(--muted)}
+.bk-field input{
+  font-family:var(--sans);font-size:14px;color:var(--ink);
+  border:1px solid var(--line);border-radius:2px;padding:10px 12px;background:#fff;width:100%;
+}
+.bk-field input:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 3px rgba(13,42,71,.08)}
+.bk-field input.is-missing{border-color:#b23b3b;background:#fdf6f5}
+.bk-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.bk-actions .btn,.bk-actions .bk-btn{padding:12px 18px;font-size:12.5px}
+.bk-btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:7px;
+  font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:.01em;
+  padding:13px 20px;border-radius:2px;border:1px solid transparent;cursor:pointer;transition:.2s;
+  text-align:center;
+}
+.bk-btn--kakao{background:#f7e600;color:#3b1e1e;border-color:#f7e600}
+.bk-btn--kakao:hover{background:#e8d900;border-color:#e8d900}
+.bk-btn--navy{background:var(--navy);color:#fff;border-color:var(--navy)}
+.bk-btn--navy:hover{background:var(--navy-2);border-color:var(--navy-2)}
+.bk-btn--line{background:#fff;color:var(--ink);border-color:var(--line)}
+.bk-btn--line:hover{border-color:var(--navy);color:var(--navy)}
+.bk-btn--wide{width:100%;margin-top:10px}
+
+/* ---------- 법적 고지 ---------- */
+.bk-legal{
+  margin-top:24px;padding:20px 34px 28px;background:var(--wash);border-top:1px solid var(--line);
+}
+.bk-legal h3{
+  font-family:var(--sans);font-size:10.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--navy);margin:0 0 10px;
+}
+.bk-legal ul{display:grid;gap:6px;list-style:none;margin:0;padding:0}
+.bk-legal li{position:relative;padding-left:14px;font-size:11.5px;line-height:1.72;color:var(--body)}
+.bk-legal li::before{content:"";position:absolute;left:0;top:.72em;width:5px;height:5px;border-radius:50%;background:var(--gold)}
+
+/* ---------- 토스트 ---------- */
+.bk-toast{
+  position:fixed;left:50%;bottom:30px;transform:translate(-50%,16px);
+  z-index:10060;background:var(--navy);color:#fff;border:1px solid rgba(255,255,255,.14);
+  font-family:var(--sans);font-size:13px;font-weight:500;line-height:1.5;text-align:center;
+  padding:12px 22px;border-radius:3px;box-shadow:0 12px 34px rgba(9,24,40,.3);
+  max-width:calc(100vw - 40px);opacity:0;visibility:hidden;transition:.24s ease;pointer-events:none;
+}
+.bk-toast.is-on{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* ---------- 모바일: 바텀시트 드로어 ---------- */
+@media (max-width:760px){
+  .bk-overlay{padding:0;align-items:flex-end}
+  .bk-modal{max-width:100%;max-height:93vh;border-radius:10px 10px 0 0;transform:translateY(30px);overflow-y:auto;-webkit-overflow-scrolling:touch}
+  .bk-head{padding:24px 20px 0}
+  .bk-tracks{grid-template-columns:1fr;padding:18px 20px 0}
+  .bk-pick{padding:16px 20px 0}
+  .bk-summary{margin:14px 20px 0;padding:14px 16px}
+  .bk-price{font-size:24px}
+  .bk-methods{padding:18px 20px 0}
+  .bk-form{grid-template-columns:1fr}
+  .bk-legal{padding:18px 20px 26px}
+  .bk-close{top:10px;right:10px;width:34px;height:34px;font-size:18px}
+  .bk-copy{margin-left:0;width:100%;justify-content:center}
+  .bk-actions .bk-btn{width:100%}
+}
+
+@media print{.bk-overlay,.bk-toast,.book-bar__actions{display:none!important}}

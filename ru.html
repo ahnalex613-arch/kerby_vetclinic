@@ -1718,6 +1718,8 @@
   /* ---------- English page typography ---------- */
   .hero h1{letter-spacing:-.02em;font-size:clamp(27px,2.9vw,38px);line-height:1.35}
 </style>
+  <!-- 사전예약·사전결제 모달/드로어 (9개 언어 공용) -->
+  <link rel="stylesheet" href="assets/booking.css">
 </head>
 <body id="top">
 <a class="skip" href="#main">Перейти к содержанию</a>
@@ -1763,6 +1765,8 @@
           <li><span class="k">Формат приёма</span><span class="v">По записи, один на один</span></li>
         </ul>
         <div class="hero-actions">
+          <button type="button" class="btn btn--book-gold" data-book="check-basic">Запись и оплата</button>
+
           <a class="btn btn--navy" href="tel:+8225458952">Позвонить +82-2-545-8952</a>
           <a class="btn btn--line" href="https://pf.kakao.com/_Txnxixnn/chat" target="_blank" rel="noopener">Чат в KakaoTalk</a>
           <a class="btn btn--line" href="#visit">Как добраться</a>
@@ -2033,6 +2037,23 @@
           Ниже приведены цены на приём, вакцинацию, рентген, УЗИ и анализы крови, шесть вариантов осмотра и процедуры — лазер, капельницы. Если нужны дополнительные анализы или процедуры, стоимость сообщаем
           <strong>до</strong> их проведения и начинаем после решения владельца.
         </p>
+      </div>
+
+            <!-- 사전예약 · 사전결제 안내 -->
+      <div class="book-bar">
+        <div>
+          <h3 class="book-bar__title">Предварительная запись и предоплата</h3>
+          <p class="book-bar__desc">Обычный приём — бесплатная запись без предоплаты. Пакеты обследования и лечения можно оплатить заранее: сумма полностью вычитается из счёта за визит.</p>
+          <ul class="book-bar__tracks">
+            <li><b>Бесплатно</b><span>Приём · без предоплаты · оплата в клинике</span></li>
+            <li><b>Предоплата</b><span>Пакет обследования/лечения · возврат 100% или перенос до 1 дня</span></li>
+          </ul>
+        </div>
+        <div class="book-bar__actions">
+          <button type="button" class="btn btn--line" data-book="general">Бесплатная запись</button>
+          <button type="button" class="btn btn--book" data-book="check-basic">Предоплата пакета</button>
+        </div>
+        <p class="book-bar__legal">Это не телемедицина, а предварительная запись на обследование или лечение в клинике. Цены — тарифы клиники на декабрь 2026 года.</p>
       </div>
 
       <div class="price-groups">
@@ -2778,6 +2799,8 @@
         Приём идёт по записи один на один. Расскажите о симптомах и удобных датах — мы предложим свободное время. Для осмотра и лазера нужно время на подготовку, поэтому советуем записываться хотя бы за день.
       </p>
       <div class="contact-actions">
+        <button type="button" class="btn btn--line" data-book="general">Запись и оплата</button>
+
         <a class="btn btn--gold" href="tel:+8225458952">Позвонить +82-2-545-8952</a>
         <a class="btn btn--line" href="https://pf.kakao.com/_Txnxixnn/chat" target="_blank" rel="noopener">Чат канала KakaoTalk</a>
         <a class="btn btn--line" href="https://m.place.naver.com/hospital/1483774836/home" target="_blank" rel="noopener">Naver Place</a>
@@ -2860,5 +2883,7 @@
 </footer>
 
 <style>.main-nav a{white-space:nowrap}@media (max-width:1080px){.main-nav{font-size:12.5px;gap:10px 14px}}</style>
+<!-- 사전예약·사전결제 모달 -->
+<script src="assets/booking.js" defer></script>
 </body>
 </html>
