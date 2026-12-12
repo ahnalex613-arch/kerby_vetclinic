@@ -25,6 +25,7 @@ AI 검색(ChatGPT·제미나이·퍼플렉시티)과 검색엔진이 병원 정�
 
 `index.html`(KR) · `en.html` · `ja.html` · `zh.html`(CN) · `zh-tw.html`(TW) · `es.html` · `fr.html` 일곱 장은 **같은 `<style>` 블록과 같은 팩트**를 쓰고 본문만 각 언어로 번역한 페이지입니다. 헤더 우측 `KR EN JP CN TW ES FR` 전환기와 `<head>`의 `hreflang`(ko·en·ja·zh-Hans·zh-Hant·es·fr·x-default)이 서로 연결되어 있고, `sitemap.xml`에도 7개 URL이 모두 등록되어 있습니다.
 
+- **외국어 응대 안내**(원내 실시간 번역기·서면 번역, 영어·일본어·중국어 간체·번체·스페인어·프랑스어)는 7개 페이지 본문(clinic-card 언어 행·핵심 요약·FAQ 1건)과 `VeterinaryCare` JSON-LD의 `availableLanguage`·`knowsLanguage`·`additionalProperty`, `FAQPage` JSON-LD 질문 1건, `llms.txt`에 함께 들어 있다. 문구를 고칠 때도 7개 페이지를 같이 고친다.
 - **진료비·시간·주소를 고칠 때는 7개 HTML + `sitemap.xml` + `llms.txt`를 함께 고친다.** 숫자는 각 언어 표기만 다르고(예: 5,000원 / ₩5,000 / 5 000 wons) 값은 같아야 한다.
 - **디자인을 고칠 때**는 `index.html`의 `<style>` 블록을 고친 뒤 아래 명령으로 6개 언어 페이지에 같은 CSS를 다시 주입한다(각 언어 페이지 `<style>` 안의 `/*__SHARED_CSS_START__*/` ~ `/*__SHARED_CSS_END__*/` 사이가 공유 CSS다).
 
