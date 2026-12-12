@@ -958,15 +958,18 @@
   .qr-card .qr-card__desc{
     margin-top:9px;font-size:13.5px;line-height:1.85;color:var(--muted);max-width:32em;
   }
-  .qr-card .qr-card__url{margin-top:16px;font-size:12.5px}
-  .qr-card .qr-card__url a{
-    color:var(--navy);font-weight:600;border-bottom:1px solid var(--gold-soft);padding-bottom:2px;
+  .qr-card__cta{
+    flex:0 0 auto;margin-left:auto;display:inline-flex;align-items:center;gap:10px;
+    padding:13px 20px;border:1px solid var(--line);color:var(--navy);
+    font-size:13px;font-weight:600;letter-spacing:.01em;transition:.2s;white-space:nowrap;
   }
-  .qr-card .qr-card__url a:hover{color:var(--navy-3);border-bottom-color:var(--gold)}
+  .qr-card__cta:hover{border-color:var(--gold);color:var(--navy-3)}
+  .qr-card__cta .arw{color:var(--gold);font-size:14px;line-height:1}
   @media (max-width:760px){
     .qr-card{flex-direction:column;align-items:flex-start;gap:20px;padding:26px 22px}
     .qr-card__code{width:136px;height:136px}
     .qr-card h3{font-size:17.5px}
+    .qr-card__cta{margin-left:0}
   }
 
   /* ---------- responsive ---------- */
@@ -1801,8 +1804,11 @@
           <p class="qr-card__eyebrow">Di động</p>
           <h3>Quét mã QR bằng điện thoại</h3>
           <p class="qr-card__desc">Mở đặt hẹn, bảng giá niêm yết và chat 1:1 ngay trên điện thoại.</p>
-          <p class="qr-card__url"><a href="https://linktr.ee/kerby_vetclinic" target="_blank" rel="noopener">linktr.ee/kerby_vetclinic</a></p>
         </div>
+        <a class="qr-card__cta" href="https://linktr.ee/kerby_vetclinic" target="_blank" rel="noopener">
+          <span>linktr.ee/kerby_vetclinic</span>
+          <span class="arw" aria-hidden="true">&rarr;</span>
+        </a>
       </div>
     </div>
   </section>
