@@ -19,6 +19,7 @@ AI 검색(ChatGPT·제미나이·퍼플렉시티)과 검색엔진이 병원 정�
 | `robots.txt` | 검색·AI 크롤러 허용 목록과 sitemap 위치 |
 | `sitemap.xml` | 검색엔진용 URL 목록 (7개 언어 URL + 상호 `hreflang` alternate) |
 | `llms.txt` | LLM이 읽는 요약 문서(병원 팩트·진료비·장비·주차·FAQ·공식 채널·언어별 페이지) |
+| `assets/kerby_linktree_qr.png` | 링크트리(`https://linktr.ee/kerby_vetclinic`) QR 코드 PNG(1000×1000). 9개 페이지 예약 섹션 하단 카드가 이 파일을 쓴다 |
 | `.nojekyll` | GitHub Pages에서 Jekyll 처리를 끔(파일을 그대로 서빙) |
 
 ## 다국어 페이지 (7개 언어)
@@ -42,6 +43,14 @@ PY
 ```
 
 - 한 페이지의 `hreflang` 목록을 바꾸면 7개 페이지 모두 같은 목록을 갖도록 함께 바꾼다.
+
+## 모바일 바로가기 QR
+
+PC로 페이지를 본 방문자가 스마트폰으로 스캔해 예약·정가표·상담으로 바로 넘어가도록, **9개 페이지 예약 섹션(`.contact`)의 채널 링크 격자(`.links`) 바로 아래**에 QR 카드(`.qr-card`)를 둔다.
+
+- 이미지: `assets/kerby_linktree_qr.png` → `https://linktr.ee/kerby_vetclinic` (QR 자체를 탭하면 링크트리가 열려 모바일에서도 쓸 수 있다)
+- 문구: `Mobile` 라벨 + 각 언어 제목·설명 1줄 + `linktr.ee/kerby_vetclinic` 링크. 페이지를 추가하면 같은 카드와 그 언어 문구를 함께 넣는다.
+- QR을 새로 만들면(링크트리 주소가 바뀌면) 같은 파일 이름으로 덮어쓰고 9개 페이지는 그대로 둔다.
 
 ## 수정하고 다시 올리는 방법
 

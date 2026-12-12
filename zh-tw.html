@@ -622,6 +622,38 @@
   }
   .footer-legal p + p{margin-top:5px}
 
+  /* ---------- QR (PC 방문자 → 스마트폰 바로가기) ---------- */
+  .qr-card{
+    display:flex;align-items:center;gap:34px;margin-top:1px;
+    background:var(--paper);padding:30px 34px;
+    position:relative;z-index:1;
+  }
+  .qr-card__code{
+    flex:0 0 auto;width:152px;height:152px;padding:11px;
+    background:#fff;border:1px solid var(--line);transition:.2s;
+  }
+  .qr-card__code:hover{border-color:var(--gold)}
+  .qr-card__code img{display:block;width:100%;height:100%;object-fit:contain}
+  .qr-card__text{min-width:0}
+  .qr-card .qr-card__eyebrow{
+    margin:0 0 10px;font-family:var(--sans);font-size:10px;font-weight:600;
+    letter-spacing:.22em;text-transform:uppercase;color:var(--gold);max-width:none;
+  }
+  .qr-card h3{font-family:var(--serif);font-size:20px;line-height:1.5;color:var(--ink);letter-spacing:-.02em}
+  .qr-card .qr-card__desc{
+    margin-top:9px;font-size:13.5px;line-height:1.85;color:var(--muted);max-width:32em;
+  }
+  .qr-card .qr-card__url{margin-top:16px;font-size:12.5px}
+  .qr-card .qr-card__url a{
+    color:var(--navy);font-weight:600;border-bottom:1px solid var(--gold-soft);padding-bottom:2px;
+  }
+  .qr-card .qr-card__url a:hover{color:var(--navy-3);border-bottom-color:var(--gold)}
+  @media (max-width:760px){
+    .qr-card{flex-direction:column;align-items:flex-start;gap:20px;padding:26px 22px}
+    .qr-card__code{width:136px;height:136px}
+    .qr-card h3{font-size:17.5px}
+  }
+
   /* ---------- responsive ---------- */
   @media (max-width:1000px){
     .hero-inner{grid-template-columns:1fr;gap:52px;padding:62px 28px 68px}
@@ -1477,6 +1509,17 @@
           <span class="k">Tel</span>
           <span class="v">02-545-8952</span>
         </a>
+      </div>
+      <div class="qr-card" aria-label="連結樹 QR 碼 — 開啟預約與指南連結彙整">
+        <a class="qr-card__code" href="https://linktr.ee/kerby_vetclinic" target="_blank" rel="noopener">
+          <img src="assets/kerby_linktree_qr.png" alt="Kerby Animal Hospital 連結樹的 QR 碼" width="1000" height="1000" loading="lazy" decoding="async">
+        </a>
+        <div class="qr-card__text">
+          <p class="qr-card__eyebrow">Mobile</p>
+          <h3>請用手機掃描 QR 碼</h3>
+          <p class="qr-card__desc">在手機上直接前往預約、診療費價目與一對一諮詢。</p>
+          <p class="qr-card__url"><a href="https://linktr.ee/kerby_vetclinic" target="_blank" rel="noopener">linktr.ee/kerby_vetclinic</a></p>
+        </div>
       </div>
     </div>
   </section>
