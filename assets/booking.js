@@ -508,7 +508,10 @@
   }
   function money(n) {
     if (!n) return t('freePrice');
-    var s = String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+    /* 페이지 표의 숫자 표기와 같게: es/fr/ru/vi는 천 단위 마침표, 나머지는 쉼표 */
+    var SEP = { es: '.', fr: '.', ru: '.', vi: '.' };
+    var sep = SEP[LANG] || ',';
+    var s = String(n).replace(/\B(?=(\d{3})+(?!\d))/g, sep);
     return LANG === 'ko' ? s + '원' : s + ' ' + (I18N[LANG] && I18N[LANG].unit || 'KRW');
   }
   function pname(p) {
