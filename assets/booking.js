@@ -403,6 +403,49 @@
       lProduct: 'Dịch vụ', lGuardian: 'Người giám hộ', lPet: 'Thú cưng', lWhen: 'Mong muốn', lPay: 'Thanh toán',
       lPayBank: 'Trả trước vào tài khoản phòng khám', payVisit: 'trả tại phòng khám', none: 'chưa điền',
       rowBtn: 'Đặt trước', unit: 'won'
+    },
+    th: {
+      btnBook: 'จองและชำระเงิน', btnFree: 'จองฟรี', btnPay: 'ชำระแพ็กเกจล่วงหน้า',
+      barTitle: 'การจองล่วงหน้า · การชำระล่วงหน้า',
+      barDesc: 'การตรวจปกติจองฟรีโดยไม่มีเงินมัดจำ ส่วนแพ็กเกจตรวจสุขภาพและการรักษาชำระล่วงหน้าได้ และยอดที่ชำระจะหักจากค่าบริการทั้งหมดเมื่อเข้ารับบริการ',
+      barFreeTag: 'ฟรี', barFree: 'ตรวจปกติ · ไม่มีเงินมัดจำ · ชำระค่าตรวจที่คลินิก',
+      barPayTag: 'ชำระล่วงหน้า', barPay: 'แพ็กเกจตรวจ/รักษา · คืนเงิน 100% หรือเลื่อนนัดได้จนถึง 1 วันก่อน',
+      barLegal: 'นี่คือการนัดหมายเพื่อเข้ารับการตรวจหรือรักษาที่คลินิก ไม่ใช่การรักษาทางไกล ราคาที่แสดงเป็นราคาปกติของคลินิก ณ เดือนธันวาคม 2026',
+      eyebrow: 'Pre-reservation',
+      title: 'จองล่วงหน้า · ชำระล่วงหน้า',
+      sub: 'เลือกสินค้า แล้วดำเนินการผ่านการจองของ NAVER หรือโอนเงินเข้าบัญชีคลินิก การชำระล่วงหน้าทางบัญชีไม่มีค่าธรรมเนียม',
+      close: 'ปิด',
+      trackFreeK: 'ช่องทาง 1 · ฟรี', trackFreeT: 'จองตรวจปกติ', trackFreeD: 'ไม่มีเงินมัดจำ · ค่าตรวจ 5,000 วอน ชำระที่คลินิก',
+      trackPayK: 'ช่องทาง 2 · ชำระล่วงหน้า', trackPayT: 'แพ็กเกจตรวจ · รักษา', trackPayD: 'ชำระล่วงหน้า · หักจากค่าบริการทั้งหมดเมื่อเข้ารับบริการ',
+      selectLabel: 'เลือกสินค้า',
+      gFree: 'จองตรวจปกติ (ไม่มีเงินมัดจำ)', gCheck: 'ตรวจสุขภาพ', gInternal: 'อายุรกรรม · ตับอ่อนอักเสบ', gSkin: 'ผิวหนัง · หู · เลเซอร์',
+      priceLabel: 'ยอดชำระ', priceNote: 'หักจากค่าบริการทั้งหมดเมื่อเข้ารับบริการ',
+      priceNoteFree: 'ไม่มีเงินมัดจำ ค่าตรวจ 5,000 วอนชำระเมื่อเข้ารับบริการ',
+      freePrice: 'ไม่มีเงินมัดจำ',
+      m1k: 'วิธีที่ 1', m1t: 'NAVER Booking · ชำระด้วยบัตรหรือ NAVER Pay', m1d: 'เลือกวันและเวลาใน NAVER Booking แล้วชำระล่วงหน้าด้วย NAVER Pay หรือบัตรเครดิต/เดบิตได้ทันที ไม่จำเป็นต้องเป็นสมาชิก NAVER Pay',
+      m1btn: 'ไปที่ NAVER Booking',
+      bankAmt: 'ยอดโอน', bankMemo: 'บันทึกการโอน',
+      m2k: 'วิธีที่ 2', m2t: 'ชำระล่วงหน้าทางบัญชีคลินิก (ไม่มีค่าธรรมเนียม)',
+      m2d: 'โอนยอดสินค้าเข้าบัญชีด้านล่างและส่งรายละเอียดการจองมาให้เรา โปรดใช้ชื่อผู้ปกครองเป็นชื่อผู้โอน',
+      bank: 'ธนาคาร NH Nonghyup', holderLabel: 'ชื่อบัญชี', holder: 'Kerby Animal Hospital (อัน จองกึน)',
+      copyAcct: 'คัดลอกเลขบัญชี', copiedAcct: 'คัดลอกเลขบัญชีแล้ว',
+      m3k: 'วิธีที่ 3', m3t: 'ส่งรายละเอียดการจอง',
+      m3d: 'กรอกชื่อผู้ปกครองและข้อมูลของสัตว์ แล้วส่งทาง KakaoTalk หรือโทรหาเราเพื่อยืนยันการจอง',
+      fName: 'ชื่อผู้ปกครอง', fPet: 'ชื่อสัตว์เลี้ยง', fWeight: 'น้ำหนัก (กก.)', fDate: 'วันที่ต้องการ', fTime: 'เวลาที่ต้องการ',
+      btnKakao: 'ส่งรายละเอียดการจองทาง KakaoTalk', btnCall: 'โทร 02-545-8952', btnCopyBooking: 'คัดลอกรายละเอียดการจอง',
+      toastCopied: 'คัดลอกแล้ว', toastBooking: 'คัดลอกรายละเอียดการจองแล้ว วางในช่อง KakaoTalk ได้เลย',
+      toastCopyFail: 'คัดลอกไม่สำเร็จ โปรดกดข้อความค้างไว้เพื่อคัดลอกเอง',
+      needFields: 'โปรดกรอกชื่อผู้ปกครองและชื่อสัตว์เลี้ยง',
+      legalTitle: 'การคืนเงิน · การเลื่อนนัด และข้อควรทราบ',
+      leg1: 'การจองตรวจปกติไม่มีค่าใช้จ่ายและไม่มีเงินมัดจำ',
+      leg2: 'แพ็กเกจตรวจสุขภาพ · รักษาที่ชำระล่วงหน้าจะหักจากค่าบริการทั้งหมดเมื่อเข้ารับบริการ',
+      leg3: 'คืนเงิน 100% และเลื่อนนัดได้จนถึง 1 วันก่อนเข้ารับบริการ',
+      leg4: 'นี่ไม่ใช่การรักษาทางไกล แต่เป็นการจองล่วงหน้าเพื่อเข้ารับการตรวจ · รักษาที่คลินิก',
+      leg5: 'ราคาที่แสดงเป็นราคาปกติของคลินิก ณ เดือนธันวาคม 2026 หากสภาพของสัตว์ต้องตรวจหรือมีค่าใช้จ่ายเพิ่ม เราแจ้งก่อนดำเนินการ',
+      sumTitle: '[Kerby Animal Hospital · จองล่วงหน้า]',
+      lProduct: 'สินค้า', lGuardian: 'ผู้ปกครอง', lPet: 'สัตว์เลี้ยง', lWhen: 'วันเวลา', lPay: 'การชำระ',
+      lPayBank: 'ชำระล่วงหน้าทางบัญชีคลินิก', payVisit: 'ชำระเมื่อเข้ารับบริการ', none: 'ยังไม่กรอก',
+      rowBtn: 'จองล่วงหน้า', unit: 'วอน'
     }
   };
 
@@ -420,33 +463,33 @@
       es: ['Reserva de consulta (sin depósito)'],
       fr: ['Réservation de consultation (sans acompte)'],
       ru: ['Запись на приём (без предоплаты)'],
-      vi: ['Đặt lịch khám thường (không đặt cọc)'] } },
+      vi: ['Đặt lịch khám thường (không đặt cọc)'], th: ['จองตรวจปกติ (ไม่มีเงินมัดจำ)'] } },
 
     { key: 'check-basic', group: 'check', price: 90000, n: {
       ko: ['일반 건강검진'], en: ['Basic screening'], ja: ['一般健康診断'], zh: ['一般健康体检'], 'zh-tw': ['一般健康檢查'],
-      es: ['Chequeo básico'], fr: ['Bilan de base'], ru: ['Базовый осмотр'], vi: ['Khám sức khoẻ cơ bản'] } },
+      es: ['Chequeo básico'], fr: ['Bilan de base'], ru: ['Базовый осмотр'], vi: ['Khám sức khoẻ cơ bản'], th: ['ตรวจสุขภาพพื้นฐาน'] } },
     { key: 'check-std', group: 'check', price: 132000, n: {
       ko: ['스탠다드 건강검진'], en: ['Standard screening'], ja: ['スタンダード健康診断'], zh: ['标准健康体检'], 'zh-tw': ['標準健康檢查'],
-      es: ['Chequeo estándar'], fr: ['Bilan standard'], ru: ['Стандартный осмотр'], vi: ['Khám tiêu chuẩn'] } },
+      es: ['Chequeo estándar'], fr: ['Bilan standard'], ru: ['Стандартный осмотр'], vi: ['Khám tiêu chuẩn'], th: ['ตรวจสุขภาพมาตรฐาน'] } },
     { key: 'check-prem', group: 'check', price: 179000, n: {
       ko: ['프리미엄 건강검진'], en: ['Premium screening'], ja: ['プレミアム健康診断'], zh: ['高级健康体检'], 'zh-tw': ['高階健康檢查'],
-      es: ['Chequeo premium'], fr: ['Bilan premium'], ru: ['Премиальный осмотр'], vi: ['Khám cao cấp'] } },
+      es: ['Chequeo premium'], fr: ['Bilan premium'], ru: ['Премиальный осмотр'], vi: ['Khám cao cấp'], th: ['ตรวจสุขภาพพรีเมียม'] } },
     { key: 'check-adv-basic', group: 'check', price: 219000, n: {
       ko: ['일반 정밀 건강검진'], en: ['Advanced basic screening'], ja: ['一般 精密健康診断'], zh: ['一般精密健康体检'], 'zh-tw': ['一般精密健康檢查'],
-      es: ['Chequeo avanzado básico'], fr: ['Bilan avancé de base'], ru: ['Расширенный базовый осмотр'], vi: ['Khám chuyên sâu cơ bản'] } },
+      es: ['Chequeo avanzado básico'], fr: ['Bilan avancé de base'], ru: ['Расширенный базовый осмотр'], vi: ['Khám chuyên sâu cơ bản'], th: ['ตรวจสุขภาพละเอียดพื้นฐาน'] } },
     { key: 'check-adv-std', group: 'check', price: 279000, n: {
       ko: ['스탠다드 정밀 건강검진'], en: ['Advanced standard screening'], ja: ['スタンダード 精密健康診断'], zh: ['标准精密健康体检'], 'zh-tw': ['標準精密健康檢查'],
-      es: ['Chequeo avanzado estándar'], fr: ['Bilan avancé standard'], ru: ['Расширенный стандартный осмотр'], vi: ['Khám chuyên sâu tiêu chuẩn'] } },
+      es: ['Chequeo avanzado estándar'], fr: ['Bilan avancé standard'], ru: ['Расширенный стандартный осмотр'], vi: ['Khám chuyên sâu tiêu chuẩn'], th: ['ตรวจสุขภาพละเอียดมาตรฐาน'] } },
     { key: 'check-adv-prem', group: 'check', price: 359000, n: {
       ko: ['프리미엄 정밀 건강검진'], en: ['Advanced premium screening'], ja: ['プレミアム 精密健康診断'], zh: ['高级精密健康体检'], 'zh-tw': ['高階精密健康檢查'],
-      es: ['Chequeo avanzado premium'], fr: ['Bilan avancé premium'], ru: ['Расширенный премиальный осмотр'], vi: ['Khám chuyên sâu cao cấp'] } },
+      es: ['Chequeo avanzado premium'], fr: ['Bilan avancé premium'], ru: ['Расширенный премиальный осмотр'], vi: ['Khám chuyên sâu cao cấp'], th: ['ตรวจสุขภาพละเอียดพรีเมียม'] } },
 
     { key: 'pancreas', group: 'internal', price: 249000, n: {
       ko: ['췌장염 치료 패키지'], en: ['Pancreatitis care package'], ja: ['膵炎治療パッケージ'], zh: ['胰腺炎治疗套餐'], 'zh-tw': ['胰腺炎治療套餐'],
-      es: ['Paquete de tratamiento de pancreatitis'], fr: ['Forfait traitement pancréatite'], ru: ['Пакет лечения панкреатита'], vi: ['Gói điều trị viêm tuỵ'] } },
+      es: ['Paquete de tratamiento de pancreatitis'], fr: ['Forfait traitement pancréatite'], ru: ['Пакет лечения панкреатита'], vi: ['Gói điều trị viêm tuỵ'], th: ['แพ็กเกจรักษาตับอ่อนอักเสบ'] } },
     { key: 'pancreas-prem', group: 'internal', price: 599000, n: {
       ko: ['췌장염 프리미엄 패키지'], en: ['Pancreatitis premium package'], ja: ['膵炎プレミアムパッケージ'], zh: ['胰腺炎高级套餐'], 'zh-tw': ['胰腺炎高級套餐'],
-      es: ['Paquete premium de pancreatitis'], fr: ['Forfait premium pancréatite'], ru: ['Премиальный пакет при панкреатите'], vi: ['Gói cao cấp viêm tuỵ'] } },
+      es: ['Paquete premium de pancreatitis'], fr: ['Forfait premium pancréatite'], ru: ['Премиальный пакет при панкреатите'], vi: ['Gói cao cấp viêm tuỵ'], th: ['แพ็กเกจตับอ่อนอักเสบพรีเมียม'] } },
   ];
 
   var GROUP_ORDER = [
