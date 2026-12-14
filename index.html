@@ -703,6 +703,11 @@
     .mobile-bar .btn{flex:1;padding:13px 10px;font-size:13.5px}
     body{padding-bottom:72px}
   }
+  /* 아주 좁은 화면(320~360px): 10개국어가 한 줄에 계속 들어가도록 항목 폭·여백을 줄임 */
+  @media (max-width:360px){
+    .lang-switch{padding:0 14px;font-size:10px;letter-spacing:.06em}
+    .lang-switch a,.lang-switch .on{min-width:26px;min-height:36px}
+  }
   @media (prefers-reduced-motion:reduce){
     html{scroll-behavior:auto}
     *{transition:none!important;animation:none!important}
