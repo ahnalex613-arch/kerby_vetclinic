@@ -307,6 +307,7 @@
     font-family:var(--sans);font-size:16.5px;line-height:1.9;
     letter-spacing:-.012em;font-weight:400;
     -webkit-font-smoothing:antialiased;
+    word-break:keep-all;overflow-wrap:break-word;
   }
   img{max-width:100%;display:block}
   a{color:inherit;text-decoration:none}
@@ -389,11 +390,13 @@
     margin-top:26px;font-family:var(--serif);font-size:clamp(15px,1.5vw,18px);
     letter-spacing:.14em;color:var(--ink-2);
   }
-  .hero-lead{margin:22px auto 0;max-width:560px;font-size:15.5px;line-height:1.95;color:var(--ink-2)}
+  .hero-lead{margin:22px auto 0;max-width:620px;font-size:15.5px;line-height:1.95;color:var(--ink-2)}
   .hero-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:38px}
   .hero-facts{
     position:relative;z-index:2;width:100%;align-self:end;
-    border-top:1px solid rgba(211,197,177,.55);
+    border-top:1px solid rgba(211,197,177,.5);
+    background:linear-gradient(180deg,rgba(251,247,240,.55) 0%,rgba(251,247,240,.94) 45%,rgba(251,247,240,.98) 100%);
+    -webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px);
   }
   .hero-facts ul{
     max-width:var(--wrap);margin:0 auto;padding:0 36px;display:grid;
@@ -424,7 +427,7 @@
   .sec-head--left .sec-label::before{display:none}
 
   /* ---------- quote / intro ---------- */
-  .intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(40px,6vw,96px);align-items:start}
+  .intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(40px,6vw,96px);align-items:center}
   .intro-quote{font-family:var(--serif);font-size:clamp(23px,2.6vw,31px);line-height:1.7;font-weight:300}
   .intro-quote span{color:var(--ink-3)}
   .intro-body p{color:var(--ink-2);font-size:15.5px}
@@ -558,6 +561,8 @@
     transition:color .2s;
   }
   .faq summary::-webkit-details-marker{display:none}
+  .faq summary::marker{content:""}
+  .faq summary{list-style:none}
   .faq summary::after{
     content:"";position:absolute;right:8px;top:50%;width:11px;height:11px;
     margin-top:-6px;border-right:1px solid var(--ink-2);border-bottom:1px solid var(--ink-2);
@@ -906,12 +911,6 @@
       </div>
     </div>
   </section>
-
-  <!-- ===== SPACE PHOTO BAND ===== -->
-  <figure class="band-photo">
-    <img src="assets/img/space.jpg" alt="커비동물병원 진료실과 복도 — 유리로 나뉜 공간" width="1400" height="933" loading="lazy" decoding="async">
-    <figcaption>유리로 나뉜 진료실 — 다른 아이와 마주치지 않고 진료합니다</figcaption>
-  </figure>
 
   <!-- ===== EQUIPMENT ===== -->
   <section class="section" id="equipment" aria-labelledby="equipment-title">
