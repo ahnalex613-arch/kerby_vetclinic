@@ -2,7 +2,15 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>mobile preview</title>
+<script>
+  // iframe 에 캐시버스터를 붙여 항상 최신 배포를 불러온다
+  window.addEventListener('DOMContentLoaded', function () {
+    var v = (location.search || '').replace(/^\?/, '') || String(Date.now());
+    document.getElementById('f').src = './?v=' + v;
+  });
+</script>
 <style>
   html,body{margin:0;padding:0;background:#ddd}
   body{display:flex;justify-content:center}
@@ -11,6 +19,6 @@
 </style>
 </head>
 <body>
-<div class="frame"><iframe src="./" title="mobile preview" loading="eager"></iframe></div>
+<div class="frame"><iframe id="f" src="./" title="mobile preview" loading="eager"></iframe></div>
 </body>
 </html>
