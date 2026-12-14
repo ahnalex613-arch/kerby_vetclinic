@@ -1,7 +1,8 @@
 /* =====================================================================
    커비동물병원 · 사전예약 & 사전결제 모달/드로어 (9개 언어 공용)
    - 상품을 고르면 금액이 자동 반영됩니다.
-   - 방법 1: 네이버 예약(네이버페이)  ·  방법 2: 병원 계좌 직접 사전결제(수수료 0원)
+   - 방법 1: 네이버 예약(네이버페이·신용/체크카드 선결제)  ·  방법 2: 병원 계좌 직접 사전결제(수수료 0원)
+   - 상품은 건강검진 6종 + 췌장염 패키지 2종, 8개를 카드 그리드로 접지 않고 한 번에 보여줍니다.
    - 방법 3: 보호자·반려동물·희망 일시를 적어 카카오톡/전화로 예약 확정
    ===================================================================== */
 (function () {
@@ -34,8 +35,9 @@
       priceLabel: '결제 금액', priceNote: '내원 시 진료비 전액에 적용됩니다.',
       priceNoteFree: '예약금은 없습니다. 진찰료 5,000원은 내원 시 결제합니다.',
       freePrice: '예약금 0원',
-      m1k: '방법 1', m1t: '네이버 예약 · 네이버페이', m1d: '네이버 예약에서 날짜와 시간을 바로 선택할 수 있습니다.',
+      m1k: '방법 1', m1t: '네이버 예약 · 카드/네이버페이 선결제', m1d: '네이버 예약에서 날짜와 시간을 고르고, 네이버페이는 물론 신용·체크카드로도 그 자리에서 선결제할 수 있습니다. 네이버페이 회원이 아니어도 됩니다.',
       m1btn: '네이버 예약 바로가기',
+      bankAmt: '입금 금액', bankMemo: '입금 메모',
       m2k: '방법 2', m2t: '병원 계좌로 직접 사전결제 (수수료 0원)',
       m2d: '아래 계좌로 상품 금액을 입금하고 예약 내용을 보내주세요. 입금자명은 보호자 성함으로 부탁드립니다.',
       bank: 'NH농협은행', holderLabel: '예금주', holder: '커비동물병원(안정근)',
@@ -76,8 +78,9 @@
       priceLabel: 'Amount', priceNote: 'Applied in full to your visit bill.',
       priceNoteFree: 'There is no deposit. The 5,000 KRW consultation fee is paid at the clinic.',
       freePrice: 'No deposit',
-      m1k: 'Option 1', m1t: 'NAVER Booking · NAVER Pay', m1d: 'Pick a date and time directly in NAVER Booking.',
+      m1k: 'Option 1', m1t: 'NAVER Booking · card or NAVER Pay checkout', m1d: 'Pick a date and time in NAVER Booking, then pay in advance with NAVER Pay or any credit or debit card. You do not need a NAVER Pay account.',
       m1btn: 'Open NAVER Booking',
+      bankAmt: 'Amount to transfer', bankMemo: 'Transfer memo',
       m2k: 'Option 2', m2t: 'Pay the clinic directly by bank transfer (no fee)',
       m2d: 'Transfer the amount to the account below and send us your booking details. Please use the guardian\'s name as the sender.',
       bank: 'NH Nonghyup Bank', holderLabel: 'Account holder', holder: 'Kerby Animal Hospital (Ahn Jeonggeun)',
@@ -118,8 +121,9 @@
       priceLabel: 'お支払い金額', priceNote: '来院時の診療費全額に充当されます。',
       priceNoteFree: '予約金はありません。診察料5,000ウォンは来院時にお支払いください。',
       freePrice: '予約金0ウォン',
-      m1k: '方法1', m1t: 'NAVER予約・NAVERペイ', m1d: 'NAVER予約で日時をそのまま選べます。',
+      m1k: '方法1', m1t: 'NAVER予約・カード／NAVERペイ前払い', m1d: 'NAVER予約で日時を選び、NAVERペイはもちろん、クレジットカード・デビットカードでもそのまま事前決済できます。NAVERペイ会員でなくてもかまいません。',
       m1btn: 'NAVER予約を開く',
+      bankAmt: '振込金額', bankMemo: '振込メモ',
       m2k: '方法2', m2t: '医院口座へ直接お振込み（手数料0ウォン）',
       m2d: '下記口座へ金額をお振込みのうえ、予約内容をお送りください。振込名義は保護者さまのお名前でお願いします。',
       bank: 'NH農協銀行', holderLabel: '口座名義', holder: '커비동물병원（アン・ジョングン）',
@@ -160,8 +164,9 @@
       priceLabel: '支付金额', priceNote: '来院时全额抵扣诊疗费。',
       priceNoteFree: '无需预约金。诊察费5,000韩元请于来院时支付。',
       freePrice: '预约金0韩元',
-      m1k: '方式1', m1t: 'NAVER预约 · NAVER Pay', m1d: '可在NAVER预约中直接选择日期和时间。',
+      m1k: '方式1', m1t: 'NAVER预约 · 银行卡/NAVER Pay 预付', m1d: '在NAVER预约中选择日期和时间，可用NAVER Pay，也可直接用信用卡、借记卡预付，无需NAVER Pay会员。',
       m1btn: '打开NAVER预约',
+      bankAmt: '转账金额', bankMemo: '转账备注',
       m2k: '方式2', m2t: '直接向医院账户预付（手续费0韩元）',
       m2d: '请将金额转入下方账户，并把预约内容发给我们。汇款人请填写监护人姓名。',
       bank: 'NH农协银行', holderLabel: '户名', holder: '커비동물병원（安贞根）',
@@ -202,8 +207,9 @@
       priceLabel: '支付金額', priceNote: '來院時全額折抵診療費。',
       priceNoteFree: '無需預約金。診察費5,000韓元請於來院時支付。',
       freePrice: '預約金0韓元',
-      m1k: '方式1', m1t: 'NAVER預約 · NAVER Pay', m1d: '可在NAVER預約中直接選擇日期與時間。',
+      m1k: '方式1', m1t: 'NAVER預約 · 信用卡/NAVER Pay 預付', m1d: '在NAVER預約中選擇日期與時間，可用NAVER Pay，也可直接以信用卡、金融卡預付，無需NAVER Pay會員。',
       m1btn: '開啟NAVER預約',
+      bankAmt: '匯款金額', bankMemo: '匯款備註',
       m2k: '方式2', m2t: '直接向醫院帳戶預付（手續費0韓元）',
       m2d: '請將款項匯入下方帳戶，並把預約內容傳給我們。匯款人請填寫監護人姓名。',
       bank: 'NH農協銀行', holderLabel: '戶名', holder: '커비동물병원（安貞根）',
@@ -244,8 +250,9 @@
       priceLabel: 'Importe', priceNote: 'Se descuenta completo de la factura de la visita.',
       priceNoteFree: 'No hay depósito. La tarifa de consulta de 5.000 wones se paga en la clínica.',
       freePrice: 'Sin depósito',
-      m1k: 'Opción 1', m1t: 'Reserva NAVER · NAVER Pay', m1d: 'Elija fecha y hora directamente en la reserva de NAVER.',
+      m1k: 'Opción 1', m1t: 'Reserva NAVER · pago con tarjeta o NAVER Pay', m1d: 'Elija fecha y hora en la reserva de NAVER y pague por adelantado con NAVER Pay o con cualquier tarjeta de crédito o débito. No hace falta tener cuenta de NAVER Pay.',
       m1btn: 'Abrir la reserva de NAVER',
+      bankAmt: 'Importe a transferir', bankMemo: 'Concepto de la transferencia',
       m2k: 'Opción 2', m2t: 'Pago directo a la cuenta de la clínica (sin comisión)',
       m2d: 'Transfiera el importe a la cuenta de abajo y envíenos los datos de la reserva. Indique el nombre del tutor como remitente.',
       bank: 'NH Nonghyup Bank', holderLabel: 'Titular', holder: 'Kerby Animal Hospital (Ahn Jeonggeun)',
@@ -286,8 +293,9 @@
       priceLabel: 'Montant', priceNote: 'Déduit en totalité de la facture de la visite.',
       priceNoteFree: 'Aucun acompte. Les 5 000 wons d\'honoraires se règlent sur place.',
       freePrice: 'Sans acompte',
-      m1k: 'Option 1', m1t: 'Réservation NAVER · NAVER Pay', m1d: 'Choisissez directement la date et l\'heure dans la réservation NAVER.',
+      m1k: 'Option 1', m1t: 'Réservation NAVER · carte bancaire ou NAVER Pay', m1d: 'Choisissez la date et l\'heure dans la réservation NAVER, puis payez d\'avance avec NAVER Pay ou par carte bancaire (crédit ou débit). Aucun compte NAVER Pay n\'est nécessaire.',
       m1btn: 'Ouvrir la réservation NAVER',
+      bankAmt: 'Montant à virer', bankMemo: 'Libellé du virement',
       m2k: 'Option 2', m2t: 'Paiement direct sur le compte de la clinique (sans frais)',
       m2d: 'Virez le montant sur le compte ci-dessous et envoyez-nous les détails de la réservation. Indiquez le nom du propriétaire comme donneur d\'ordre.',
       bank: 'NH Nonghyup Bank', holderLabel: 'Titulaire', holder: 'Kerby Animal Hospital (Ahn Jeonggeun)',
@@ -328,8 +336,9 @@
       priceLabel: 'Сумма', priceNote: 'Полностью вычитается из счёта за визит.',
       priceNoteFree: 'Предоплата не нужна. Приём 5 000 вон оплачивается в клинике.',
       freePrice: 'Без предоплаты',
-      m1k: 'Способ 1', m1t: 'Запись NAVER · NAVER Pay', m1d: 'Дату и время можно выбрать прямо в записи NAVER.',
+      m1k: 'Способ 1', m1t: 'Запись NAVER · оплата картой или NAVER Pay', m1d: 'Выберите дату и время в записи NAVER и оплатите заранее через NAVER Pay или любой кредитной либо дебетовой картой. Аккаунт NAVER Pay не требуется.',
       m1btn: 'Открыть запись NAVER',
+      bankAmt: 'Сумма перевода', bankMemo: 'Назначение платежа',
       m2k: 'Способ 2', m2t: 'Оплата напрямую на счёт клиники (без комиссии)',
       m2d: 'Переведите сумму на счёт ниже и пришлите нам данные записи. В назначении платежа укажите имя владельца.',
       bank: 'NH Nonghyup Bank (농협은행)', holderLabel: 'Владелец счёта', holder: 'Kerby Animal Hospital (안정근)',
@@ -370,8 +379,9 @@
       priceLabel: 'Số tiền', priceNote: 'Được trừ toàn bộ vào hoá đơn khi đến khám.',
       priceNoteFree: 'Không cần đặt cọc. Phí khám 5.000 won trả tại phòng khám.',
       freePrice: 'Không đặt cọc',
-      m1k: 'Cách 1', m1t: 'Đặt lịch NAVER · NAVER Pay', m1d: 'Chọn trực tiếp ngày và giờ trong đặt lịch NAVER.',
+      m1k: 'Cách 1', m1t: 'Đặt lịch NAVER · thanh toán bằng thẻ hoặc NAVER Pay', m1d: 'Chọn ngày và giờ trong đặt lịch NAVER rồi thanh toán trước bằng NAVER Pay hoặc thẻ tín dụng, thẻ ghi nợ. Không cần tài khoản NAVER Pay.',
       m1btn: 'Mở đặt lịch NAVER',
+      bankAmt: 'Số tiền chuyển khoản', bankMemo: 'Nội dung chuyển khoản',
       m2k: 'Cách 2', m2t: 'Trả trực tiếp vào tài khoản phòng khám (không phí)',
       m2d: 'Chuyển số tiền vào tài khoản bên dưới và gửi cho chúng tôi nội dung đặt lịch. Vui lòng ghi tên người giám hộ là người chuyển tiền.',
       bank: 'Ngân hàng NH Nonghyup', holderLabel: 'Chủ tài khoản', holder: 'Kerby Animal Hospital (Ahn Jeonggeun)',
@@ -430,9 +440,6 @@
     { key: 'check-adv-prem', group: 'check', price: 359000, n: {
       ko: ['프리미엄 정밀 건강검진'], en: ['Advanced premium screening'], ja: ['プレミアム 精密健康診断'], zh: ['高级精密健康体检'], 'zh-tw': ['高階精密健康檢查'],
       es: ['Chequeo avanzado premium'], fr: ['Bilan avancé premium'], ru: ['Расширенный премиальный осмотр'], vi: ['Khám chuyên sâu cao cấp'] } },
-    { key: 'check-senior', group: 'check', price: 419000, n: {
-      ko: ['노령견특화 건강검진'], en: ['Senior-dog focused screening'], ja: ['高齢犬重点健康診断'], zh: ['老年犬重点健康体检'], 'zh-tw': ['高齡犬重點健康檢查'],
-      es: ['Chequeo centrado en perros mayores'], fr: ['Bilan ciblé chien âgé'], ru: ['Осмотр для пожилых собак'], vi: ['Khám dành cho chó lớn tuổi'] } },
 
     { key: 'pancreas', group: 'internal', price: 249000, n: {
       ko: ['췌장염 치료 패키지'], en: ['Pancreatitis care package'], ja: ['膵炎治療パッケージ'], zh: ['胰腺炎治疗套餐'], 'zh-tw': ['胰腺炎治療套餐'],
@@ -440,49 +447,6 @@
     { key: 'pancreas-prem', group: 'internal', price: 599000, n: {
       ko: ['췌장염 프리미엄 패키지'], en: ['Pancreatitis premium package'], ja: ['膵炎プレミアムパッケージ'], zh: ['胰腺炎高级套餐'], 'zh-tw': ['胰腺炎高級套餐'],
       es: ['Paquete premium de pancreatitis'], fr: ['Forfait premium pancréatite'], ru: ['Премиальный пакет при панкреатите'], vi: ['Gói cao cấp viêm tuỵ'] } },
-
-    { key: 'ear-first', group: 'skin', price: 150000, n: {
-      ko: ['무마취 귀 염증 초진치료', '무마취 귀 염증 치료(초진)'],
-      en: ['Awake ear inflammation, first visit', 'Ear inflammation treatment, awake (first visit)'],
-      ja: ['麻酔なし耳炎症 初診治療', '麻酔なし耳炎症治療（初診）'],
-      zh: ['无麻醉耳炎初诊治疗', '无麻醉耳部炎症治疗（初诊）'],
-      'zh-tw': ['無麻醉耳炎初診治療', '無麻醉耳部發炎治療（初診）'],
-      es: ['Otitis sin anestesia, primera visita', 'Otitis sin anestesia (primera visita)'],
-      fr: ['Otite sans anesthésie, première visite', 'Otite sans anesthésie (première visite)'],
-      ru: ['Отит без наркоза, первый приём', 'Лечение воспаления уха без наркоза (первичный приём)'],
-      vi: ['Viêm tai không gây mê, lần đầu', 'Điều trị viêm tai không gây mê (lần đầu)'] } },
-    { key: 'ear-follow', group: 'skin', price: 100000, n: {
-      ko: ['무마취 귀 염증 재진치료(초진 후)', '무마취 귀 염증 치료(재진)'],
-      en: ['Awake ear inflammation, follow-up (after first visit)', 'Ear inflammation treatment, awake (follow-up)'],
-      ja: ['麻酔なし耳炎症 再診治療（初診後）', '麻酔なし耳炎症治療（再診）'],
-      zh: ['无麻醉耳炎复诊治疗（初诊后）', '无麻醉耳部炎症治疗（复诊）'],
-      'zh-tw': ['無麻醉耳炎複診治療（初診後）', '無麻醉耳部發炎治療（複診）'],
-      es: ['Otitis sin anestesia, revisión (tras la primera)', 'Otitis sin anestesia (revisión)'],
-      fr: ['Otite sans anesthésie, suivi (après la première)', 'Otite sans anesthésie (suivi)'],
-      ru: ['Отит без наркоза, повторный приём (после первого)', 'Лечение воспаления уха без наркоза (повторный приём)'],
-      vi: ['Viêm tai không gây mê, tái khám (sau lần đầu)', 'Điều trị viêm tai không gây mê (tái khám)'] } },
-    { key: 'laser-5', group: 'skin', price: 140000, n: {
-      ko: ['레이저 조사 치료 5회'], en: ['Laser therapy, 5 sessions'], ja: ['レーザー照射治療 5回'], zh: ['激光照射治疗 5次'], 'zh-tw': ['雷射照射治療 5次'],
-      es: ['Láser, 5 sesiones'], fr: ['Laser, 5 séances'], ru: ['Лазерная терапия, 5 сеансов'], vi: ['Laser, 5 lần'] } },
-    { key: 'laser-atopy', group: 'skin', price: 1250000, n: {
-      ko: ['새살 아토피 레이저 치료 패키지 5회'], en: ['Atopy laser package, 5 sessions'], ja: ['アトピーレーザーパッケージ 5回'],
-      zh: ['异位性皮炎激光套餐5次'], 'zh-tw': ['異位性皮膚炎雷射套餐5次'], es: ['Paquete láser para atopia, 5 sesiones'],
-      fr: ['Forfait laser atopie, 5 séances'], ru: ['Лазерный курс при атопии, 5 сеансов'], vi: ['Gói laser viêm da dị ứng, 5 lần'] } },
-    { key: 'laser-hairloss', group: 'skin', price: 2000000, n: {
-      ko: ['뿜뿜 탈모 레이저 치료 패키지 5회'], en: ['Hair-loss laser package, 5 sessions'], ja: ['脱毛レーザーパッケージ 5回'],
-      zh: ['脱毛激光套餐5次'], 'zh-tw': ['脫毛雷射套餐5次'], es: ['Paquete láser antialopecia, 5 sesiones'],
-      fr: ['Forfait laser alopécie, 5 séances'], ru: ['Лазерный курс при алопеции, 5 сеансов'], vi: ['Gói laser rụng lông, 5 lần'] } },
-    { key: 'laser-fungal', group: 'skin', price: 990000, n: {
-      ko: ['뽀송 곰팡이 레이저 치료 6회'], en: ['Fungal laser therapy, 6 sessions'], ja: ['カビ性皮膚炎レーザー治療 6回'],
-      zh: ['真菌性皮肤病激光治疗6次'], 'zh-tw': ['黴菌性皮膚炎雷射治療6次'], es: ['Láser para dermatitis fúngica, 6 sesiones'],
-      fr: ['Laser dermatite fongique, 6 séances'], ru: ['Лазер при грибковом дерматите, 6 сеансов'], vi: ['Laser viêm da nấm, 6 lần'] } },
-    { key: 'infrared-5', group: 'skin', price: 30000, n: {
-      ko: ['적외선 조사 치료 5회'], en: ['Infrared therapy, 5 sessions'], ja: ['赤外線照射治療 5回'], zh: ['红外线照射治疗 5次'], 'zh-tw': ['紅外線照射治療 5次'],
-      es: ['Infrarrojo, 5 sesiones'], fr: ['Infrarouge, 5 séances'], ru: ['Инфракрасная терапия, 5 сеансов'], vi: ['Chiếu hồng ngoại, 5 lần'] } },
-    { key: 'scaling', group: 'skin', price: 330000, n: {
-      ko: ['[결합] 무마취 스케일링'], en: ['[Combined] Awake scaling'], ja: ['［併用］麻酔なしスケーリング'],
-      zh: ['［合并］无麻醉洁牙'], 'zh-tw': ['［合併］無麻醉洗牙'], es: ['[Combinado] Limpieza dental sin anestesia'],
-      fr: ['[Combiné] Détartrage sans anesthésie'], ru: ['[Комплекс] Чистка зубов без наркоза'], vi: ['[Kết hợp] Lấy cao răng không gây mê'] } }
   ];
 
   var GROUP_ORDER = [
@@ -536,21 +500,33 @@
      상태
      ------------------------------------------------------------------ */
   var cur = PRODUCTS[1];        /* 기본값: 일반 건강검진 */
+  var lastPay = PRODUCTS[1];    /* 마지막으로 고른 사전결제 상품 (트랙 2 버튼이 기억) */
   var lastFocus = null;
   var els = {};
 
   /* ------------------------------------------------------------------
-     스타일 · 마크업
+     상품 선택 — 8개 상품을 접지 않고 카드 그리드로 한 번에 보여줍니다.
+     ------------------------------------------------------------------ */
+  function buildPicker() {
+    var html = GROUP_ORDER.map(function (g) {
+      var items = PRODUCTS.filter(function (p) { return p.group === g.id && p.price; });
+      if (!items.length) return '';
+      return '<p class="bk-grid__gh">' + esc(t(g.label)) + '</p>' +
+        items.map(function (p) {
+          return '<button type="button" class="bk-item" role="radio" aria-checked="false"' +
+                 ' tabindex="-1" data-p="' + p.key + '">' +
+                   '<span class="bk-item__nm">' + esc(pname(p)) + '</span>' +
+                   '<span class="bk-item__pr">' + money(p.price) + '</span>' +
+                 '</button>';
+        }).join('');
+    }).join('');
+    return '<div class="bk-grid" role="radiogroup" aria-labelledby="bk-pick-label">' + html + '</div>';
+  }
+
+  /* ------------------------------------------------------------------
+     마크업
      ------------------------------------------------------------------ */
   function buildOverlay() {
-    var groups = GROUP_ORDER.map(function (g) {
-      var opts = PRODUCTS.filter(function (p) { return p.group === g.id; })
-        .map(function (p) {
-          return '<option value="' + p.key + '">' + esc(pname(p)) +
-                 (p.price ? ' — ' + money(p.price) : '') + '</option>';
-        }).join('');
-      return opts ? '<optgroup label="' + esc(t(g.label)) + '">' + opts + '</optgroup>' : '';
-    }).join('');
 
     var html =
       '<div class="bk-modal" role="dialog" aria-modal="true" aria-labelledby="bk-title" aria-describedby="bk-sub">' +
@@ -573,8 +549,8 @@
           '</button>' +
         '</div>' +
         '<div class="bk-pick">' +
-          '<label class="bk-label" for="bk-product">' + esc(t('selectLabel')) + '</label>' +
-          '<select id="bk-product" class="bk-select">' + groups + '</select>' +
+          '<span class="bk-label" id="bk-pick-label">' + esc(t('selectLabel')) + '</span>' +
+          buildPicker() +
         '</div>' +
         '<div class="bk-summary">' +
           '<div class="bk-sum-l">' +
@@ -607,6 +583,12 @@
                 '<path d="M15 5H5a2 2 0 0 0-2 2v10"/></svg>' +
                 '<span>' + esc(t('copyAcct')) + '</span>' +
               '</button>' +
+            '</div>' +
+            '<div class="bk-transfer" id="bk-transfer">' +
+              '<div><span class="k">' + esc(t('bankAmt')) + '</span>' +
+                '<strong id="bk-amt"></strong></div>' +
+              '<div><span class="k">' + esc(t('bankMemo')) + '</span>' +
+                '<span class="v" id="bk-memo"></span></div>' +
             '</div>' +
           '</li>' +
           '<li class="bk-method">' +
@@ -658,7 +640,11 @@
 
     els.overlay = ov;
     els.modal = ov.querySelector('.bk-modal');
-    els.select = ov.querySelector('#bk-product');
+    els.grid = ov.querySelector('.bk-grid');
+    els.items = ov.querySelectorAll('.bk-item');
+    els.transfer = ov.querySelector('#bk-transfer');
+    els.amt = ov.querySelector('#bk-amt');
+    els.memo = ov.querySelector('#bk-memo');
     els.pname = ov.querySelector('#bk-pname');
     els.price = ov.querySelector('#bk-price');
     els.note = ov.querySelector('#bk-note');
@@ -708,10 +694,35 @@
      화면 갱신
      ------------------------------------------------------------------ */
   function sync() {
-    els.select.value = cur.key;
+    if (!els.overlay) return;
     els.pname.textContent = pname(cur);
     els.price.textContent = money(cur.price);
     els.note.textContent = cur.price ? t('priceNote') : t('priceNoteFree');
+
+    /* 8개 카드: 선택된 하나만 테두리 강조 + 키보드 탭 정지점 */
+    var anyOn = false;
+    Array.prototype.forEach.call(els.items, function (b) {
+      var on = b.getAttribute('data-p') === cur.key;
+      if (on) anyOn = true;
+      b.classList.toggle('is-on', on);
+      b.setAttribute('aria-checked', on ? 'true' : 'false');
+      b.tabIndex = on ? 0 : -1;
+    });
+    if (!anyOn && els.grid) {
+      var first = els.grid.querySelector('.bk-item');
+      if (first) first.tabIndex = 0;
+    }
+
+    /* 계좌이체 금액·메모 자동 연동 (무료 예약에서는 숨김) */
+    if (els.transfer) {
+      var free = !cur.price;
+      els.transfer.hidden = free;
+      if (!free) {
+        els.amt.textContent = money(cur.price);
+        els.memo.textContent = pname(cur);
+      }
+    }
+
     Array.prototype.forEach.call(els.tracks, function (b) {
       var isFree = b.getAttribute('data-track') === 'free';
       b.classList.toggle('is-on', isFree ? cur.price === 0 : cur.price > 0);
@@ -720,6 +731,7 @@
   function setProduct(p) {
     if (!p) return;
     cur = p;
+    if (p.price) lastPay = p;
     sync();
   }
   function findByKey(k) {
@@ -733,8 +745,7 @@
   function open(key) {
     if (!els.overlay) return;
     var p = findByKey(key);
-    cur = p || cur;
-    if (!p && cur.price === 0) cur = PRODUCTS[1];
+    cur = p || lastPay;
     sync();
     lastFocus = document.activeElement;
     els.overlay.classList.add('is-on');
@@ -845,14 +856,30 @@
 
     if (!els.overlay) return;
 
-    els.select.addEventListener('change', function () {
-      setProduct(findByKey(els.select.value));
+    els.grid.addEventListener('click', function (e) {
+      var item = e.target.closest ? e.target.closest('.bk-item') : null;
+      if (!item) return;
+      setProduct(findByKey(item.getAttribute('data-p')));
+    });
+
+    /* 카드 사이를 방향키로 옮겨 다니기 */
+    els.grid.addEventListener('keydown', function (e) {
+      var step = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key];
+      if (!step) return;
+      var list = Array.prototype.slice.call(els.items);
+      if (!list.length) return;
+      var i = list.indexOf(document.activeElement);
+      if (i < 0) i = 0;
+      var next = (i + step + list.length) % list.length;
+      e.preventDefault();
+      setProduct(findByKey(list[next].getAttribute('data-p')));
+      list[next].focus();
     });
 
     Array.prototype.forEach.call(els.tracks, function (b) {
       b.addEventListener('click', function () {
         var free = b.getAttribute('data-track') === 'free';
-        setProduct(free ? findByKey('general') : (cur.price ? cur : findByKey('check-basic')));
+        setProduct(free ? findByKey('general') : lastPay);
       });
     });
 

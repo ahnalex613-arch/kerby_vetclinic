@@ -102,22 +102,30 @@ body.bk-lock{overflow:hidden}
 .bk-track:hover{border-color:var(--navy-3)}
 .bk-track.is-on{background:#fff;border-color:var(--navy);box-shadow:inset 0 0 0 1px var(--navy)}
 
-/* ---------- 상품 선택 ---------- */
-.bk-pick{padding:20px 34px 0}
+/* ---------- 상품 선택: 8개 상품 카드 그리드 (접지 않고 한 번에) ---------- */
+.bk-pick{padding:18px 34px 0}
 .bk-label{
   display:block;font-family:var(--sans);font-size:10.5px;font-weight:700;letter-spacing:.14em;
-  text-transform:uppercase;color:var(--muted);margin-bottom:7px;
+  text-transform:uppercase;color:var(--muted);margin-bottom:8px;
 }
-.bk-select{
-  width:100%;appearance:none;-webkit-appearance:none;
-  font-family:var(--sans);font-size:15px;font-weight:600;color:var(--ink);
-  background:#fff url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%230d2a47' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat right 16px center;
-  background-size:12px auto;
-  border:1px solid var(--line);border-radius:2px;padding:13px 42px 13px 15px;cursor:pointer;
+.bk-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px 8px}
+.bk-grid__gh{
+  grid-column:1/-1;margin:4px 0 -1px;font-family:var(--sans);font-size:9px;font-weight:700;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--gold);
 }
-.bk-select:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 3px rgba(13,42,71,.08)}
-.bk-select optgroup{font-family:var(--sans);font-weight:700;color:var(--navy);font-size:13px}
-.bk-select option{font-weight:500;color:var(--ink);padding:6px 0}
+.bk-grid__gh:first-child{margin-top:0}
+.bk-item{
+  display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-width:0;
+  text-align:left;background:#fff;border:1px solid var(--line);border-radius:2px;
+  padding:9px 12px;cursor:pointer;font-family:var(--sans);transition:.16s;
+}
+.bk-item__nm{font-size:12.5px;font-weight:600;color:var(--ink);line-height:1.35;letter-spacing:-.01em}
+.bk-item__pr{font-size:12px;font-weight:700;color:var(--muted);letter-spacing:-.01em;font-variant-numeric:tabular-nums}
+.bk-item:hover{border-color:var(--navy-3);background:var(--wash)}
+.bk-item.is-on{background:#fff;border-color:var(--navy);box-shadow:inset 0 0 0 1px var(--navy)}
+.bk-item.is-on .bk-item__nm{color:var(--navy)}
+.bk-item.is-on .bk-item__pr{color:var(--gold)}
+.bk-item:focus-visible{outline:none;box-shadow:0 0 0 3px rgba(13,42,71,.16)}
 
 /* ---------- 금액 요약 ---------- */
 .bk-summary{
@@ -160,6 +168,19 @@ body.bk-lock{overflow:hidden}
 }
 .bk-copy:hover{background:var(--navy-2);border-color:var(--navy-2)}
 .bk-copy svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+/* ---------- 계좌이체 금액 · 메모 (선택한 상품과 자동 연동) ---------- */
+.bk-transfer{
+  display:flex;gap:22px;flex-wrap:wrap;margin:10px 0 0;
+  border-top:1px dashed var(--gold-soft);padding-top:10px;
+}
+.bk-transfer[hidden]{display:none}
+.bk-transfer .k{
+  display:block;font-family:var(--sans);font-size:9px;font-weight:700;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--muted);margin-bottom:2px;
+}
+.bk-transfer strong{font-family:var(--sans);font-size:15px;font-weight:700;color:var(--navy);letter-spacing:-.01em}
+.bk-transfer .v{display:block;font-size:12px;font-weight:600;color:var(--ink);line-height:1.5}
 
 /* ---------- 예약 확정 폼 ---------- */
 .bk-form{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
@@ -214,9 +235,17 @@ body.bk-lock{overflow:hidden}
 @media (max-width:760px){
   .bk-overlay{padding:0;align-items:flex-end}
   .bk-modal{max-width:100%;max-height:93vh;border-radius:10px 10px 0 0;transform:translateY(30px);overflow-y:auto;-webkit-overflow-scrolling:touch}
-  .bk-head{padding:24px 20px 0}
-  .bk-tracks{grid-template-columns:1fr;padding:18px 20px 0}
-  .bk-pick{padding:16px 20px 0}
+  .bk-head{padding:20px 20px 0}
+  .bk-head p.bk-sub{font-size:12px;line-height:1.6;margin-top:8px}
+  .bk-tracks{grid-template-columns:1fr;padding:14px 20px 0;gap:8px}
+  .bk-track{padding:10px 12px}
+  .bk-track strong{font-size:14px}
+  .bk-track .d{font-size:10.5px;margin-top:3px;line-height:1.45}
+  .bk-pick{padding:14px 20px 0}
+  .bk-grid{gap:6px 7px}
+  .bk-item{padding:7px 9px}
+  .bk-item__nm{font-size:11.5px;line-height:1.3}
+  .bk-item__pr{font-size:11px}
   .bk-summary{margin:14px 20px 0;padding:14px 16px}
   .bk-price{font-size:24px}
   .bk-methods{padding:18px 20px 0}
