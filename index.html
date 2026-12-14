@@ -640,14 +640,18 @@
     .header-inner{height:64px;gap:12px}
     .logo-text em{display:none}
     .header-tel{padding:9px 16px;font-size:12.5px;margin-left:auto}
-    .hero{min-height:clamp(520px,72vh,620px)}
-    .hero img.hero-bg{object-position:34% 62%}
-    .hero::after{
-      background:
-        radial-gradient(120% 62% at 50% 30%, rgba(251,247,240,.82) 0%, rgba(251,247,240,.5) 55%, rgba(251,247,240,.12) 100%),
-        linear-gradient(180deg, rgba(251,247,240,.5) 0%, rgba(251,247,240,.05) 30%, rgba(251,247,240,.55) 100%);
+    .hero{
+      display:flex;flex-direction:column;justify-content:flex-start;min-height:0;
+      background:var(--paper);padding-top:0;
     }
-    .hero-inner{padding:64px 22px 44px}
+    .hero img.hero-bg{position:static;width:100%;height:min(58vw,300px);object-fit:cover;object-position:50% 62%}
+    .hero::after{display:none}
+    .hero-inner{padding:38px 22px 34px}
+    .hero h1{font-size:clamp(26px,7.6vw,32px);line-height:1.55}
+    .hero-sub{margin-top:18px;font-size:14px}
+    .hero-lead{margin-top:16px;font-size:14.2px}
+    .hero-actions{margin-top:26px}
+    .hero-facts{background:var(--paper-2);border-top:1px solid var(--line)}
     .eyebrow{font-size:9.5px;letter-spacing:.2em;gap:10px;margin-bottom:22px}
     .eyebrow::before,.eyebrow::after{width:20px}
     .hero-lead{font-size:14.6px}
