@@ -626,9 +626,14 @@
     .page-hero-actions .btn{width:100%}
     .xref,.topic-links{grid-template-columns:1fr}
     .crumb{padding-top:18px}
-    .matrix{min-width:0}
-    .matrix thead th{font-size:10.5px;padding:8px 4px}
-    .matrix td{font-size:12px;padding:10px 4px}
+    /* 비교표는 모바일에서도 표 구조를 유지하고 가로 스크롤 */
+    .matrix{min-width:520px;table-layout:auto}
+    .matrix thead{display:table-header-group}
+    .matrix tbody tr{display:table-row;padding:0;border-bottom:0}
+    .matrix tbody th,.matrix tbody td{display:table-cell;width:auto;border-bottom:1px solid var(--line);padding:9px 4px}
+    .matrix thead th{font-size:10.5px;padding:8px 4px;white-space:normal}
+    .matrix tbody th{font-size:11.5px;padding-bottom:9px}
+    .matrix td{font-size:12px;padding:9px 4px}
   }
 
   /* ---------- 서브페이지 푸터 5열 ---------- */
