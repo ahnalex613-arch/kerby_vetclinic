@@ -596,11 +596,12 @@
 
   /* ---------- 표 안 작은 표기 ---------- */
   .tbl-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
-  .price-table td small.u{font-size:11px;color:var(--ink-3);display:block;margin-top:2px}
+  .price-table small.u{font-size:11px;color:var(--ink-3);display:block;margin-top:2px}
   .matrix{table-layout:fixed;min-width:620px}
   .matrix th[scope=row]{width:26%}
   .matrix td{text-align:center;font-size:13px;padding:12px 8px}
-  .matrix thead th{text-align:center;font-size:12px;line-height:1.5}
+  .matrix thead th{text-align:center;font-size:12px;line-height:1.5;white-space:nowrap}
+  .matrix thead th small.u{font-size:10.5px;margin-top:3px}
   .matrix thead th:first-child{text-align:left}
   .matrix .yes{color:var(--navy);font-weight:500}
   .matrix .no{color:#c9bcab}
