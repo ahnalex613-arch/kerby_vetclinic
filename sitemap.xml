@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://ahnalex613-arch.github.io/kerby_vetclinic/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://ahnalex613-arch.github.io/kerby_vetclinic/"/>
@@ -20,7 +20,7 @@
   </url>
   <url>
     <loc>https://ahnalex613-arch.github.io/kerby_vetclinic/en.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://ahnalex613-arch.github.io/kerby_vetclinic/"/>
@@ -37,7 +37,7 @@
   </url>
   <url>
     <loc>https://ahnalex613-arch.github.io/kerby_vetclinic/ja.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://ahnalex613-arch.github.io/kerby_vetclinic/"/>
@@ -54,7 +54,7 @@
   </url>
   <url>
     <loc>https://ahnalex613-arch.github.io/kerby_vetclinic/zh.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://ahnalex613-arch.github.io/kerby_vetclinic/"/>
@@ -71,7 +71,7 @@
   </url>
   <url>
     <loc>https://ahnalex613-arch.github.io/kerby_vetclinic/zh-tw.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://ahnalex613-arch.github.io/kerby_vetclinic/"/>
@@ -88,7 +88,7 @@
   </url>
   <url>
     <loc>https://ahnalex613-arch.github.io/kerby_vetclinic/es.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://ahnalex613-arch.github.io/kerby_vetclinic/"/>
@@ -105,7 +105,7 @@
   </url>
   <url>
     <loc>https://ahnalex613-arch.github.io/kerby_vetclinic/fr.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://ahnalex613-arch.github.io/kerby_vetclinic/"/>
@@ -122,7 +122,7 @@
   </url>
   <url>
     <loc>https://ahnalex613-arch.github.io/kerby_vetclinic/ru.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://ahnalex613-arch.github.io/kerby_vetclinic/"/>
@@ -139,7 +139,7 @@
   </url>
   <url>
     <loc>https://ahnalex613-arch.github.io/kerby_vetclinic/vi.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://ahnalex613-arch.github.io/kerby_vetclinic/"/>
@@ -156,7 +156,7 @@
   </url>
   <url>
     <loc>https://ahnalex613-arch.github.io/kerby_vetclinic/th.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://ahnalex613-arch.github.io/kerby_vetclinic/"/>
@@ -170,5 +170,89 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://ahnalex613-arch.github.io/kerby_vetclinic/vi.html"/>
     <xhtml:link rel="alternate" hreflang="th" href="https://ahnalex613-arch.github.io/kerby_vetclinic/th.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ahnalex613-arch.github.io/kerby_vetclinic/"/>
+  </url>
+  <url>
+    <loc>https://ahnalex613-arch.github.io/kerby_vetclinic/dermatology.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://ahnalex613-arch.github.io/kerby_vetclinic/alopecia.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ahnalex613-arch.github.io/kerby_vetclinic/ear-ent.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://ahnalex613-arch.github.io/kerby_vetclinic/ear-suction.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ahnalex613-arch.github.io/kerby_vetclinic/nasal-suction.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ahnalex613-arch.github.io/kerby_vetclinic/internal-medicine.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://ahnalex613-arch.github.io/kerby_vetclinic/pancreatitis.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ahnalex613-arch.github.io/kerby_vetclinic/ibd-ple.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ahnalex613-arch.github.io/kerby_vetclinic/laser.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ahnalex613-arch.github.io/kerby_vetclinic/health-checkup.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://ahnalex613-arch.github.io/kerby_vetclinic/pricing.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://ahnalex613-arch.github.io/kerby_vetclinic/equipment.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ahnalex613-arch.github.io/kerby_vetclinic/faq.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ahnalex613-arch.github.io/kerby_vetclinic/about.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
 </urlset>

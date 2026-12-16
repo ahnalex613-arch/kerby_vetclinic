@@ -606,6 +606,7 @@
   /* ---------- footer ---------- */
   .site-footer{background:var(--paper-2);padding:64px 0 40px;font-size:13px;color:var(--ink-2)}
   .footer-top{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px;padding-bottom:38px;border-bottom:1px solid var(--line-2)}
+  .footer-top--5{grid-template-columns:1.45fr .78fr .82fr .78fr .82fr}
   .footer-brand strong{display:block;font-family:var(--serif);font-size:18px;font-weight:400;color:var(--ink);margin-bottom:12px;letter-spacing:.03em}
   .footer-brand p{font-size:12.8px;line-height:1.9}
   .footer-col h4{font-family:var(--sans);font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-3);font-weight:400;margin-bottom:14px}
@@ -617,6 +618,27 @@
 
   /* ---------- mobile action bar ---------- */
   .mobile-bar{display:none}
+
+
+  /* ---------- 서브페이지 연결 링크 (2026-12-17) ---------- */
+  .care-links{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:24px}
+  .care-more{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:13px;letter-spacing:.03em;color:var(--navy);
+    border-bottom:1px solid var(--line-2);padding-bottom:3px;transition:border-color .2s,gap .2s,color .2s;
+  }
+  .care-more::after{content:"\2192";font-size:13px;transition:transform .2s}
+  .care-more:hover{border-bottom-color:var(--navy);gap:11px}
+  .section-more{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:52px}
+  .section-more .btn{padding:14px 30px;font-size:13.5px}
+  .topic-links{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .topic-links a{
+    display:flex;flex-direction:column;gap:6px;border:1px solid var(--line-2);background:#fff;
+    padding:20px 22px;transition:border-color .25s,background .25s,transform .25s;
+  }
+  .topic-links a:hover{border-color:var(--gold);background:#fffdf8;transform:translateY(-2px)}
+  .topic-links b{font-family:var(--serif);font-size:16px;font-weight:400;color:var(--ink);letter-spacing:.01em}
+  .topic-links span{font-size:12.4px;color:var(--ink-3);line-height:1.7}
 
   /* ---------- responsive ---------- */
   @media (max-width:1080px){
@@ -639,7 +661,8 @@
     .intro,.doctor,.visit{grid-template-columns:1fr;gap:44px}
     .doctor figure::after{display:none}
     .equip{grid-template-columns:1fr;gap:34px}
-    .footer-top{grid-template-columns:1fr 1fr}
+    .topic-links{grid-template-columns:repeat(2,1fr)}
+    .footer-top,.footer-top--5{grid-template-columns:1fr 1fr}
   }
   @media (max-width:900px){
     .main-nav{display:none}
@@ -694,7 +717,8 @@
     .band-photo figcaption{font-size:10.5px;letter-spacing:.1em;padding:18px 22px}
     .contact{padding:76px 0}
     .contact-actions .btn{width:100%}
-    .footer-top{grid-template-columns:1fr;gap:26px}
+    .topic-links{grid-template-columns:1fr}
+    .footer-top,.footer-top--5{grid-template-columns:1fr;gap:26px}
     .mobile-bar{
       display:flex;position:fixed;left:0;right:0;bottom:0;z-index:90;
       background:rgba(251,247,240,.96);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
@@ -740,7 +764,7 @@
     <nav class="main-nav" aria-label="주요 메뉴">
       <a href="#about">병원 소개</a>
       <a href="#care">진료</a>
-      <a href="#fees">진료비</a>
+      <a href="#price">진료비</a>
       <a href="#faq">자주 묻는 질문</a>
       <a href="#visit">오시는 길</a>
     </nav>
@@ -792,6 +816,7 @@
             <div><dt>방식</dt><dd>비수술 · 비중증 · 당일 통원 / 입원·응급·중증 수술은 진행하지 않습니다</dd></div>
             <div><dt>전원</dt><dd>위급하거나 수술이 필요하면 2차 의료센터로 진료를 의뢰합니다</dd></div>
           </dl>
+          <p class="care-links" style="margin-top:26px"><a class="care-more" href="about.html">병원 · 원장 소개 자세히 보기</a></p>
         </div>
       </div>
 
@@ -847,7 +872,8 @@
               <div><dt>케어</dt><dd>CONCUTE 저온 플라즈마(27℃) · Nd:YAG 레이저 · 다이오드 레이저 · OMEGA Light LED</dd></div>
               <div><dt>진행</dt><dd>마취·절개 없이 당일 통원</dd></div>
             </dl>
-            <div class="care-cta">
+                        <p class="care-links"><a class="care-more" href="dermatology.html">피부과 자세히 보기</a><a class="care-more" href="alopecia.html">탈모 케어</a><a class="care-more" href="laser.html">레이저 · 광선 케어</a></p>
+<div class="care-cta">
               <button type="button" class="btn btn--line" data-book="general">진료 예약</button>
             </div>
           </div>
@@ -870,7 +896,8 @@
               <div><dt>처치</dt><dd>Mega ENT 무마취 귀 석션·세정 · 귀 레이저 케어 · 폴리싱</dd></div>
               <div><dt>비용</dt><dd>무마취 귀 염증 치료 초진 150,000원 · 재진 100,000원</dd></div>
             </dl>
-            <div class="care-cta">
+                        <p class="care-links"><a class="care-more" href="ear-ent.html">이비인후과 자세히 보기</a><a class="care-more" href="ear-suction.html">무마취 귀 석션</a><a class="care-more" href="nasal-suction.html">무마취 코 석션</a></p>
+<div class="care-cta">
               <button type="button" class="btn btn--line" data-book="general">진료 예약</button>
             </div>
           </div>
@@ -893,7 +920,8 @@
               <div><dt>노령견</dt><dd>노령견특화 건강검진 419,000원</dd></div>
               <div><dt>진행</dt><dd>예약 후 당일 검진 · 결과 안내</dd></div>
             </dl>
-            <div class="care-cta">
+                        <p class="care-links"><a class="care-more" href="health-checkup.html">검진 항목 비교 · 예약</a><a class="care-more" href="pricing.html">진료비 정가표</a></p>
+<div class="care-cta">
               <button type="button" class="btn btn--line" data-book="check-std">검진 예약 · 결제</button>
             </div>
           </div>
@@ -916,7 +944,8 @@
               <div><dt>패키지</dt><dd>췌장염 치료 249,000원 · 췌장염 프리미엄 599,000원</dd></div>
               <div><dt>진행</dt><dd>당일 통원 · 필요 시 2차 의료센터 전원</dd></div>
             </dl>
-            <div class="care-cta">
+                        <p class="care-links"><a class="care-more" href="internal-medicine.html">내과 자세히 보기</a><a class="care-more" href="pancreatitis.html">췌장염</a><a class="care-more" href="ibd-ple.html">IBD · PLE</a></p>
+<div class="care-cta">
               <button type="button" class="btn btn--line" data-book="pancreas">췌장염 패키지</button>
             </div>
           </div>
@@ -939,7 +968,8 @@
               <div><dt>범위</dt><dd>비수술 · 비중증 · 당일 통원</dd></div>
               <div><dt>의뢰</dt><dd>응급·중증·수술이 필요하면 2차 의료센터로 진료 의뢰</dd></div>
             </dl>
-            <div class="care-cta">
+                        <p class="care-links"><a class="care-more" href="about.html">병원 · 원장 소개</a><a class="care-more" href="faq.html">자주 묻는 질문</a></p>
+<div class="care-cta">
               <button type="button" class="btn btn--line" data-book="general">예약하기</button>
               <a class="btn btn--line" href="#visit">오시는 길</a>
             </div>
@@ -993,6 +1023,9 @@
           </dl>
         </div>
       </div>
+      <div class="section-more">
+        <a class="btn btn--line" href="equipment.html">보유 장비 상세 보기</a>
+      </div>
     </div>
   </section>
 
@@ -1025,6 +1058,11 @@
           <button type="button" class="btn btn--book" data-book="check-basic">사전결제 패키지</button>
         </div>
         <p class="book-bar__legal">비대면 진료가 아닌, 병원에 내원하는 건강검진·치료 사전예약입니다. 표시 금액은 2026년 12월 기준 병원 정가입니다.</p>
+      </div>
+
+      <div class="section-more" style="margin:0 0 56px">
+        <a class="btn btn--line" href="pricing.html">진료비 정가표 전체 보기 (40여 항목)</a>
+        <a class="btn btn--line" href="health-checkup.html" style="margin-left:10px">건강검진 항목 비교</a>
       </div>
 
       <div class="price-groups">
@@ -1619,6 +1657,33 @@
     </div>
   </section>
 
+<!-- ===== 진료·안내 서브페이지 (2026-12-17 추가) ===== -->
+  <section class="section section--wash" id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-label">Guide</p>
+        <h2 id="guide-title">주제별로 더 자세히</h2>
+        <p>진료·검진·비용·이용 안내를 주제별 페이지로 나눠 정리했습니다. 모두 같은 병원 기준(비수술·비중증·당일 통원, 정가 공개)으로 쓰여 있습니다.</p>
+      </div>
+      <div class="topic-links">
+        <a href="dermatology.html"><b>피부과</b><span>아토피·알레르기·감염 — 원인 검사 4종</span></a>
+        <a href="alopecia.html"><b>탈모 케어</b><span>원인 감별과 피부 장벽 관리</span></a>
+        <a href="ear-ent.html"><b>이비인후과(귀·코)</b><span>만성 외이염 재발의 이유와 3단계 진료</span></a>
+        <a href="ear-suction.html"><b>무마취 귀 석션</b><span>Mega ENT 귀 내시경·석션, 초진 150,000원</span></a>
+        <a href="nasal-suction.html"><b>무마취 코 석션</b><span>비내시경 NET1100·NET280, 코 분비물 세정</span></a>
+        <a href="internal-medicine.html"><b>내과</b><span>소화기·노령견·고양이, 혈액·초음파</span></a>
+        <a href="pancreatitis.html"><b>췌장염</b><span>FPL·CPL 검사, 패키지 249,000원부터</span></a>
+        <a href="ibd-ple.html"><b>만성 소화기(IBD·PLE)</b><span>2주 이상 구토·설사 감별과 관리</span></a>
+        <a href="laser.html"><b>레이저·광선 케어</b><span>저온 플라즈마·Nd:YAG·다이오드·LED</span></a>
+        <a href="health-checkup.html"><b>건강검진</b><span>6종 90,000~359,000원 · 노령견 419,000원</span></a>
+        <a href="pricing.html"><b>진료비 정가표</b><span>진찰 5,000원부터 40여 항목 공개</span></a>
+        <a href="equipment.html"><b>보유 장비</b><span>피부·귀·코·영상·내과 18종</span></a>
+        <a href="faq.html"><b>자주 묻는 질문</b><span>예약·주차·결제·전원 기준 34문답</span></a>
+        <a href="about.html"><b>병원 · 원장 소개</b><span>2020년 개원 · 임상 24년차 안정근</span></a>
+      </div>
+    </div>
+  </section>
+
   <!-- ===== FAQ ===== -->
   <section class="section" id="faq" aria-labelledby="faq-title">
     <div class="wrap">
@@ -1685,6 +1750,9 @@
           </div>
         </details>
       </div>
+      <div class="section-more">
+        <a class="btn btn--line" href="faq.html">질문 전체 보기 (34개)</a>
+      </div>
     </div>
   </section>
 
@@ -1748,7 +1816,7 @@
 
 <footer class="site-footer">
   <div class="wrap">
-    <div class="footer-top">
+    <div class="footer-top footer-top--5">
       <div class="footer-brand">
         <strong>커비동물병원</strong>
         <p>서울특별시 강남구 강남대로122길 47<br>보령빌딩 1층 104호 (논현동 159-23)<br>대표 수의사 안정근 · 02-545-8952<br>사업자등록번호 697-06-01431</p>
@@ -1765,10 +1833,20 @@
         <a href="https://www.youtube.com/@kerbyvet" target="_blank" rel="noopener">유튜브</a>
       </div>
       <div class="footer-col">
+        <h4>진료 안내</h4>
+        <a href="dermatology.html">피부과</a>
+        <a href="ear-ent.html">이비인후과(귀·코)</a>
+        <a href="ear-suction.html">무마취 귀 석션</a>
+        <a href="nasal-suction.html">무마취 코 석션</a>
+        <a href="internal-medicine.html">내과</a>
+        <a href="health-checkup.html">건강검진</a>
+      </div>
+      <div class="footer-col">
         <h4>바로가기</h4>
-        <a href="#care">진료 안내</a>
-        <a href="#fees">진료비</a>
-        <a href="#faq">자주 묻는 질문</a>
+        <a href="#care">진료 요약</a>
+        <a href="pricing.html">진료비 정가표</a>
+        <a href="faq.html">자주 묻는 질문</a>
+        <a href="about.html">병원 소개</a>
         <a href="#visit">오시는 길</a>
       </div>
     </div>
