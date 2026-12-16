@@ -458,6 +458,7 @@
   .page-strip{
     border-bottom:1px solid rgba(226,215,198,.9);
     background:#f8f2e7;
+    overflow:hidden; /* 모바일에서 좌우 블리드(음수 마진)가 문서 폭을 넘지 않게 */
   }
   .page-strip .wrap{
     display:flex;align-items:center;gap:22px;
