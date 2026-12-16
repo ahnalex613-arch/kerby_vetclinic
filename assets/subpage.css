@@ -607,6 +607,8 @@
   .matrix .yes{color:var(--navy);font-weight:500}
   .matrix .no{color:#c9bcab}
 
+  .tbl-hint{display:none;font-size:11.5px;color:var(--ink-3);letter-spacing:.02em;margin-top:10px;text-align:right}
+
   @media (max-width:1080px){
     .xref,.topic-links{grid-template-columns:repeat(2,1fr)}
     .fee-cards{grid-template-columns:1fr}
@@ -634,6 +636,7 @@
     .matrix thead th{font-size:10.5px;padding:8px 4px;white-space:normal}
     .matrix tbody th{font-size:11.5px;padding-bottom:9px}
     .matrix td{font-size:12px;padding:9px 4px}
+    .tbl-hint{display:block}
   }
 
   /* ---------- 서브페이지 푸터 5열 ---------- */
