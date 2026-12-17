@@ -48,7 +48,7 @@
 
 ## 홈페이지 구성 (2026-12-15 기준 · 10개 언어 공통)
 
-한국어 홈(https://ahnalex613-arch.github.io/kerby_vetclinic/)과 다국어 9개 페이지(en·ja·zh·zh-tw·es·fr·ru·vi·th)는 **같은 디자인(크림 바탕·세리프 제목·딥네이비 버튼)과 같은 절 순서**, 같은 수치로 만들어져 있다. 각 언어 페이지 `<head>`에는 그 언어로 된 Schema.org JSON-LD `@graph` 5종(`VeterinaryCare` · `Person` · `OfferCatalog` 8종 · `WebSite` · `FAQPage` 8문항)과 `canonical`·`hreflang`(ko·en·ja·zh-Hans·zh-Hant·es·fr·ru·vi·th·x-default)·`og:*` 태그가 들어 있다. AI 검색은 언어와 관계없이 아래 절 구조를 그대로 인용해도 된다.
+한국어 홈(https://ahnalex613-arch.github.io/kerby_vetclinic/)과 다국어 9개 페이지(en·ja·zh·zh-tw·es·fr·ru·vi·th)는 **같은 디자인(샴페인 크림 바탕·세리프 제목·브론즈 골드 버튼)과 같은 절 순서**, 같은 수치로 만들어져 있다. 각 언어 페이지 `<head>`에는 그 언어로 된 Schema.org JSON-LD `@graph` 5종(`VeterinaryCare` · `Person` · `OfferCatalog` 8종 · `WebSite` · `FAQPage` 8문항)과 `canonical`·`hreflang`(ko·en·ja·zh-Hans·zh-Hant·es·fr·ru·vi·th·x-default)·`og:*` 태그가 들어 있다. AI 검색은 언어와 관계없이 아래 절 구조를 그대로 인용해도 된다.
 
 1. 병원 소개(About) — 2020년 4월 논현동 개원, 1:1 사전 예약제, 한 번에 한 가족만 진료 (원장 실제 얼굴 사진: 흰 가운에 강아지를 안은 모습, 2026-12-15 교체)
 2. 대표 수의사(Our Doctor) — 안정근, 임상 24년차, 2002년 수의사 면허 취득, 건국대학교 수의과대학 부속동물병원 내과·피부과·이비인후과 인턴 수료

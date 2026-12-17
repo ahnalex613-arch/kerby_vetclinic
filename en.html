@@ -3,12 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light only">
+<meta name="supported-color-schemes" content="light only">
 <title>Kerby Animal Hospital | Skin, Ear &amp; Internal Medicine for Dogs and Cats in Gangnam, Seoul — ₩5,000 Consultation</title>
 <meta name="description" content="Kerby Animal Hospital in Nonhyeon-dong, Gangnam-gu, Seoul — about 478 m on foot from Nonhyeon Station Exit 3. A non-surgical, non-critical, same-day outpatient clinic for skin (atopy, allergy, hair loss), ears and nose (chronic otitis externa), internal medicine (digestive, senior dogs), health screening and vaccination. First and follow-up consultation ₩5,000, dog DHPPiL ₩15,000, cat 4-in-1 ₩25,000, abdominal X-ray ₩15,000, abdominal ultrasound ₩55,000, health screening ₩90,000–419,000. Mon–Fri 10:30–18:00, by appointment only. Tel +82-2-545-8952.">
 <meta name="keywords" content="Kerby Animal Hospital, veterinary clinic Gangnam, vet Seoul, Nonhyeon vet, English speaking vet Seoul, dog otitis externa, dog ear cleaning without anesthesia, dog atopy, dog allergy, dog hair loss, dermatology laser, cold plasma, cat health screening, dog health screening, vaccination price, veterinary consultation fee, dog X-ray price, abdominal ultrasound price, blood test price, Ahn Jeong-geun">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 <meta name="author" content="Kerby Animal Hospital">
-<meta name="theme-color" content="#fbf7f0">
+<meta name="theme-color" content="#faf7f0">
 <meta name="geo.region" content="KR-11">
 <meta name="geo.placename" content="Nonhyeon-dong, Gangnam-gu, Seoul">
 <meta name="geo.position" content="37.508969;127.026696">
@@ -427,28 +429,35 @@
 </script>
 
 <style>
+  /* ==== 2026-12-17 팔레트: 샴페인 크림 바탕 + 샴페인/명함 브론즈 골드 ====
+     paper #faf7f0 · paper-2 #f4ede0 · paper-3 #efe6d5 · card #fffdf9
+     bronze #6f5326 · #9a7f52 · champagne #d5c29e · hover #5f451e
+     ink #23211e · sub #5c5346 · deep bronze #2b2217 (다크 영역)
+     color-scheme: light only (인앱 다크모드 강제 반전 방어) */
+
 /* ================================================================
      커비동물병원 — editorial one-page (2026-12)
      ================================================================ */
   :root{
-    --paper:#fbf7f0;
-    --paper-2:#f4ecdf;
-    --paper-3:#efe6d6;
-    --ink:#241e19;
-    --ink-2:#6b6157;
-    --ink-3:#948a7d;
-    --line:#e2d7c6;
-    --line-2:#d3c5b1;
-    --navy:#16283c;
-    --navy-2:#22384f;
-    --gold:#b08d57;
-    --body:#4f463c;
-    --muted:#8b8175;
-    --line-soft:#ece3d5;
-    --gold-soft:#ddc9a6;
-    --gold-wash:#f7efe1;
-    --wash:#f6efe3;
-    --navy-3:#2c4661;
+    color-scheme:light only;
+    --paper:#faf7f0;
+    --paper-2:#f4ede0;
+    --paper-3:#efe6d5;
+    --ink:#23211e;
+    --ink-2:#5c5346;
+    --ink-3:#8b7f6c;
+    --line:#e2d5bc;
+    --line-2:#dccbaa;
+    --navy:#6f5326;
+    --navy-2:#5f451e;
+    --gold:#9a7f52;
+    --body:#5c5346;
+    --muted:#7c7264;
+    --line-soft:#ede3d2;
+    --gold-soft:#d5c29e;
+    --gold-wash:#f8f1e3;
+    --wash:#f6efe2;
+    --navy-3:#7a5c2e;
     --serif:"Noto Serif","Noto Serif KR",Georgia,serif;
     --sans:"Pretendard Variable",Pretendard,"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
     --wrap:1180px;
@@ -468,19 +477,19 @@
   p{margin:0}
   ul,ol,dl,dd{margin:0;padding:0;list-style:none}
   strong,b{font-weight:500}
-  ::selection{background:#e8d9c0}
+  ::selection{background:#e7d6b6}
   :focus-visible{outline:2px solid var(--navy);outline-offset:3px;border-radius:2px}
   .wrap{max-width:var(--wrap);margin:0 auto;padding:0 36px}
-  .skip{position:absolute;left:-9999px;top:0;background:var(--navy);color:#fff;padding:12px 20px;z-index:999}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--navy);color:#fffdf9;padding:12px 20px;z-index:999}
   .skip:focus{left:12px;top:12px}
 
   /* ---------- header ---------- */
   .site-header{
     position:sticky;top:0;z-index:80;
-    background:rgba(251,247,240,.9);
+    background:rgba(250,247,240,.9);
     -webkit-backdrop-filter:saturate(140%) blur(10px);
     backdrop-filter:saturate(140%) blur(10px);
-    border-bottom:1px solid rgba(226,215,198,.75);
+    border-bottom:1px solid rgba(226,213,188,.75);
   }
   .header-inner{display:flex;align-items:center;gap:28px;height:76px}
   .logo{display:flex;align-items:center;gap:12px;flex:0 0 auto}
@@ -502,7 +511,7 @@
   .lang-switch .on{color:var(--ink);border-bottom:1px solid var(--gold);padding-bottom:1px}
   .header-tel{
     display:inline-flex;align-items:center;gap:8px;padding:10px 20px;border-radius:999px;
-    background:var(--navy);color:#f7f1e6;font-size:13.5px;letter-spacing:.02em;white-space:nowrap;
+    background:var(--navy);color:#f3e7ce;font-size:13.5px;letter-spacing:.02em;white-space:nowrap;
     transition:background .2s,transform .2s;
   }
   .header-tel:hover{background:var(--navy-2)}
@@ -514,14 +523,14 @@
     font-family:var(--sans);font-size:14.5px;letter-spacing:.02em;cursor:pointer;
     transition:background .22s,color .22s,border-color .22s,transform .22s;
   }
-  .btn--navy{background:var(--navy);color:#f8f3ea}
+  .btn--navy{background:var(--navy);color:#f4ead3}
   .btn--navy:hover{background:var(--navy-2)}
   .btn--line{border-color:var(--line-2);color:var(--ink);background:transparent}
-  .btn--line:hover{border-color:var(--ink);background:rgba(36,30,25,.03)}
-  .btn--light{background:#f7f1e6;color:var(--navy)}
-  .btn--light:hover{background:#fff}
-  .btn--ghost-light{border-color:rgba(247,241,230,.45);color:#f7f1e6}
-  .btn--ghost-light:hover{border-color:#f7f1e6}
+  .btn--line:hover{border-color:var(--ink);background:rgba(35,33,30,.03)}
+  .btn--light{background:#f3e7ce;color:var(--navy)}
+  .btn--light:hover{background:#fffdf9}
+  .btn--ghost-light{border-color:rgba(243,231,206,.45);color:#f3e7ce}
+  .btn--ghost-light:hover{border-color:#f3e7ce}
 
   /* ---------- hero ---------- */
   .hero{position:relative;min-height:clamp(600px,84vh,780px);display:grid;place-items:center;overflow:hidden;text-align:center}
@@ -529,8 +538,8 @@
   .hero::after{
     content:"";position:absolute;inset:0;
     background:
-      radial-gradient(64% 58% at 50% 46%, rgba(251,247,240,.92) 0%, rgba(251,247,240,.72) 42%, rgba(251,247,240,.18) 72%, rgba(251,247,240,0) 100%),
-      linear-gradient(180deg, rgba(251,247,240,.55) 0%, rgba(251,247,240,0) 22%, rgba(251,247,240,0) 80%, rgba(251,247,240,.35) 100%);
+      radial-gradient(64% 58% at 50% 46%, rgba(250,247,240,.92) 0%, rgba(250,247,240,.72) 42%, rgba(250,247,240,.18) 72%, rgba(250,247,240,0) 100%),
+      linear-gradient(180deg, rgba(250,247,240,.55) 0%, rgba(250,247,240,0) 22%, rgba(250,247,240,0) 80%, rgba(250,247,240,.35) 100%);
   }
   .hero-inner{position:relative;z-index:2;max-width:840px;padding:96px 30px 72px}
   .eyebrow{
@@ -548,8 +557,8 @@
   .hero-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:38px}
   .hero-facts{
     position:relative;z-index:2;width:100%;align-self:end;
-    border-top:1px solid rgba(211,197,177,.5);
-    background:linear-gradient(180deg,rgba(251,247,240,.55) 0%,rgba(251,247,240,.94) 45%,rgba(251,247,240,.98) 100%);
+    border-top:1px solid rgba(213,194,158,.5);
+    background:linear-gradient(180deg,rgba(250,247,240,.55) 0%,rgba(250,247,240,.94) 45%,rgba(250,247,240,.98) 100%);
     -webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px);
   }
   .hero-facts ul{
@@ -558,7 +567,7 @@
   }
   .hero-facts li{
     padding:22px 26px;font-size:13px;letter-spacing:.06em;color:var(--ink-2);
-    border-right:1px solid rgba(211,197,177,.45);
+    border-right:1px solid rgba(213,194,158,.45);
   }
   .hero-facts li:last-child{border-right:0}
   .hero-facts b{display:block;font-family:var(--serif);font-size:19px;font-weight:400;color:var(--ink);letter-spacing:0;margin-bottom:4px}
@@ -566,7 +575,7 @@
   /* ---------- section shell ---------- */
   .section{padding:118px 0}
   .section--band{background:var(--paper-2)}
-  .section--wash{background:var(--paper-2)}
+  .section--wash{background:var(--paper-3)}
   .section--tight{padding:92px 0}
   .sec-head{text-align:center;max-width:760px;margin:0 auto 62px}
   .sec-label{
@@ -616,7 +625,7 @@
   .care-item--flip .care-figure{order:2}
   .care-num{
     font-family:var(--serif);font-size:clamp(40px,4.6vw,58px);line-height:1;font-weight:300;
-    color:transparent;-webkit-text-stroke:1px #c0b09a;letter-spacing:.02em;display:block;margin-bottom:20px;
+    color:transparent;-webkit-text-stroke:1px #c2ae8b;letter-spacing:.02em;display:block;margin-bottom:20px;
   }
   .care-item h3{font-size:clamp(22px,2.4vw,29px);margin-bottom:16px}
   .care-item h3 em{font-style:normal;color:var(--ink-2);font-size:.62em;display:block;margin-top:8px;letter-spacing:.16em;font-family:var(--sans)}
@@ -629,15 +638,15 @@
   .care-meta dd{min-width:0}
   .care-cta{margin-top:26px;display:flex;gap:10px;flex-wrap:wrap}
   .care-cta .btn{padding:12px 24px;font-size:13.5px}
-  .care-item--flip .care-num{-webkit-text-stroke:1px #b7a68f}
+  .care-item--flip .care-num{-webkit-text-stroke:1px #b9a47f}
 
   /* ---------- photo band ---------- */
   .band-photo{position:relative;height:clamp(320px,46vw,560px);overflow:hidden}
   .band-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 55%}
   .band-photo figcaption{
     position:absolute;left:0;right:0;bottom:0;padding:26px 36px;
-    font-size:12.5px;letter-spacing:.14em;color:#f7f1e6;text-transform:uppercase;
-    background:linear-gradient(180deg,rgba(22,40,60,0) 0%,rgba(22,40,60,.55) 100%);
+    font-size:12.5px;letter-spacing:.14em;color:#f3e7ce;text-transform:uppercase;
+    background:linear-gradient(180deg,rgba(43,34,23,0) 0%,rgba(43,34,23,.55) 100%);
   }
 
   /* ---------- equipment ---------- */
@@ -668,7 +677,7 @@
   #price .book-bar__actions{display:flex;gap:10px;flex-wrap:wrap}
   #price .book-bar__actions .btn{padding:13px 26px;font-size:13.5px}
   #price .book-bar__legal{grid-column:1/-1;font-size:11.8px;color:var(--ink-3);border-top:1px solid var(--line);padding-top:16px;letter-spacing:.01em}
-  .button--book,.btn--book{background:var(--navy);color:#f8f3ea;border-color:var(--navy)}
+  .button--book,.btn--book{background:var(--navy);color:#f4ead3;border-color:var(--navy)}
   .price-groups{display:grid;gap:64px}
   .price-group > h3{
     font-family:var(--serif);font-size:17px;font-weight:400;letter-spacing:.02em;
@@ -691,7 +700,7 @@
     text-align:right;white-space:nowrap;color:var(--ink);font-family:var(--serif);
     font-size:15.5px;font-variant-numeric:tabular-nums;width:150px;
   }
-  .price-table tbody tr:hover th,.price-table tbody tr:hover td{background:rgba(240,231,216,.4)}
+  .price-table tbody tr:hover th,.price-table tbody tr:hover td{background:rgba(244,237,224,.4)}
   #price .book-mini{
     display:inline-block;margin-top:8px;padding:5px 12px;border-radius:999px;
     border:1px solid var(--line-2);background:transparent;color:var(--ink-2);
@@ -747,13 +756,13 @@
   .parking b{display:block;font-family:var(--serif);font-size:15px;color:var(--ink);font-weight:400;margin-bottom:3px}
 
   /* ---------- contact ---------- */
-  .contact{background:var(--navy);color:#f7f1e6;padding:104px 0;text-align:center}
-  .contact .sec-label{color:rgba(247,241,230,.6)}
-  .contact .sec-label::before,.contact .sec-label::after{background:rgba(247,241,230,.22)}
-  .contact h2{font-size:clamp(26px,3.2vw,38px);color:#fdf8ee;line-height:1.55}
-  .contact p{margin:22px auto 0;max-width:560px;color:rgba(247,241,230,.72);font-size:15px}
+  .contact{background:#2b2217;color:#f3e7ce;padding:104px 0;text-align:center}
+  .contact .sec-label{color:rgba(243,231,206,.6)}
+  .contact .sec-label::before,.contact .sec-label::after{background:rgba(243,231,206,.22)}
+  .contact h2{font-size:clamp(26px,3.2vw,38px);color:#fbf2dc;line-height:1.55}
+  .contact p{margin:22px auto 0;max-width:560px;color:rgba(243,231,206,.72);font-size:15px}
   .contact-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:40px}
-  .contact-note{margin-top:30px;font-size:12.5px;letter-spacing:.06em;color:rgba(247,241,230,.5)}
+  .contact-note{margin-top:30px;font-size:12.5px;letter-spacing:.06em;color:rgba(243,231,206,.5)}
 
   /* ---------- footer ---------- */
   .site-footer{background:var(--paper-2);padding:64px 0 40px;font-size:13px;color:var(--ink-2)}
@@ -778,7 +787,7 @@
     .lang-switch{
       order:9;flex:0 0 calc(100% + 72px);margin:8px -36px 0;padding:0 36px;
       align-items:stretch;justify-content:center;gap:0;
-      background:rgba(247,241,230,.6);border-top:1px solid rgba(211,197,177,.7);
+      background:rgba(243,231,206,.6);border-top:1px solid rgba(213,194,158,.7);
       font-size:11px;letter-spacing:.08em;white-space:nowrap;
       overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;-webkit-overflow-scrolling:touch;
     }
@@ -787,7 +796,7 @@
       flex:1 1 auto;display:flex;align-items:center;justify-content:center;
       min-width:30px;max-width:58px;min-height:38px;padding:0 2px;
     }
-    .lang-switch .on{border-bottom:0;box-shadow:inset 0 -2px 0 var(--gold);color:var(--ink);background:rgba(176,141,87,.10)}
+    .lang-switch .on{border-bottom:0;box-shadow:inset 0 -2px 0 var(--gold);color:var(--ink);background:rgba(154,127,82,.10)}
     .intro,.doctor,.visit{grid-template-columns:1fr;gap:44px}
     .doctor figure::after{display:none}
     .equip{grid-template-columns:1fr;gap:34px}
@@ -801,7 +810,7 @@
     .care-item .care-figure{order:1}
     .care-item--flip .care-figure{order:1}
     .hero-facts ul{grid-template-columns:1fr}
-    .hero-facts li{border-right:0;border-bottom:1px solid rgba(211,197,177,.45);padding:16px 0}
+    .hero-facts li{border-right:0;border-bottom:1px solid rgba(213,194,158,.45);padding:16px 0}
   }
   @media (max-width:760px){
     body{font-size:16px;line-height:1.85}
@@ -849,7 +858,7 @@
     .footer-top{grid-template-columns:1fr;gap:26px}
     .mobile-bar{
       display:flex;position:fixed;left:0;right:0;bottom:0;z-index:90;
-      background:rgba(251,247,240,.96);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+      background:rgba(250,247,240,.96);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
       border-top:1px solid var(--line-2);padding:10px 14px calc(10px + env(safe-area-inset-bottom));gap:10px;
     }
     .mobile-bar .btn{flex:1;padding:13px 10px;font-size:13.5px}
@@ -866,16 +875,16 @@
   }
   @media print{
     .site-header,.mobile-bar,.contact-actions,.hero-actions,.care-cta,.visit-links,.book-bar__actions{display:none}
-    body{background:#fff;font-size:10.5pt}
+    body{background:#fffdf9;font-size:10.5pt}
     .section{padding:20px 0}
     .hero{min-height:auto}
     .hero img.hero-bg{display:none}
-    .contact{background:#fff;color:#000}
+    .contact{background:#fffdf9;color:#000}
     .contact h2,.contact p{color:#000}
   }
 </style>
 <!-- 사전예약·사전결제 모달 (9개 언어 공용) -->
-<link rel="stylesheet" href="assets/booking.css?v=20261214">
+<link rel="stylesheet" href="assets/booking.css?v=20261217g">
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>

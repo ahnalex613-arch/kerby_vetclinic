@@ -1,18 +1,20 @@
+/* 2026-12-17: 샴페인 크림 바탕 + 샴페인/명함 브론즈 골드 팔레트로 전면 교체
+   (기존 청담 톤 화이트·딥블루 → 샴페인 크림·브론즈 골드 / color-scheme: light only) */
 /* =====================================================================
    커비동물병원 · 사전예약 & 사전결제 모달/드로어 (9개 언어 공용)
-   기존 청담 톤(화이트 · 딥블루 · 실버/샴페인골드) 디자인 시스템 위에 얹습니다.
+   2026-12-17 샴페인 크림 · 샴페인/명함 브론즈 골드 디자인 시스템 위에 얹습니다.
    ===================================================================== */
 
 /* ---------- 사전예약 버튼 ---------- */
-.btn--book{background:var(--navy);color:#fff;border-color:var(--navy)}
+.btn--book{background:var(--navy);color:#fffdf9;border-color:var(--navy)}
 .btn--book:hover{background:var(--navy-2);border-color:var(--navy-2)}
-.btn--book-gold{background:var(--gold);color:#fff;border-color:var(--gold)}
-.btn--book-gold:hover{background:#a8874c;border-color:#a8874c}
+.btn--book-gold{background:var(--gold);color:#fffdf9;border-color:var(--gold)}
+.btn--book-gold:hover{background:#8a6a38;border-color:#8a6a38}
 
 /* ---------- 가격 섹션 상단 안내 바 ---------- */
 .book-bar{
   display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center;
-  background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);
+  background:#fffdf9;border:1px solid var(--line);border-top:3px solid var(--gold);
   padding:28px 32px;margin:0 0 36px;border-radius:2px;
 }
 .book-bar__title{
@@ -46,21 +48,21 @@
   border-radius:2px;padding:3px 8px;cursor:pointer;transition:.18s;white-space:nowrap;
 }
 .book-mini::before{content:"+";font-weight:700;color:var(--gold)}
-.book-mini:hover{background:var(--navy);border-color:var(--navy);color:#fff}
+.book-mini:hover{background:var(--navy);border-color:var(--navy);color:#fffdf9}
 .book-mini:hover::before{color:var(--gold-soft)}
 
 /* ---------- 오버레이 · 모달 ---------- */
 body.bk-lock{overflow:hidden}
 .bk-overlay{
   position:fixed;inset:0;z-index:10000;display:flex;align-items:flex-start;justify-content:center;
-  padding:5vh 20px 6vh;background:rgba(9,24,40,.55);-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px);
+  padding:5vh 20px 6vh;background:rgba(43,34,23,.55);-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px);
   opacity:0;visibility:hidden;transition:opacity .22s ease,visibility .22s ease;
   overflow-y:auto;
 }
 .bk-overlay.is-on{opacity:1;visibility:visible}
 .bk-modal{
-  position:relative;width:100%;max-width:760px;background:#fff;border-radius:3px;
-  box-shadow:0 30px 90px rgba(9,24,40,.36);transform:translateY(16px);
+  position:relative;width:100%;max-width:760px;background:#fffdf9;border-radius:3px;
+  box-shadow:0 30px 90px rgba(43,34,23,.36);transform:translateY(16px);
   transition:transform .26s ease;overflow:hidden;
 }
 .bk-overlay.is-on .bk-modal{transform:none}
@@ -68,10 +70,10 @@ body.bk-lock{overflow:hidden}
 .bk-close{
   position:absolute;top:14px;right:14px;z-index:3;width:38px;height:38px;
   display:flex;align-items:center;justify-content:center;
-  background:#fff;border:1px solid var(--line);border-radius:50%;
+  background:#fffdf9;border:1px solid var(--line);border-radius:50%;
   color:var(--navy);font-size:20px;line-height:1;cursor:pointer;transition:.18s;
 }
-.bk-close:hover{background:var(--navy);border-color:var(--navy);color:#fff}
+.bk-close:hover{background:var(--navy);border-color:var(--navy);color:#fffdf9}
 
 /* ---------- 머리말 ---------- */
 .bk-head{padding:30px 34px 0}
@@ -100,7 +102,7 @@ body.bk-lock{overflow:hidden}
 }
 .bk-track .d{display:block;font-size:11.5px;color:var(--muted);line-height:1.55;margin-top:4px}
 .bk-track:hover{border-color:var(--navy-3)}
-.bk-track.is-on{background:#fff;border-color:var(--navy);box-shadow:inset 0 0 0 1px var(--navy)}
+.bk-track.is-on{background:#fffdf9;border-color:var(--navy);box-shadow:inset 0 0 0 1px var(--navy)}
 
 /* ---------- 상품 선택: 8개 상품 카드 그리드 (접지 않고 한 번에) ---------- */
 .bk-pick{padding:18px 34px 0}
@@ -116,20 +118,20 @@ body.bk-lock{overflow:hidden}
 .bk-grid__gh:first-child{margin-top:0}
 .bk-item{
   display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-width:0;
-  text-align:left;background:#fff;border:1px solid var(--line);border-radius:2px;
+  text-align:left;background:#fffdf9;border:1px solid var(--line);border-radius:2px;
   padding:9px 12px;cursor:pointer;font-family:var(--sans);transition:.16s;
 }
 .bk-item__nm{font-size:12.5px;font-weight:600;color:var(--ink);line-height:1.35;letter-spacing:-.01em}
 .bk-item__pr{font-size:12px;font-weight:700;color:var(--muted);letter-spacing:-.01em;font-variant-numeric:tabular-nums}
 .bk-item:hover{border-color:var(--navy-3);background:var(--wash)}
-.bk-item.is-on{background:#fff;border-color:var(--navy);box-shadow:inset 0 0 0 1px var(--navy)}
+.bk-item.is-on{background:#fffdf9;border-color:var(--navy);box-shadow:inset 0 0 0 1px var(--navy)}
 .bk-item.is-on .bk-item__nm{color:var(--navy)}
 .bk-item.is-on .bk-item__pr{color:var(--gold)}
-.bk-item:focus-visible{outline:none;box-shadow:0 0 0 3px rgba(13,42,71,.16)}
+.bk-item:focus-visible{outline:none;box-shadow:0 0 0 3px rgba(111,83,38,.16)}
 
 /* ---------- 금액 요약 ---------- */
 .bk-summary{
-  margin:16px 34px 0;background:var(--navy);color:#fff;border-radius:2px;
+  margin:16px 34px 0;background:var(--navy);color:#fffdf9;border-radius:2px;
   padding:16px 20px;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;
 }
 .bk-summary .bk-sum-l{min-width:0}
@@ -137,13 +139,13 @@ body.bk-lock{overflow:hidden}
   display:block;font-family:var(--sans);font-size:9.5px;font-weight:700;letter-spacing:.16em;
   text-transform:uppercase;color:rgba(255,255,255,.62);margin-bottom:3px;
 }
-.bk-summary .bk-sum-l .pname{font-size:13px;color:#fff;font-weight:500;line-height:1.5}
-.bk-price{font-family:var(--serif);font-size:27px;font-weight:500;color:#fff;letter-spacing:-.02em;white-space:nowrap}
+.bk-summary .bk-sum-l .pname{font-size:13px;color:#fffdf9;font-weight:500;line-height:1.5}
+.bk-price{font-family:var(--serif);font-size:27px;font-weight:500;color:#fffdf9;letter-spacing:-.02em;white-space:nowrap}
 .bk-summary .bk-sum-note{width:100%;margin:0;font-size:11.5px;color:rgba(255,255,255,.7);line-height:1.6}
 
 /* ---------- 결제 · 예약 방법 ---------- */
 .bk-methods{display:grid;gap:12px;padding:22px 34px 0;list-style:none;margin:0}
-.bk-method{border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:2px;padding:16px 18px;background:#fff}
+.bk-method{border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:2px;padding:16px 18px;background:#fffdf9}
 .bk-method__k{
   display:block;font-family:var(--sans);font-size:9.5px;font-weight:700;letter-spacing:.16em;
   text-transform:uppercase;color:var(--gold);margin-bottom:4px;
@@ -163,7 +165,7 @@ body.bk-lock{overflow:hidden}
 .bk-copy{
   display:inline-flex;align-items:center;gap:6px;margin-left:auto;
   font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:.02em;
-  background:var(--navy);color:#fff;border:1px solid var(--navy);border-radius:2px;
+  background:var(--navy);color:#fffdf9;border:1px solid var(--navy);border-radius:2px;
   padding:9px 14px;cursor:pointer;transition:.18s;
 }
 .bk-copy:hover{background:var(--navy-2);border-color:var(--navy-2)}
@@ -189,9 +191,9 @@ body.bk-lock{overflow:hidden}
 .bk-field label{font-size:11px;font-weight:600;letter-spacing:.02em;color:var(--muted)}
 .bk-field input{
   font-family:var(--sans);font-size:14px;color:var(--ink);
-  border:1px solid var(--line);border-radius:2px;padding:10px 12px;background:#fff;width:100%;
+  border:1px solid var(--line);border-radius:2px;padding:10px 12px;background:#fffdf9;width:100%;
 }
-.bk-field input:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 3px rgba(13,42,71,.08)}
+.bk-field input:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 3px rgba(111,83,38,.08)}
 .bk-field input.is-missing{border-color:#b23b3b;background:#fdf6f5}
 .bk-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .bk-actions .btn,.bk-actions .bk-btn{padding:12px 18px;font-size:12.5px}
@@ -203,9 +205,9 @@ body.bk-lock{overflow:hidden}
 }
 .bk-btn--kakao{background:#f7e600;color:#3b1e1e;border-color:#f7e600}
 .bk-btn--kakao:hover{background:#e8d900;border-color:#e8d900}
-.bk-btn--navy{background:var(--navy);color:#fff;border-color:var(--navy)}
+.bk-btn--navy{background:var(--navy);color:#fffdf9;border-color:var(--navy)}
 .bk-btn--navy:hover{background:var(--navy-2);border-color:var(--navy-2)}
-.bk-btn--line{background:#fff;color:var(--ink);border-color:var(--line)}
+.bk-btn--line{background:#fffdf9;color:var(--ink);border-color:var(--line)}
 .bk-btn--line:hover{border-color:var(--navy);color:var(--navy)}
 .bk-btn--wide{width:100%;margin-top:10px}
 
@@ -224,9 +226,9 @@ body.bk-lock{overflow:hidden}
 /* ---------- 토스트 ---------- */
 .bk-toast{
   position:fixed;left:50%;bottom:30px;transform:translate(-50%,16px);
-  z-index:10060;background:var(--navy);color:#fff;border:1px solid rgba(255,255,255,.14);
+  z-index:10060;background:var(--navy);color:#fffdf9;border:1px solid rgba(255,255,255,.14);
   font-family:var(--sans);font-size:13px;font-weight:500;line-height:1.5;text-align:center;
-  padding:12px 22px;border-radius:3px;box-shadow:0 12px 34px rgba(9,24,40,.3);
+  padding:12px 22px;border-radius:3px;box-shadow:0 12px 34px rgba(43,34,23,.3);
   max-width:calc(100vw - 40px);opacity:0;visibility:hidden;transition:.24s ease;pointer-events:none;
 }
 .bk-toast.is-on{opacity:1;visibility:visible;transform:translate(-50%,0)}
