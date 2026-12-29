@@ -650,3 +650,23 @@
   @media (max-width:1080px){
     .site-footer .footer-top{grid-template-columns:1fr 1fr}
   }
+
+
+  /* ---------- 증상·질환별 진료 그물망 (2026-12-29) ---------- */
+  .mesh-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+  .mesh-card{display:flex;flex-direction:column;gap:12px;border:1px solid var(--line-2);background:#fffdf9;padding:26px 28px}
+  .mesh-card:last-child:nth-child(odd){grid-column:1 / -1}
+  .mesh-card h3{font-family:var(--serif);font-size:19px;font-weight:400;line-height:1.5;letter-spacing:.01em;color:var(--ink)}
+  .mesh-card h3 span{display:block;font-family:var(--sans);font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-3);margin-bottom:8px}
+  .mesh-tags{display:flex;flex-wrap:wrap;gap:6px 8px;margin:0;padding:0;list-style:none}
+  .mesh-tags li{font-size:13px;line-height:1.5;color:var(--ink-2);background:var(--paper-2);border:1px solid var(--line);padding:5px 10px;border-radius:999px}
+  .mesh-card p{font-size:13.6px;color:var(--ink-2);line-height:1.85}
+  .mesh-card p b{color:var(--ink);font-weight:500}
+  .mesh-links{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:auto;padding-top:6px}
+  .mesh-links a{font-size:13px;color:var(--navy);border-bottom:1px solid var(--line-2);padding-bottom:2px}
+  .mesh-links a:hover{border-bottom-color:var(--navy)}
+  .mesh-out{margin-top:18px;border:1px solid var(--line-2);border-left:3px solid var(--gold);background:var(--paper-2);padding:22px 26px;font-size:13.8px;color:var(--ink-2);line-height:1.9}
+  .mesh-out p + p{margin-top:8px}
+  .mesh-out b{color:var(--ink);font-weight:500}
+  @media (max-width:900px){ .mesh-grid{grid-template-columns:1fr} .mesh-card{padding:22px 20px} }
+
