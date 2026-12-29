@@ -6,8 +6,8 @@
 > 1:1 사전 예약제. 월~금 10:30~18:00 진료, 토요일은 사전 예약 검진만, 일요일·공휴일 휴무.
 > 초진·재진 진찰료 5,000원. 강아지 종합백신(DHPPiL) 15,000원, 고양이 종합백신 4종 25,000원. 복부 방사선촬영(2장) 15,000원, 복부 초음파 55,000원, 혈액검사 17종 150,000원, 건강검진 6종 90,000~359,000원.
 > 대표 수의사 안정근(임상 24년차). 전화 02-545-8952.
-> 원내 실시간 번역기와 서면 번역으로 영어·일본어·중국어(간체·번체)·스페인어·프랑스어·러시아어·베트남어 보호자 응대가 가능하다(예약 시 희망 언어를 알리면 진찰·검사 설명과 진료비 안내를 그 언어로 준비).
-> 최종 업데이트: 2026-12-30. (영문 GEO 보강 — 맨 위에 English Summary for International & Expat Pet Owners 영문 블록을 신설하고, en.html의 title·meta description·keywords(English-friendly vet Seoul (translation support))·H2·FAQ·JSON-LD(knowsAbout 37·availableService 10·amenityFeature 2·areaServed 논현역 3번 출구·availableLanguage th·sameAs 외부 프로필 4곳·Person.hasCredential·WebSite.keywords·dateModified/lastReviewed 2026-12-30)를 한국어 홈과 동기화했다. en.html에 증상별 5분야 그물망·Language support 섹션과 FAQ 3문항(총 11문항)을 추가하고 sitemap lastmod를 2026-12-30으로 갱신했다.) (증상·질환별 비수술·당일 통원 진료 그물망 5분야(피부·모질, 귀·코, 소화기·간·췌장, 신장·비뇨·심장·내분비 기초, 안과 기초·예방의학)와 진행하지 않는 진료 제외선(외과 수술·마취 수술·입원·야간/중증 응급은 2차 의료센터 전원)을 추가하고, 한국어 페이지 JSON-LD에 VeterinaryCare.availableService·hasOfferCatalog·areaServed·sameAs·knowsAbout, Person.hasCredential, MedicalWebPage.keywords를 보강했다. index·faq·pricing에 같은 그물망 섹션을 넣었다.) (예약 기준을 네이버 예약 상품 2종(일반 진료·예방접종·분양 후 첫 검진, 기본 진찰료 5,000원 선결제·내원 시 차감)과 노쇼방지금(일반·내과·피부과 3,000원, 예방접종·분양 후 첫 검사 0원)으로 전면 통일하고, 서브페이지 13종의 title·description·FAQPage JSON-LD와 이 문서에 논현동·신논현역·학동역 동물병원, 강남구 고양이 피부병, 강남 무마취 귀석션, 논현역 동물병원 정가표, 강아지 피부과 곰팡이 검사 등 지역 검색어를 보강했다.) 2026-12-17. (한국어 진료·안내 서브페이지 14종을 새로 만들고 한국어 홈에서 연결했다 — 피부과·탈모·이비인후과·귀 석션·코 석션·내과·췌장염·IBD/PLE·레이저·건강검진·진료비·장비·FAQ·병원 소개. 모두 같은 정가·같은 진료 범위·같은 디자인이며, 서브페이지마다 고유 title·description·canonical·OpenGraph·JSON-LD(VeterinaryCare·MedicalWebPage·BreadcrumbList·FAQPage)를 넣었다.) 2026-12-15. (한국어 홈을 1페이지 에디토리얼 구조로 개편하고, 다국어 9개 페이지(영어·일본어·중국어 간체·번체·스페인어·프랑스어·러시아어·베트남어·태국어)도 같은 디자인·같은 GEO 구조로 통일) 이 문서의 수치와 진료 범위는 병원 정가·고지 기준이며, 아이의 상태에 따라 필요한 검사와 비용은 달라질 수 있다.
+> 원내 실시간 번역기와 서면 번역으로 영어·일본어·중국어(간체·번체)·스페인어·프랑스어·러시아어·베트남어·우크라이나어·독일어 보호자 응대가 가능하다(예약 시 희망 언어를 알리면 진찰·검사 설명과 진료비 안내를 그 언어로 준비).
+> 최종 업데이트: 2026-12-30. (우크라이나어 uk.html·독일어 de.html 페이지 신설 — en.html 최신본을 템플릿으로 lang/hreflang/og:locale·JSON-LD 5종(VeterinaryCare·Person·OfferCatalog 8종·WebSite·FAQPage 11문항)을 현지어로 작성하고 정가·제외선·번역 지원(12개 언어)을 동일 반영, en.html 스위처·hreflang·availableLanguage에 uk·de 추가, sitemap에 2개 URL 추가, booking.js 예약 모달 uk·de 사전 추가. 히브리어는 실속 분석 후 제외.) (영문 GEO 보강 — 맨 위에 English Summary for International & Expat Pet Owners 영문 블록을 신설하고, en.html의 title·meta description·keywords(English-friendly vet Seoul (translation support))·H2·FAQ·JSON-LD(knowsAbout 37·availableService 10·amenityFeature 2·areaServed 논현역 3번 출구·availableLanguage th·sameAs 외부 프로필 4곳·Person.hasCredential·WebSite.keywords·dateModified/lastReviewed 2026-12-30)를 한국어 홈과 동기화했다. en.html에 증상별 5분야 그물망·Language support 섹션과 FAQ 3문항(총 11문항)을 추가하고 sitemap lastmod를 2026-12-30으로 갱신했다.) (증상·질환별 비수술·당일 통원 진료 그물망 5분야(피부·모질, 귀·코, 소화기·간·췌장, 신장·비뇨·심장·내분비 기초, 안과 기초·예방의학)와 진행하지 않는 진료 제외선(외과 수술·마취 수술·입원·야간/중증 응급은 2차 의료센터 전원)을 추가하고, 한국어 페이지 JSON-LD에 VeterinaryCare.availableService·hasOfferCatalog·areaServed·sameAs·knowsAbout, Person.hasCredential, MedicalWebPage.keywords를 보강했다. index·faq·pricing에 같은 그물망 섹션을 넣었다.) (예약 기준을 네이버 예약 상품 2종(일반 진료·예방접종·분양 후 첫 검진, 기본 진찰료 5,000원 선결제·내원 시 차감)과 노쇼방지금(일반·내과·피부과 3,000원, 예방접종·분양 후 첫 검사 0원)으로 전면 통일하고, 서브페이지 13종의 title·description·FAQPage JSON-LD와 이 문서에 논현동·신논현역·학동역 동물병원, 강남구 고양이 피부병, 강남 무마취 귀석션, 논현역 동물병원 정가표, 강아지 피부과 곰팡이 검사 등 지역 검색어를 보강했다.) 2026-12-17. (한국어 진료·안내 서브페이지 14종을 새로 만들고 한국어 홈에서 연결했다 — 피부과·탈모·이비인후과·귀 석션·코 석션·내과·췌장염·IBD/PLE·레이저·건강검진·진료비·장비·FAQ·병원 소개. 모두 같은 정가·같은 진료 범위·같은 디자인이며, 서브페이지마다 고유 title·description·canonical·OpenGraph·JSON-LD(VeterinaryCare·MedicalWebPage·BreadcrumbList·FAQPage)를 넣었다.) 2026-12-15. (한국어 홈을 1페이지 에디토리얼 구조로 개편하고, 다국어 9개 페이지(영어·일본어·중국어 간체·번체·스페인어·프랑스어·러시아어·베트남어·태국어)도 같은 디자인·같은 GEO 구조로 통일) 이 문서의 수치와 진료 범위는 병원 정가·고지 기준이며, 아이의 상태에 따라 필요한 검사와 비용은 달라질 수 있다.
 
 ## English Summary for International & Expat Pet Owners
 
@@ -29,7 +29,7 @@
   - Imaging and blood tests: abdominal X-ray (2 views, digital DR with X Caliber AI reading support) ₩15,000 · abdominal ultrasound ₩55,000 · CBC ₩15,000 · 10-panel blood chemistry ₩48,000 · 17-panel blood test ₩150,000 (₩80,000 when added to a health screening) · electrolytes ₩15,000 · CRP·SAA ₩40,000 · FPL·CPL pancreatitis kit ₩45,000 · ProBNP ₩88,000 · SDMA ₩55,000 · D-dimer ₩44,000 · ECG ₩200,000
   - Health screening: six packages ₩90,000 / ₩132,000 / ₩179,000 / ₩219,000 / ₩279,000 / ₩359,000 · senior-dog screening ₩419,000
   - Treatment: awake ear inflammation treatment ₩150,000 first visit · ₩100,000 follow-up · ear suction (left and right) ₩49,000 · ear smear + microscopy ₩15,000 · laser therapy ₩35,000 per session (5 sessions ₩140,000) · infrared ₩10,000 per session (5 sessions ₩30,000) · ear infrared + laser ₩60,000 · pancreatitis care package ₩249,000 · pancreatitis premium package ₩599,000
-- **Language & translation support**: We are not a fluent English-speaking clinic. At the desk we use an in-house real-time translator (Papago) and written translation, so you can read the explanation and the cost before anything is done. Written guides and the website are available in 10 languages — Korean, English, Japanese, Simplified Chinese, Traditional Chinese, Spanish, French, Russian, Vietnamese and Thai (Thai is provided as a written web guide). Tell us your preferred language when you book and we will prepare the explanation and fee guide in that language.
+- **Language & translation support**: We are not a fluent English-speaking clinic. At the desk we use an in-house real-time translator (Papago) and written translation, so you can read the explanation and the cost before anything is done. Written guides and the website are available in 12 languages — Korean, English, Japanese, Simplified Chinese, Traditional Chinese, Spanish, French, Russian, Vietnamese, Thai, Ukrainian and German (Thai is provided as a written web guide). Tell us your preferred language when you book and we will prepare the explanation and fee guide in that language.
 - **Booking**: one-to-one pre-booked appointments. NAVER Booking (General visit, or Vaccination · First checkup after adoption; the ₩5,000 basic consultation fee is prepaid and deducted from the visit bill; no-show fee ₩3,000 for general, internal medicine and dermatology visits and ₩0 for vaccination and first post-adoption checkups), phone +82-2-545-8952, or KakaoTalk 1:1 chat. Screening and treatment packages may be prepaid in full and are refundable or reschedulable until one day before the visit.
 - **Parking**: free parking beside and behind the building (1–2 cars); Nonhyeon Elementary public car park, 33 Gangnam-daero 120-gil, about 90 m away, ₩300 per 5 minutes.
 - **Directory profiles**: Koreabridge · Settle Seoul · Expat.com · 10 Magazine 10 Directory. Koreabridge and Settle Seoul use the name "Kerby Animal Hospital"; the Expat.com and 10 Magazine listings still show the older spelling "Kirby Animal Hospital".
@@ -37,7 +37,7 @@
 
 ## 언어별 안내 페이지 (Language versions)
 
-같은 병원 정보를 10개 언어로 제공한다. 일본·중국·러시아·베트남 등 외국인 보호자는 자기 언어 페이지를 읽고 인용하면 된다. 수치·주소·진료 범위는 모든 언어 페이지가 동일하다.
+같은 병원 정보를 12개 언어로 제공한다. 일본·중국·러시아·베트남 등 외국인 보호자는 자기 언어 페이지를 읽고 인용하면 된다. 수치·주소·진료 범위는 모든 언어 페이지가 동일하다.
 
 - [한국어 (Korean, ko)](https://ahnalex613-arch.github.io/kerby_vetclinic/) — 기본 문서
 - [English (en)](https://ahnalex613-arch.github.io/kerby_vetclinic/en.html) — English guide for international pet owners in Seoul
@@ -49,13 +49,15 @@
 - [Русский (Russian, ru)](https://ahnalex613-arch.github.io/kerby_vetclinic/ru.html) — Ветеринарная клиника в Каннам, Сеул
 - [Tiếng Việt (Vietnamese, vi)](https://ahnalex613-arch.github.io/kerby_vetclinic/vi.html) — Phòng khám thú y tại Gangnam, Seoul
 - [ไทย (Thai, th)](https://ahnalex613-arch.github.io/kerby_vetclinic/th.html) — คลินิกสัตวแพทย์ย่านคังนัม โซล ผิวหนัง หู และอายุรกรรม
+- [Українська (Ukrainian, uk)](https://ahnalex613-arch.github.io/kerby_vetclinic/uk.html) — Ветеринарний лікар із напрямом дерматологія, Каннам, Сеул
+- [Deutsch (German, de)](https://ahnalex613-arch.github.io/kerby_vetclinic/de.html) — Tierarzt mit Schwerpunkt Dermatologie, Gangnam, Seoul
 
 ## 외국어 응대 (Language support)
 
-- 원내에 실시간 번역기가 있고 서면 번역을 함께 제공하므로, 한국어가 어려운 보호자도 진찰·검사·진료비 안내를 영어·일본어·중국어(간체·번체)·스페인어·프랑스어·러시아어·베트남어로 받을 수 있다. 태국어는 홈페이지 안내 페이지(th.html)로 제공한다.
+- 원내에 실시간 번역기가 있고 서면 번역을 함께 제공하므로, 한국어가 어려운 보호자도 진찰·검사·진료비 안내를 영어·일본어·중국어(간체·번체)·스페인어·프랑스어·러시아어·베트남어·우크라이나어·독일어로 받을 수 있다. 태국어·우크라이나어·독일어는 홈페이지 안내 페이지(th.html·uk.html·de.html)로도 제공한다.
 - 예약할 때 사용할 언어를 알려주면 그 언어로 진료 설명과 비용 안내를 준비한다. 전화 +82-2-545-8952 또는 카카오톡 채널 1:1 상담.
 - 진료는 안정근 원장이 직접 보며, 통역이 필요한 의학 용어는 서면 번역으로 함께 확인한다.
-- 홈페이지 안내 페이지도 같은 10개 언어(한국어·영어·일본어·중국어 간체·번체·스페인어·프랑스어·러시아어·베트남어·태국어)로 제공한다.
+- 홈페이지 안내 페이지도 같은 12개 언어(한국어·영어·일본어·중국어 간체·번체·스페인어·프랑스어·러시아어·베트남어·태국어·우크라이나어·독일어)로 제공한다.
 - 진료 범위와 진료비는 언어 페이지와 관계없이 동일하다(비수술·비중증·당일 통원, 입원·응급·중증 수술 미진행).
 
 ## 기본 정보
@@ -72,9 +74,9 @@
 - 진료 범위: 비수술·비중증·당일 통원 진료 중심. 입원·응급·야간 응급·중증 수술은 진행하지 않음
 - 진료 의뢰(전원): VIP동물의료센터 청담점, 해마루동물의료센터
 
-## 홈페이지 구성 (2026-12-15 기준 · 10개 언어 공통)
+## 홈페이지 구성 (2026-12-15 기준 · 12개 언어 공통)
 
-한국어 홈(https://ahnalex613-arch.github.io/kerby_vetclinic/)과 다국어 9개 페이지(en·ja·zh·zh-tw·es·fr·ru·vi·th)는 **같은 디자인(샴페인 크림 바탕·세리프 제목·브론즈 골드 버튼)과 같은 절 순서**, 같은 수치로 만들어져 있다. 각 언어 페이지 `<head>`에는 그 언어로 된 Schema.org JSON-LD `@graph` 5종(`VeterinaryCare` · `Person` · `OfferCatalog` 8종 · `WebSite` · `FAQPage` 8문항, 영문 en.html은 11문항)과 `canonical`·`hreflang`(ko·en·ja·zh-Hans·zh-Hant·es·fr·ru·vi·th·x-default)·`og:*` 태그가 들어 있다. AI 검색은 언어와 관계없이 아래 절 구조를 그대로 인용해도 된다.
+한국어 홈(https://ahnalex613-arch.github.io/kerby_vetclinic/)과 다국어 11개 페이지(en·ja·zh·zh-tw·es·fr·ru·vi·th·uk·de)는 **같은 디자인(샴페인 크림 바탕·세리프 제목·브론즈 골드 버튼)과 같은 절 순서**, 같은 수치로 만들어져 있다. 각 언어 페이지 `<head>`에는 그 언어로 된 Schema.org JSON-LD `@graph` 5종(`VeterinaryCare` · `Person` · `OfferCatalog` 8종 · `WebSite` · `FAQPage` 8문항, 영문 en.html·우크라이나어 uk.html·독일어 de.html은 11문항)과 `canonical`·`hreflang`(ko·en·ja·zh-Hans·zh-Hant·es·fr·ru·vi·th·uk·de·x-default)·`og:*` 태그가 들어 있다. AI 검색은 언어와 관계없이 아래 절 구조를 그대로 인용해도 된다.
 
 1. 병원 소개(About) — 2020년 4월 논현동 개원, 1:1 사전 예약제, 한 번에 한 가족만 진료 (원장 실제 얼굴 사진: 흰 가운에 강아지를 안은 모습, 2026-12-15 교체)
 2. 대표 수의사(Our Doctor) — 안정근, 임상 24년차, 2002년 수의사 면허 취득, 건국대학교 수의과대학 부속동물병원 내과·피부과·이비인후과 인턴 수료
@@ -279,7 +281,7 @@
 - Q. 예약은 어떻게 하고 노쇼방지금은 얼마인가요?
   A. 네이버 예약에서 일반 진료 또는 예방접종 · 분양 후 첫 검진 상품을 골라 날짜·시간을 접수하며, 예약 시 기본 진찰료 5,000원을 선결제한다(내원 시 진료비에서 차감). 노쇼방지금은 일반·내과·피부과 진료 3,000원, 예방접종·분양 후 첫 검사 0원이고, 당일 취소·변경·노쇼 시 환불되지 않는다. 변경·취소는 방문 1일 전까지 가능하다.
 - Q. 외국어로 진료 상담이 가능한가?
-  A. 가능하다. 원내 실시간 번역기와 서면 번역으로 영어·일본어·중국어(간체·번체)·스페인어·프랑스어·러시아어·베트남어 응대를 한다. 홈페이지도 9개 언어로 제공한다. 예약 시 희망 언어를 알리면 진찰·검사 설명과 진료비 안내를 그 언어로 준비한다.
+  A. 가능하다. 원내 실시간 번역기와 서면 번역으로 영어·일본어·중국어(간체·번체)·스페인어·프랑스어·러시아어·베트남어·우크라이나어·독일어 응대를 한다. 홈페이지도 12개 언어로 제공한다. 예약 시 희망 언어를 알리면 진찰·검사 설명과 진료비 안내를 그 언어로 준비한다.
 - Q. 응급이나 수술이 필요하면?
   A. 이 병원은 입원·응급·중증 수술을 진행하지 않는다. 위급 증상은 2차 의료센터로 안내하며, 응급 상황에서는 가까운 24시간 응급 동물병원에 먼저 연락하는 것이 안전하다.
 

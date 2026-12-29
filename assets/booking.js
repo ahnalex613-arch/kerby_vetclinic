@@ -1,5 +1,5 @@
 /* =====================================================================
-   커비동물병원 · 사전예약 & 사전결제 모달/드로어 (9개 언어 공용)
+   커비동물병원 · 사전예약 & 사전결제 모달/드로어 (12개 언어 공용)
    - 상품을 고르면 금액이 자동 반영됩니다.
    - 방법 1: 네이버 예약 접수 시 기본 진찰료 5,000원 선결제(내원 시 진료비 차감)  ·  방법 2: 패키지 전액 병원 계좌 사전결제(수수료 0원)
    - 상품은 건강검진 6종 + 췌장염 패키지 2종, 8개를 카드 그리드로 접지 않고 한 번에 보여줍니다.
@@ -445,7 +445,93 @@
       sumTitle: '[Kerby Animal Hospital · จองล่วงหน้า]',
       lProduct: 'สินค้า', lGuardian: 'ผู้ปกครอง', lPet: 'สัตว์เลี้ยง', lWhen: 'วันเวลา', lPay: 'การชำระ',
       lPayBank: 'ชำระล่วงหน้าทางบัญชีคลินิก', lPayNaver: 'ชำระล่วงหน้าผ่าน NAVER Booking (ค่าตรวจพื้นฐาน 5,000 วอน หักเมื่อเข้ารับบริการ)', payVisit: 'ชำระเมื่อเข้ารับบริการ', none: 'ยังไม่กรอก',
-      rowBtn: 'จองล่วงหน้า', unit: 'วอน'
+      rowBtn: 'Попередній запис', unit: 'KRW'
+    },
+    uk: {
+      btnBook: 'Записатися · оплатити', btnFree: 'Подати заявку на запис', btnPay: 'Сплатити пакет наперед',
+      barTitle: 'Попередній запис і передоплата',
+      barDesc: 'У NAVER Booking є два пункти: загальний візит та вакцинація · перший огляд після адопції. Базовий прийом 5 000 KRW сплачується наперед під час запису й вираховується з рахунку візиту. Плата за неявку — 3 000 KRW для загальних, терапевтичних і дерматологічних візитів та 0 KRW для вакцинації й першого огляду після адопції; при скасуванні або зміні того самого дня вона не повертається. Пакети обстеження й лікування також можна сплатити повністю наперед.',
+      barFreeTag: 'Запис', barFree: 'Загальний візит · прийом 5 000 KRW сплачено наперед · плата за неявку 3 000 KRW (0 KRW вакцинація / перший огляд)',
+      barPayTag: 'Передоплата пакета', barPay: 'Пакет обстеження/лікування повністю · повне повернення або перенесення до 1 дня до візиту',
+      barLegal: 'Це запис на огляд або лікування в клініці, а не телемедицина. Ціни — стандарт клініки станом на грудень 2026 року.',
+      eyebrow: 'Попередній запис',
+      title: 'Попередній запис і передоплата',
+      sub: 'Виберіть послугу й дату в NAVER Booking; базовий прийом 5 000 KRW сплачується наперед під час запису й вираховується з рахунку візиту.',
+      close: 'Закрити',
+      trackFreeK: 'Шлях 1 · Запис', trackFreeT: 'Запис на загальний прийом · вакцинацію', trackFreeD: 'Базовий прийом 5 000 KRW сплачено наперед · вираховується під час візиту · плата за неявку 3 000 KRW (0 KRW вакцинація / перший огляд)',
+      trackPayK: 'Шлях 2 · Передоплата пакета', trackPayT: 'Пакет обстеження й лікування', trackPayD: 'Сплачено повністю наперед · повністю зараховується в рахунок візиту',
+      selectLabel: 'Вибір послуги',
+      gFree: 'Запис на загальний прийом (базовий прийом 5 000 KRW передоплатою)', gCheck: 'Профілактичне обстеження', gInternal: 'Внутрішня медицина · панкреатит', gSkin: 'Шкіра · вуха · лазер',
+      priceLabel: 'Сума до сплати', priceNote: 'Повністю зараховується в рахунок візиту.',
+      priceNoteFree: 'Базовий прийом 5 000 KRW сплачується наперед через NAVER Booking і вираховується з рахунку візиту. Плата за неявку — 3 000 KRW для загальних, терапевтичних і дерматологічних візитів та 0 KRW для вакцинації й першого огляду після адопції; при скасуванні, зміні або неявці того самого дня вона не повертається.',
+      freePrice: 'Базовий прийом 5 000 KRW сплачено наперед',
+      m1k: 'Варіант 1', m1t: 'Запис через NAVER Booking · базовий прийом 5 000 KRW передоплатою', m1d: 'Виберіть дату й час у NAVER Booking і сплатіть наперед базовий прийом 5 000 KRW; запис підтверджується, а сума вираховується з рахунку візиту. Плата за неявку — 3 000 KRW для загальних, терапевтичних і дерматологічних візитів та 0 KRW для вакцинації й першого огляду після адопції; при скасуванні, зміні або неявці того самого дня вона не повертається.',
+      m1btn: 'Відкрити NAVER Booking',
+      bankAmt: 'Сума до переказу', bankMemo: 'Примітка до переказу',
+      m2k: 'Варіант 2', m2t: 'Пряма передоплата на рахунок клініки (без комісії)',
+      m2d: 'Перекажіть суму на рахунок нижче й надішліть нам деталі запису. У полі платника вкажіть ім’я власника тварини.',
+      bank: 'NH Nonghyup Bank', holderLabel: 'Отримувач', holder: 'Ahn Jeonggeun',
+      copyAcct: 'Скопіювати номер рахунку', copiedAcct: 'Номер рахунку скопійовано.',
+      m3k: 'Варіант 3', m3t: 'Надіслати деталі запису',
+      m3d: 'Впишіть своє ім’я та дані улюбленця й надішліть їх у KakaoTalk або зателефонуйте нам для підтвердження запису.',
+      fName: 'Ім’я власника', fPet: 'Кличка улюбленця', fWeight: 'Вага (кг)', fDate: 'Бажана дата', fTime: 'Бажаний час',
+      btnKakao: 'Надіслати деталі запису в KakaoTalk', btnCall: 'Подзвонити +82-2-545-8952', btnCopyBooking: 'Скопіювати деталі запису',
+      toastCopied: 'Скопійовано.', toastBooking: 'Деталі запису скопійовано. Вставте їх у канал KakaoTalk.',
+      toastCopyFail: 'Не вдалося скопіювати. Натисніть і утримуйте текст, щоб скопіювати вручну.',
+      needFields: 'Впишіть ім’я власника й кличку улюбленця.',
+      legalTitle: 'Повернення, зміни та примітки',
+      leg1: 'Запис здійснюється через NAVER Booking, базовий прийом 5 000 KRW сплачується наперед під час запису. Сплачена сума вираховується з рахунку візиту.',
+      leg2: 'Передоплачений пакет обстеження або лікування повністю зараховується в рахунок візиту.',
+      leg3: 'Зміни й скасування приймаються до 1 дня до візиту; скасування або зміна того самого дня чи неявка означає втрату плати за неявку (3 000 KRW для загальних, терапевтичних і дерматологічних візитів; 0 KRW для вакцинації й першого огляду після адопції). Пакет, сплачений повністю, повертається в повному обсязі або переноситься до 1 дня до візиту.',
+      leg4: 'Це не телемедицина, а попередній запис на огляд або лікування в клініці.',
+      leg5: 'Ціни — стандарт клініки станом на грудень 2026 року. Якщо стан улюбленця потребує додаткових аналізів чи витрат, ми повідомляємо до початку.',
+      sumTitle: '[Kerby Animal Hospital · попередній запис]',
+      lProduct: 'Послуга', lGuardian: 'Власник', lPet: 'Улюбленець', lWhen: 'Бажано', lPay: 'Оплата',
+      lPayBank: 'Передоплата на рахунок клініки', lPayNaver: 'Передоплата через NAVER Booking (базовий прийом 5 000 KRW, вираховується під час візиту)', payVisit: 'сплата під час візиту', none: 'не вказано',
+      rowBtn: 'Попередній запис', unit: 'KRW'
+    },
+    de: {
+      btnBook: 'Voranmelden & bezahlen', btnFree: 'Termin anfragen', btnPay: 'Paket vorausbezahlen',
+      barTitle: 'Voranmeldung und Vorauszahlung',
+      barDesc: 'NAVER Booking hat zwei Punkte: Allgemeiner Besuch sowie Impfung · Erster Check nach der Adoption. Eine Grunduntersuchung von 5.000 KRW wird bei der Buchung im Voraus bezahlt und von Ihrer Rechnung abgezogen. Die No-Show-Gebühr beträgt 3.000 KRW bei allgemeinen, internistischen und dermatologischen Terminen und 0 KRW bei Impfungen und ersten Check-ups nach der Adoption; bei einer Absage oder Änderung am selben Tag wird sie nicht erstattet. Check- und Behandlungspakete können auch vollständig im Voraus bezahlt werden.',
+      barFreeTag: 'Buchung', barFree: 'Allgemeiner Besuch · 5.000 KRW Untersuchung vorausbezahlt · 3.000 KRW No-Show-Gebühr (0 KRW Impfung / erster Check-up)',
+      barPayTag: 'Paket-Vorauszahlung', barPay: 'Check-/Behandlungspaket vollständig · volle Erstattung oder Verschiebung bis 1 Tag vorher',
+      barLegal: 'Dies ist eine Buchung für eine Untersuchung oder Behandlung in der Praxis, keine Telemedizin. Preise sind der Praxisstandard Stand Dezember 2026.',
+      eyebrow: 'Voranmeldung',
+      title: 'Voranmeldung und Vorauszahlung',
+      sub: 'Wählen Sie eine Leistung und ein Datum in NAVER Booking; die Grunduntersuchung von 5.000 KRW wird bei der Buchung im Voraus bezahlt und von Ihrer Rechnung abgezogen.',
+      close: 'Schließen',
+      trackFreeK: 'Weg 1 · Buchung', trackFreeT: 'Buchung allgemeiner Besuch · Impfung', trackFreeD: 'Grunduntersuchung 5.000 KRW vorausbezahlt · Abzug beim Besuch · 3.000 KRW No-Show-Gebühr (0 KRW Impfung / erster Check-up)',
+      trackPayK: 'Weg 2 · Paket-Vorauszahlung', trackPayT: 'Check- und Behandlungspaket', trackPayD: 'Vollständig im Voraus bezahlt · vollständige Anrechnung auf die Besuchsrechnung',
+      selectLabel: 'Leistung wählen',
+      gFree: 'Buchung allgemeiner Besuch (5.000 KRW Grunduntersuchung im Voraus bezahlt)', gCheck: 'Vorsorge-Check', gInternal: 'Innere Medizin · Pankreatitis', gSkin: 'Haut · Ohren · Laser',
+      priceLabel: 'Betrag', priceNote: 'Wird vollständig auf Ihre Besuchsrechnung angerechnet.',
+      priceNoteFree: 'Die Grunduntersuchung von 5.000 KRW wird über NAVER Booking im Voraus bezahlt und von Ihrer Rechnung abgezogen. Die No-Show-Gebühr beträgt 3.000 KRW bei allgemeinen, internistischen und dermatologischen Terminen und 0 KRW bei Impfungen und ersten Check-ups nach der Adoption; bei Absage, Änderung oder Nichterscheinen am selben Tag wird sie nicht erstattet.',
+      freePrice: 'Grunduntersuchung 5.000 KRW vorausbezahlt',
+      m1k: 'Option 1', m1t: 'Über NAVER Booking buchen · Grunduntersuchung 5.000 KRW im Voraus bezahlen', m1d: 'Wählen Sie Datum und Uhrzeit in NAVER Booking und zahlen Sie die Grunduntersuchung von 5.000 KRW im Voraus; die Buchung ist bestätigt und der Betrag wird von Ihrer Rechnung abgezogen. Die No-Show-Gebühr beträgt 3.000 KRW bei allgemeinen, internistischen und dermatologischen Terminen und 0 KRW bei Impfungen und ersten Check-ups nach der Adoption; bei Absage, Änderung oder Nichterscheinen am selben Tag wird sie nicht erstattet.',
+      m1btn: 'NAVER Booking öffnen',
+      bankAmt: 'Zu überweisender Betrag', bankMemo: 'Verwendungszweck',
+      m2k: 'Option 2', m2t: 'Direkt per Banküberweisung an die Praxis zahlen (ohne Gebühr)',
+      m2d: 'Überweisen Sie den Betrag auf das untenstehende Konto und senden Sie uns Ihre Buchungsdaten. Bitte tragen Sie den Namen des Besitzers als Absender ein.',
+      bank: 'NH Nonghyup Bank', holderLabel: 'Kontoinhaber', holder: 'Ahn Jeonggeun',
+      copyAcct: 'Kontonummer kopieren', copiedAcct: 'Kontonummer kopiert.',
+      m3k: 'Option 3', m3t: 'Buchungsdaten senden',
+      m3d: 'Tragen Sie Ihren Namen und die Daten Ihres Tieres ein und senden Sie sie per KakaoTalk oder rufen Sie uns an, um die Buchung zu bestätigen.',
+      fName: 'Name des Besitzers', fPet: 'Name des Tieres', fWeight: 'Gewicht (kg)', fDate: 'Wunschdatum', fTime: 'Wunschzeit',
+      btnKakao: 'Buchungsdaten per KakaoTalk senden', btnCall: 'Anrufen +82-2-545-8952', btnCopyBooking: 'Buchungsdaten kopieren',
+      toastCopied: 'Kopiert.', toastBooking: 'Buchungsdaten kopiert. Fügen Sie sie in den KakaoTalk-Kanal ein.',
+      toastCopyFail: 'Kopieren nicht möglich. Halten Sie den Text gedrückt, um ihn von Hand zu kopieren.',
+      needFields: 'Bitte tragen Sie den Namen des Besitzers und des Tieres ein.',
+      legalTitle: 'Erstattung, Änderungen und Hinweise',
+      leg1: 'Buchungen erfolgen über NAVER Booking; die Grunduntersuchung von 5.000 KRW wird bei der Buchung im Voraus bezahlt. Der vorausbezahlte Betrag wird von Ihrer Besuchsrechnung abgezogen.',
+      leg2: 'Ein vorausbezahltes Check- oder Behandlungspaket wird vollständig auf Ihre Besuchsrechnung angerechnet.',
+      leg3: 'Änderungen und Absagen werden bis 1 Tag vor dem Besuch angenommen; eine Absage oder Änderung am selben Tag oder ein Nichterscheinen verwirkt die No-Show-Gebühr (3.000 KRW bei allgemeinen, internistischen und dermatologischen Terminen; 0 KRW bei Impfungen und ersten Check-ups nach der Adoption). Ein vollständig bezahltes Paket wird bis 1 Tag vorher voll erstattet oder verschoben.',
+      leg4: 'Dies ist keine Telemedizin, sondern eine Voranmeldung für eine Untersuchung oder Behandlung in der Praxis.',
+      leg5: 'Die Preise sind der Praxisstandard Stand Dezember 2026. Wenn der Zustand Ihres Tieres zusätzliche Untersuchungen oder Kosten erfordert, sagen wir es vorher.',
+      sumTitle: '[Kerby Animal Hospital · Voranmeldung]',
+      lProduct: 'Leistung', lGuardian: 'Besitzer', lPet: 'Tier', lWhen: 'Wunschtermin', lPay: 'Zahlung',
+      lPayBank: 'Bank-Vorauszahlung an die Praxis', lPayNaver: 'NAVER-Booking-Vorauszahlung (Grunduntersuchung 5.000 KRW, Abzug beim Besuch)', payVisit: 'Zahlung in der Praxis', none: 'nicht angegeben',
+      rowBtn: 'Voranmelden', unit: 'KRW'
     }
   };
 
@@ -463,33 +549,42 @@
       es: ['Reserva de consulta general (tarifa básica de 5.000 wones prepagada)'],
       fr: ['Réservation de consultation générale (consultation de base de 5 000 wons prépayée)'],
       ru: ['Запись на общий приём (базовый приём 5 000 вон предоплата)'],
-      vi: ['Đặt lịch khám tổng quát (phí khám cơ bản 5.000 won trả trước)'], th: ['จองตรวจทั่วไป (ค่าตรวจพื้นฐาน 5,000 วอนชำระล่วงหน้า)'] } },
+      vi: ['Đặt lịch khám tổng quát (phí khám cơ bản 5.000 won trả trước)'], th: ['จองตรวจทั่วไป (ค่าตรวจพื้นฐาน 5,000 วอนชำระล่วงหน้า)'] ,
+      uk: ['Запис на загальний прийом (базовий прийом 5 000 KRW передоплатою)'], de: ['Termin Allgemeiner Besuch (Grunduntersuchung 5.000 KRW im Voraus)'] } },
 
     { key: 'check-basic', group: 'check', price: 90000, n: {
       ko: ['일반 건강검진'], en: ['Basic screening'], ja: ['一般健康診断'], zh: ['一般健康体检'], 'zh-tw': ['一般健康檢查'],
-      es: ['Chequeo básico'], fr: ['Bilan de base'], ru: ['Базовый осмотр'], vi: ['Khám sức khoẻ cơ bản'], th: ['ตรวจสุขภาพพื้นฐาน'] } },
+      es: ['Chequeo básico'], fr: ['Bilan de base'], ru: ['Базовый осмотр'], vi: ['Khám sức khoẻ cơ bản'], th: ['ตรวจสุขภาพพื้นฐาน'] ,
+      uk: ['Базове обстеження'], de: ['Basis-Check'] } },
     { key: 'check-std', group: 'check', price: 132000, n: {
       ko: ['스탠다드 건강검진'], en: ['Standard screening'], ja: ['スタンダード健康診断'], zh: ['标准健康体检'], 'zh-tw': ['標準健康檢查'],
-      es: ['Chequeo estándar'], fr: ['Bilan standard'], ru: ['Стандартный осмотр'], vi: ['Khám tiêu chuẩn'], th: ['ตรวจสุขภาพมาตรฐาน'] } },
+      es: ['Chequeo estándar'], fr: ['Bilan standard'], ru: ['Стандартный осмотр'], vi: ['Khám tiêu chuẩn'], th: ['ตรวจสุขภาพมาตรฐาน'] ,
+      uk: ['Стандартне обстеження'], de: ['Standard-Check'] } },
     { key: 'check-prem', group: 'check', price: 179000, n: {
       ko: ['프리미엄 건강검진'], en: ['Premium screening'], ja: ['プレミアム健康診断'], zh: ['高级健康体检'], 'zh-tw': ['高階健康檢查'],
-      es: ['Chequeo premium'], fr: ['Bilan premium'], ru: ['Премиальный осмотр'], vi: ['Khám cao cấp'], th: ['ตรวจสุขภาพพรีเมียม'] } },
+      es: ['Chequeo premium'], fr: ['Bilan premium'], ru: ['Премиальный осмотр'], vi: ['Khám cao cấp'], th: ['ตรวจสุขภาพพรีเมียม'] ,
+      uk: ['Преміум-обстеження'], de: ['Premium-Check'] } },
     { key: 'check-adv-basic', group: 'check', price: 219000, n: {
       ko: ['일반 정밀 건강검진'], en: ['Advanced basic screening'], ja: ['一般 精密健康診断'], zh: ['一般精密健康体检'], 'zh-tw': ['一般精密健康檢查'],
-      es: ['Chequeo avanzado básico'], fr: ['Bilan avancé de base'], ru: ['Расширенный базовый осмотр'], vi: ['Khám chuyên sâu cơ bản'], th: ['ตรวจสุขภาพละเอียดพื้นฐาน'] } },
+      es: ['Chequeo avanzado básico'], fr: ['Bilan avancé de base'], ru: ['Расширенный базовый осмотр'], vi: ['Khám chuyên sâu cơ bản'], th: ['ตรวจสุขภาพละเอียดพื้นฐาน'] ,
+      uk: ['Розширене базове обстеження'], de: ['Erweiterter Basis-Check'] } },
     { key: 'check-adv-std', group: 'check', price: 279000, n: {
       ko: ['스탠다드 정밀 건강검진'], en: ['Advanced standard screening'], ja: ['スタンダード 精密健康診断'], zh: ['标准精密健康体检'], 'zh-tw': ['標準精密健康檢查'],
-      es: ['Chequeo avanzado estándar'], fr: ['Bilan avancé standard'], ru: ['Расширенный стандартный осмотр'], vi: ['Khám chuyên sâu tiêu chuẩn'], th: ['ตรวจสุขภาพละเอียดมาตรฐาน'] } },
+      es: ['Chequeo avanzado estándar'], fr: ['Bilan avancé standard'], ru: ['Расширенный стандартный осмотр'], vi: ['Khám chuyên sâu tiêu chuẩn'], th: ['ตรวจสุขภาพละเอียดมาตรฐาน'] ,
+      uk: ['Розширене стандартне обстеження'], de: ['Erweiterter Standard-Check'] } },
     { key: 'check-adv-prem', group: 'check', price: 359000, n: {
       ko: ['프리미엄 정밀 건강검진'], en: ['Advanced premium screening'], ja: ['プレミアム 精密健康診断'], zh: ['高级精密健康体检'], 'zh-tw': ['高階精密健康檢查'],
-      es: ['Chequeo avanzado premium'], fr: ['Bilan avancé premium'], ru: ['Расширенный премиальный осмотр'], vi: ['Khám chuyên sâu cao cấp'], th: ['ตรวจสุขภาพละเอียดพรีเมียม'] } },
+      es: ['Chequeo avanzado premium'], fr: ['Bilan avancé premium'], ru: ['Расширенный премиальный осмотр'], vi: ['Khám chuyên sâu cao cấp'], th: ['ตรวจสุขภาพละเอียดพรีเมียม'] ,
+      uk: ['Розширене преміум-обстеження'], de: ['Erweiterter Premium-Check'] } },
 
     { key: 'pancreas', group: 'internal', price: 249000, n: {
       ko: ['췌장염 치료 패키지'], en: ['Pancreatitis care package'], ja: ['膵炎治療パッケージ'], zh: ['胰腺炎治疗套餐'], 'zh-tw': ['胰腺炎治療套餐'],
-      es: ['Paquete de tratamiento de pancreatitis'], fr: ['Forfait traitement pancréatite'], ru: ['Пакет лечения панкреатита'], vi: ['Gói điều trị viêm tuỵ'], th: ['แพ็กเกจรักษาตับอ่อนอักเสบ'] } },
+      es: ['Paquete de tratamiento de pancreatitis'], fr: ['Forfait traitement pancréatite'], ru: ['Пакет лечения панкреатита'], vi: ['Gói điều trị viêm tuỵ'], th: ['แพ็กเกจรักษาตับอ่อนอักเสบ'] ,
+      uk: ['Пакет лікування панкреатиту'], de: ['Pankreatitis-Pflegepaket'] } },
     { key: 'pancreas-prem', group: 'internal', price: 599000, n: {
       ko: ['췌장염 프리미엄 패키지'], en: ['Pancreatitis premium package'], ja: ['膵炎プレミアムパッケージ'], zh: ['胰腺炎高级套餐'], 'zh-tw': ['胰腺炎高級套餐'],
-      es: ['Paquete premium de pancreatitis'], fr: ['Forfait premium pancréatite'], ru: ['Премиальный пакет при панкреатите'], vi: ['Gói cao cấp viêm tuỵ'], th: ['แพ็กเกจตับอ่อนอักเสบพรีเมียม'] } },
+      es: ['Paquete premium de pancreatitis'], fr: ['Forfait premium pancréatite'], ru: ['Премиальный пакет при панкреатите'], vi: ['Gói cao cấp viêm tuỵ'], th: ['แพ็กเกจตับอ่อนอักเสบพรีเมียม'] ,
+      uk: ['Преміум-пакет лікування панкреатиту'], de: ['Pankreatitis-Premiumpaket'] } },
   ];
 
   var GROUP_ORDER = [
@@ -516,7 +611,7 @@
   function money(n) {
     if (!n) return t('freePrice');
     /* 페이지 표의 숫자 표기와 같게: es/fr/ru/vi는 천 단위 마침표, 나머지는 쉼표 */
-    var SEP = { es: '.', fr: '.', ru: '.', vi: '.' };
+    var SEP = { es: '.', fr: '.', ru: '.', vi: '.', de: '.', uk: ' ' };
     var sep = SEP[LANG] || ',';
     var s = String(n).replace(/\B(?=(\d{3})+(?!\d))/g, sep);
     return LANG === 'ko' ? s + '원' : s + ' ' + (I18N[LANG] && I18N[LANG].unit || 'KRW');
